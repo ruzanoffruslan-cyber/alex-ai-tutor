@@ -290,13 +290,23 @@
         <span id="header-profile-label" class="hidden sm:inline max-w-[76px] truncate">Локально</span>
       </button>
 
-      <!-- Переключатель голоса US Male / Female -->
-      <div class="flex items-center bg-slate-950 border border-slate-800 rounded-xl p-0.5" title="Американский голос репетитора">
+      <!-- Переключатель изучаемого языка (EN / ES) -->
+      <div class="flex items-center bg-slate-950 border border-slate-800 rounded-xl p-0.5" title="Выбор изучаемого языка">
+        <button type="button" data-target-lang="en" class="target-lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition whitespace-nowrap">
+          🇺🇸 EN
+        </button>
+        <button type="button" data-target-lang="es" class="target-lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition whitespace-nowrap">
+          🇪🇸 ES
+        </button>
+      </div>
+
+      <!-- Переключатель голоса Male / Female -->
+      <div class="flex items-center bg-slate-950 border border-slate-800 rounded-xl p-0.5" title="Голос репетитора">
         <button type="button" data-voice="male" class="voice-gender-btn px-2 py-1 rounded-lg text-[11px] font-semibold transition whitespace-nowrap">
-          👨 US
+          👨
         </button>
         <button type="button" data-voice="female" class="voice-gender-btn px-2 py-1 rounded-lg text-[11px] font-semibold transition whitespace-nowrap">
-          👩 US
+          👩
         </button>
       </div>
 
@@ -546,7 +556,7 @@
             <input
               type="text"
               id="drill-text-input"
-              placeholder="Введи перевод на английском..."
+              placeholder="Введи перевод..."
               class="flex-1 h-11 px-3.5 rounded-xl bg-slate-950 border border-slate-700 focus:border-indigo-500 focus:outline-none text-sm text-white"
             />
           </div>
@@ -2370,6 +2380,508 @@
       }
     ];
 
+
+    // ==================== КУРС ИСПАНСКОГО ЯЗЫКА ПО МЕТОДУ «ПОЛИГЛОТ» (A0 → B1) ====================
+    const SPANISH_COURSE_LESSONS = [
+      // -------------------- УРОВЕНЬ A0 --------------------
+      {
+        id: 'ES_L1',
+        level: 'A0',
+        title: 'Урок 1. Базовые глаголы на -ar (yo / tú / él / nosotros / ellos)',
+        subtitle: 'Спряжение правильных глаголов в настоящем времени: hablar, trabajar, estudiar',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Лицо</th>
+                <th class="p-2">Окончание -ar</th>
+                <th class="p-2">Пример (trabajar — работать)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200 font-mono">
+              <tr><td class="p-2">Yo / Tú</td><td class="p-2 text-emerald-300">-o / -as</td><td class="p-2">Yo trabajo · Tú trabajas</td></tr>
+              <tr><td class="p-2">Él / Ella / Usted</td><td class="p-2 text-cyan-300">-a</td><td class="p-2">Él trabaja · Ella habla</td></tr>
+              <tr><td class="p-2">Nosotros / Ellos</td><td class="p-2 text-amber-300">-amos / -an</td><td class="p-2">Trabajamos · Ellos hablan</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: 'trabajar', ru: 'работать' },
+          { en: 'hablar', ru: 'говорить' },
+          { en: 'estudiar', ru: 'учиться / изучать' },
+          { en: 'comprar', ru: 'покупать' },
+          { en: 'aquí', ru: 'здесь' },
+          { en: 'mucho', ru: 'много' }
+        ],
+        drills: [
+          { kind: '+', ru: 'Я работаю здесь.', en: 'Yo trabajo aquí.', hint: 'yo → окончание -o', note: 'Глагол trabajar для yo получает окончание -o: trabajo.' },
+          { kind: '?', ru: 'Ты работаешь здесь?', en: '¿Tú trabajas aquí?', hint: 'tú → окончание -as', note: 'В испанском вопрос выделяется интонацией и знаками ¿...?.' },
+          { kind: '-', ru: 'Я не работаю здесь.', en: 'Yo no trabajo aquí.', hint: 'Отрицание no ставится перед глаголом', note: 'Схема отрицания: no + глагол.' },
+          { kind: '+', ru: 'Она говорит по-испански.', en: 'Ella habla español.', hint: 'ella → окончание -a', note: 'Языки в испанском пишутся со строчной буквы: español.' },
+          { kind: '?', ru: 'Ты говоришь по-английски?', en: '¿Tú hablas inglés?', hint: 'tú → hablas', note: '¿Tú hablas inglés?' },
+          { kind: '-', ru: 'Он не говорит по-русски.', en: 'Él no habla ruso.', hint: 'él no habla', note: 'Él no habla ruso.' },
+          { kind: '+', ru: 'Мы изучаем испанский.', en: 'Nosotros estudiamos español.', hint: 'nosotros → окончание -amos', note: 'Nosotros estudiamos.' },
+          { kind: '?', ru: 'Вы работаете сегодня?', en: '¿Ustedes trabajan hoy?', hint: 'ustedes / ellos → окончание -an', note: 'Для множественного числа используется окончание -an.' },
+          { kind: '-', ru: 'Они не работают по воскресеньям.', en: 'Ellos no trabajan los domingos.', hint: 'по воскресеньям = los domingos', note: 'Ellos no trabajan los domingos.' },
+          { kind: '+', ru: 'Я покупаю кофе каждое утро.', en: 'Yo compro café cada mañana.', hint: 'comprar → compro', note: 'Yo compro café cada mañana.' },
+          { kind: '?', ru: 'Где ты работаешь?', en: '¿Dónde trabajas tú?', hint: 'Где = Dónde', note: 'Вопросительное слово ставится в начале: ¿Dónde trabajas?' },
+          { kind: '-', ru: 'Мы не покупаем эту машину.', en: 'Nosotros no compramos este coche.', hint: 'эта машина = este coche', note: 'Nosotros no compramos este coche.' },
+          { kind: '+', ru: 'Он много работает.', en: 'Él trabaja mucho.', hint: 'trabaja mucho', note: 'Él trabaja mucho.' },
+          { kind: '?', ru: 'Что ты изучаешь?', en: '¿Qué estudias tú?', hint: 'Что = Qué', note: '¿Qué estudias tú?' },
+          { kind: '-', ru: 'Она не учится здесь.', en: 'Ella no estudia aquí.', hint: 'no estudia', note: 'Ella no estudia aquí.' },
+          { kind: '+', ru: 'Мы говорим по-испански каждый день.', en: 'Nosotros hablamos español cada día.', hint: 'hablamos', note: 'Nosotros hablamos español cada día.' },
+          { kind: '?', ru: 'Где они живут?', en: '¿Dónde viven ellos?', hint: 'vivir → viven', note: '¿Dónde viven ellos?' },
+          { kind: '+', ru: 'Я слушаю музыку.', en: 'Yo escucho música.', hint: 'escuchar → escucho', note: 'Yo escucho música.' },
+          { kind: '-', ru: 'Ты не слушаешь меня.', en: 'Tú no me escuchas.', hint: 'меня = me перед глаголом', note: 'Местоимение me ставится перед глаголом.' },
+          { kind: '+', ru: 'Они отдыхают дома.', en: 'Ellos descansan en casa.', hint: 'дома = en casa', note: 'Ellos descansan en casa.' },
+          { kind: '?', ru: 'Когда ты отдыхаешь?', en: '¿Cuándo descansas tú?', hint: 'Когда = Cuándo', note: '¿Cuándo descansas tú?' },
+          { kind: '+', ru: 'Я путешествую каждый год.', en: 'Yo viajo cada año.', hint: 'viajar → viajo', note: 'Yo viajo cada año.' },
+          { kind: '-', ru: 'Она не путешествует зимой.', en: 'Ella no viaja en invierno.', hint: 'зимой = en invierno', note: 'Ella no viaja en invierno.' },
+          { kind: '?', ru: 'Почему ты спрашиваешь?', en: '¿Por qué preguntas tú?', hint: 'Почему = Por qué', note: '¿Por qué preguntas tú?' }
+        ]
+      },
+      {
+        id: 'ES_L2',
+        level: 'A0',
+        title: 'Урок 2. Глаголы на -er / -ir и tener (иметь)',
+        subtitle: 'Учимся использовать comer, beber, vivir и важнейший глагол tener',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Лицо</th>
+                <th class="p-2">comer / vivir</th>
+                <th class="p-2">tener (иметь)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200 font-mono">
+              <tr><td class="p-2">Yo</td><td class="p-2 text-emerald-300">como / vivo</td><td class="p-2 text-amber-300">tengo</td></tr>
+              <tr><td class="p-2">Tú / Él, Ella</td><td class="p-2 text-cyan-300">comes, come / vives, vive</td><td class="p-2 text-amber-300">tienes / tiene</td></tr>
+              <tr><td class="p-2">Nosotros / Ellos</td><td class="p-2">comemos, viven</td><td class="p-2">tenemos / tienen</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: 'tengo', ru: 'у меня есть' },
+          { en: 'tienes', ru: 'у тебя есть' },
+          { en: 'vivo', ru: 'я живу' },
+          { en: 'como', ru: 'я ем' },
+          { en: 'bebo', ru: 'я пью' },
+          { en: 'tiempo', ru: 'время' }
+        ],
+        drills: [
+          { kind: '+', ru: 'У меня есть время.', en: 'Yo tengo tiempo.', hint: 'yo → tengo', note: 'Неправильная основа у yo: tengo.' },
+          { kind: '?', ru: 'У тебя есть время сегодня?', en: '¿Tú tienes tiempo hoy?', hint: 'tú → tienes', note: '¿Tú tienes tiempo hoy?' },
+          { kind: '-', ru: 'У меня нет машины.', en: 'Yo no tengo coche.', hint: 'no tengo', note: 'Перед существительным после отрицания артикль часто опускается.' },
+          { kind: '+', ru: 'Я живу в Мадриде.', en: 'Yo vivo en Madrid.', hint: 'vivir → vivo', note: 'Yo vivo en Madrid.' },
+          { kind: '?', ru: 'Где ты живёшь?', en: '¿Dónde vives tú?', hint: 'tú → vives', note: '¿Dónde vives tú?' },
+          { kind: '-', ru: 'Она не живёт здесь.', en: 'Ella no vive aquí.', hint: 'ella → vive', note: 'Ella no vive aquí.' },
+          { kind: '+', ru: 'Мы живём в этом городе.', en: 'Nosotros vivimos en esta ciudad.', hint: 'nosotros → vivimos', note: 'У глаголов на -ir в мы окончание -imos.' },
+          { kind: '+', ru: 'Я пью воду.', en: 'Yo bebo agua.', hint: 'beber → bebo', note: 'Yo bebo agua.' },
+          { kind: '?', ru: 'Ты пьёшь кофе?', en: '¿Tú bebes café?', hint: 'tú → bebes', note: '¿Tú bebes café?' },
+          { kind: '-', ru: 'Он не пьёт молоко.', en: 'Él no bebe leche.', hint: 'él → bebe', note: 'Él no bebe leche.' },
+          { kind: '+', ru: 'У него есть хороший дом.', en: 'Él tiene una casa buena.', hint: 'él → tiene', note: 'Él tiene una casa buena.' },
+          { kind: '?', ru: 'У неё есть вопросы?', en: '¿Ella tiene preguntas?', hint: 'ella → tiene', note: '¿Ella tiene preguntas?' },
+          { kind: '-', ru: 'У нас нет проблем.', en: 'Nosotros no tenemos problemas.', hint: 'nosotros → tenemos', note: 'Nosotros no tenemos problemas.' },
+          { kind: '+', ru: 'Они едят в ресторане.', en: 'Ellos comen en el restaurante.', hint: 'ellos → comen', note: 'Ellos comen en el restaurante.' },
+          { kind: '?', ru: 'Что ты ешь на завтрак?', en: '¿Qué comes en el desayuno?', hint: 'на завтрак = en el desayuno', note: '¿Qué comes en el desayuno?' },
+          { kind: '+', ru: 'Я читаю книгу.', en: 'Yo leo un libro.', hint: 'leer → leo', note: 'Yo leo un libro.' },
+          { kind: '?', ru: 'Ты понимаешь это правило?', en: '¿Tú comprendes esta regla?', hint: 'comprender → comprendes', note: '¿Tú comprendes esta regla?' },
+          { kind: '-', ru: 'Они не понимают.', en: 'Ellos no comprenden.', hint: 'no comprenden', note: 'Ellos no comprenden.' },
+          { kind: '+', ru: 'Мне двадцать пять лет.', en: 'Yo tengo veinticinco años.', hint: 'Возраст выражается через tener!', note: 'Буквально: «Я имею 25 лет» — Yo tengo...' },
+          { kind: '?', ru: 'Сколько тебе лет?', en: '¿Cuántos años tienes tú?', hint: 'Сколько лет = Cuántos años tienes', note: '¿Cuántos años tienes tú?' },
+          { kind: '+', ru: 'Мне холодно.', en: 'Yo tengo frío.', hint: 'холодно / жарко тоже через tener', note: 'Tengo frío / Tengo calor.' },
+          { kind: '+', ru: 'Я хочу есть (голоден).', en: 'Yo tengo hambre.', hint: 'голоден = tener hambre', note: 'Yo tengo hambre.' },
+          { kind: '-', ru: 'У них нет билетов.', en: 'Ellos no tienen boletos.', hint: 'ellos → tienen', note: 'Ellos no tienen boletos.' },
+          { kind: '+', ru: 'Мы пишем письмо.', en: 'Nosotros escribimos una carta.', hint: 'escribir → escribimos', note: 'Nosotros escribimos una carta.' }
+        ]
+      },
+      {
+        id: 'ES_L3',
+        level: 'A0',
+        title: 'Урок 3. Два глагола «быть»: Ser vs Estar',
+        subtitle: 'Главное правило испанского: постоянное качество (ser) vs состояние и место (estar)',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Глагол</th>
+                <th class="p-2">Формы (yo / tú / él / nos / ellos)</th>
+                <th class="p-2">Когда использовать</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200">
+              <tr><td class="p-2 font-mono text-emerald-300"><b>SER</b></td><td class="p-2 font-mono">soy · eres · es · somos · son</td><td class="p-2">Кто ты, профессия, откуда, характер</td></tr>
+              <tr><td class="p-2 font-mono text-cyan-300"><b>ESTAR</b></td><td class="p-2 font-mono">estoy · estás · está · estamos · están</td><td class="p-2">Где находишься, настроение, состояние</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: 'soy / es', ru: 'я есть / он есть (ser)' },
+          { en: 'estoy / está', ru: 'я нахожусь / он находится (estar)' },
+          { en: 'listo', ru: 'готов' },
+          { en: 'ocupado', ru: 'занят' },
+          { en: 'en casa', ru: 'дома' },
+          { en: 'aquí', ru: 'здесь' }
+        ],
+        drills: [
+          { kind: '+', ru: 'Я готов.', en: 'Yo estoy listo.', hint: 'Временное состояние → estar (estoy)', note: 'С estar «listo» означает «готов», а с ser — «умный»!' },
+          { kind: '?', ru: 'Ты готов?', en: '¿Tú estás listo?', hint: 'tú → estás', note: '¿Tú estás listo?' },
+          { kind: '-', ru: 'Я не занят сегодня.', en: 'Yo no estoy ocupado hoy.', hint: 'no estoy ocupado', note: 'Занятость — временное состояние → estar.' },
+          { kind: '+', ru: 'Он врач.', en: 'Él es médico.', hint: 'Профессия → ser (es)', note: 'Перед профессией в испанском артикль не ставится.' },
+          { kind: '+', ru: 'Мы дома.', en: 'Nosotros estamos en casa.', hint: 'Местоположение → estar (estamos)', note: 'Для любого местоположения всегда используется estar.' },
+          { kind: '?', ru: 'Где ты сейчас?', en: '¿Dónde estás tú ahora?', hint: 'Dónde + estás', note: '¿Dónde estás tú ahora?' },
+          { kind: '-', ru: 'Они не в офисе.', en: 'Ellos no están en la oficina.', hint: 'ellos → están', note: 'Ellos no están en la oficina.' },
+          { kind: '+', ru: 'Это очень важно.', en: 'Esto es muy importante.', hint: 'Характеристика → ser (es)', note: 'Esto es muy importante.' },
+          { kind: '?', ru: 'Откуда ты?', en: '¿De dónde eres tú?', hint: 'Происхождение → ser (eres)', note: '¿De dónde eres tú?' },
+          { kind: '+', ru: 'Я из России.', en: 'Yo soy de Rusia.', hint: 'yo soy de...', note: 'Yo soy de Rusia.' },
+          { kind: '+', ru: 'Кофе горячий.', en: 'El café está caliente.', hint: 'Текущая температура → estar', note: 'El café está caliente.' },
+          { kind: '?', ru: 'Как твои дела?', en: '¿Cómo estás tú?', hint: 'Настроение / самочувствие → estar', note: '¿Cómo estás tú?' },
+          { kind: '+', ru: 'Я очень рад.', en: 'Yo estoy muy contento.', hint: 'Эмоция → estar', note: 'Yo estoy muy contento.' },
+          { kind: '-', ru: 'Это не проблема.', en: 'Esto no es un problema.', hint: 'no es', note: 'Esto no es un problema.' },
+          { kind: '+', ru: 'Она моя сестра.', en: 'Ella es mi hermana.', hint: 'Родство → ser', note: 'Ella es mi hermana.' },
+          { kind: '?', ru: 'Где находится отель?', en: '¿Dónde está el hotel?', hint: 'Место здания → está', note: '¿Dónde está el hotel?' },
+          { kind: '+', ru: 'Отель находится рядом.', en: 'El hotel está cerca.', hint: 'рядом = cerca', note: 'El hotel está cerca.' },
+          { kind: '-', ru: 'Я не устал.', en: 'Yo no estoy cansado.', hint: 'уставший = cansado', note: 'Yo no estoy cansado.' },
+          { kind: '+', ru: 'Мы друзья.', en: 'Nosotros somos amigos.', hint: 'nosotros → somos', note: 'Nosotros somos amigos.' },
+          { kind: '?', ru: 'Ты уверен?', en: '¿Tú estás seguro?', hint: 'уверен = seguro → estar', note: '¿Tú estás seguro?' },
+          { kind: '+', ru: 'Я уверен.', en: 'Yo estoy seguro.', hint: 'estoy seguro', note: 'Yo estoy seguro.' },
+          { kind: '+', ru: 'Этот город большой.', en: 'Esta ciudad es grande.', hint: 'Постоянный признак → es', note: 'Esta ciudad es grande.' },
+          { kind: '-', ru: 'Магазин не открыт.', en: 'La tienda no está abierta.', hint: 'открыт / закрыт → estar', note: 'La tienda no está abierta.' },
+          { kind: '?', ru: 'Кто этот мужчина?', en: '¿Quién es este hombre?', hint: 'Кто = Quién + es', note: '¿Quién es este hombre?' }
+        ]
+      },
+
+      // -------------------- УРОВЕНЬ A1 --------------------
+      {
+        id: 'ES_L4',
+        level: 'A1',
+        title: 'Урок 4. Хотеть, мочь и быть должным (querer / poder / tener que)',
+        subtitle: 'Сцепка модального глагола с инфинитивом: quiero hablar, puedo ayudar',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Глагол</th>
+                <th class="p-2">Формы (yo / tú / él)</th>
+                <th class="p-2">Пример с инфинитивом</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200 font-mono">
+              <tr><td class="p-2 text-emerald-300">querer (хотеть)</td><td class="p-2">quiero · quieres · quiere</td><td class="p-2">Quiero comprar un boleto.</td></tr>
+              <tr><td class="p-2 text-cyan-300">poder (мочь)</td><td class="p-2">puedo · puedes · puede</td><td class="p-2">¿Puedes ayudarme?</td></tr>
+              <tr><td class="p-2 text-amber-300">tener que (должен)</td><td class="p-2">tengo que · tienes que · tiene que</td><td class="p-2">Tengo que trabajar hoy.</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: 'quiero', ru: 'я хочу' },
+          { en: 'puedo', ru: 'я могу' },
+          { en: 'tengo que', ru: 'я должен / мне нужно' },
+          { en: 'ayudar', ru: 'помогать' },
+          { en: 'ir', ru: 'идти / ехать' },
+          { en: 'ahora', ru: 'сейчас' }
+        ],
+        drills: [
+          { kind: '+', ru: 'Я хочу выучить испанский.', en: 'Yo quiero aprender español.', hint: 'quiero + инфинитив', note: 'После quiero сразу идёт второй глагол в начальной форме.' },
+          { kind: '?', ru: 'Ты хочешь заказать кофе?', en: '¿Tú quieres pedir café?', hint: 'заказать = pedir', note: '¿Tú quieres pedir café?' },
+          { kind: '-', ru: 'Я не хочу ждать.', en: 'Yo no quiero esperar.', hint: 'ждать = esperar', note: 'Yo no quiero esperar.' },
+          { kind: '+', ru: 'Я могу помочь тебе.', en: 'Yo puedo ayudarte.', hint: 'ayudar + te = ayudarte', note: 'Местоимение te можно приклеить в конец инфинитива.' },
+          { kind: '?', ru: 'Ты можешь помочь мне?', en: '¿Tú puedes ayudarme?', hint: 'puedes + ayudarme', note: '¿Tú puedes ayudarme?' },
+          { kind: '-', ru: 'Я не могу найти ключи.', en: 'Yo no puedo encontrar las llaves.', hint: 'найти = encontrar', note: 'Yo no puedo encontrar las llaves.' },
+          { kind: '+', ru: 'Мне нужно идти сейчас.', en: 'Yo tengo que ir ahora.', hint: 'tengo que + ir', note: 'Конструкция необходимости: tener que + инфинитив.' },
+          { kind: '?', ru: 'Тебе нужно работать завтра?', en: '¿Tú tienes que trabajar mañana?', hint: 'tienes que trabajar', note: '¿Tú tienes que trabajar mañana?' },
+          { kind: '-', ru: 'Нам не нужно платить сегодня.', en: 'Nosotros no tenemos que pagar hoy.', hint: 'платить = pagar', note: 'Nosotros no tenemos que pagar hoy.' },
+          { kind: '+', ru: 'Она хочет поехать в Испанию.', en: 'Ella quiere viajar a España.', hint: 'ella quiere', note: 'Ella quiere viajar a España.' },
+          { kind: '?', ru: 'Могу я заплатить картой?', en: '¿Puedo pagar con tarjeta?', hint: 'картой = con tarjeta', note: 'Очень полезная фраза в поездках!' },
+          { kind: '+', ru: 'Мы можем обсудить это позже.', en: 'Nosotros podemos hablar de esto más tarde.', hint: 'позже = más tarde', note: 'Nosotros podemos hablar de esto más tarde.' },
+          { kind: '-', ru: 'Он не может прийти сегодня.', en: 'Él no puede venir hoy.', hint: 'прийти = venir', note: 'Él no puede venir hoy.' },
+          { kind: '+', ru: 'Ей нужно купить билет.', en: 'Ella tiene que comprar un boleto.', hint: 'tiene que comprar', note: 'Ella tiene que comprar un boleto.' },
+          { kind: '?', ru: 'Что ты хочешь делать?', en: '¿Qué quieres hacer tú?', hint: 'делать = hacer', note: '¿Qué quieres hacer tú?' },
+          { kind: '+', ru: 'Я хочу забронировать номер.', en: 'Yo quiero reservar una habitación.', hint: 'номер в отеле = una habitación', note: 'Yo quiero reservar una habitación.' },
+          { kind: '-', ru: 'Мы не хотим опаздывать.', en: 'Nosotros no queremos llegar tarde.', hint: 'опаздывать = llegar tarde', note: 'Nosotros no queremos llegar tarde.' },
+          { kind: '+', ru: 'Ты можешь говорить медленнее.', en: 'Tú puedes hablar más despacio.', hint: 'медленнее = más despacio', note: 'Tú puedes hablar más despacio.' },
+          { kind: '?', ru: 'Где я могу купить воду?', en: '¿Dónde puedo comprar agua?', hint: 'Dónde puedo...', note: '¿Dónde puedo comprar agua?' },
+          { kind: '+', ru: 'Я должен позвонить домой.', en: 'Yo tengo que llamar a casa.', hint: 'позвонить = llamar', note: 'Yo tengo que llamar a casa.' },
+          { kind: '-', ru: 'Она не хочет есть.', en: 'Ella no quiere comer.', hint: 'no quiere comer', note: 'Ella no quiere comer.' },
+          { kind: '+', ru: 'Они хотят жить рядом с морем.', en: 'Ellos quieren vivir cerca del mar.', hint: 'рядом с морем = cerca del mar', note: 'Ellos quieren vivir cerca del mar.' },
+          { kind: '?', ru: 'Ты можешь повторить?', en: '¿Tú puedes repetir?', hint: 'повторить = repetir', note: '¿Tú puedes repetir?' },
+          { kind: '+', ru: 'Мы должны закончить проект.', en: 'Nosotros tenemos que terminar el proyecto.', hint: 'закончить = terminar', note: 'Nosotros tenemos que terminar el proyecto.' }
+        ]
+      },
+      {
+        id: 'ES_L5',
+        level: 'A1',
+        title: 'Урок 5. Конструкция Gustar (Мне нравится...) и будущее Ir a',
+        subtitle: 'Говорим о вкусах (me gusta / me gustan) и ближайших планах (voy a hacer)',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Конструкция</th>
+                <th class="p-2">Правило</th>
+                <th class="p-2">Пример</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200">
+              <tr><td class="p-2 font-mono text-emerald-300"><b>Me / Te / Le gusta(n)</b></td><td class="p-2">gusta + ед.ч. / глагол · gustan + мн.ч.</td><td class="p-2">Me gusta el café. Me gustan los libros.</td></tr>
+              <tr><td class="p-2 font-mono text-cyan-300"><b>Voy / Vas / Va a</b> + V1</td><td class="p-2">Собираюсь что-то сделать (план)</td><td class="p-2">Voy a viajar mañana.</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: 'me gusta', ru: 'мне нравится' },
+          { en: 'te gusta', ru: 'тебе нравится' },
+          { en: 'voy a', ru: 'я собираюсь' },
+          { en: 'vas a', ru: 'ты собираешься' },
+          { en: 'mañana', ru: 'завтра' },
+          { en: 'esta noche', ru: 'сегодня вечером' }
+        ],
+        drills: [
+          { kind: '+', ru: 'Мне нравится этот город.', en: 'Me gusta esta ciudad.', hint: 'esta ciudad (ед.ч.) → me gusta', note: 'Буквально: «Этот город нравится мне».' },
+          { kind: '?', ru: 'Тебе нравится испанская музыка?', en: '¿Te gusta la música española?', hint: 'Тебе = Te', note: '¿Te gusta la música española?' },
+          { kind: '-', ru: 'Мне не нравится холодная погода.', en: 'No me gusta el clima frío.', hint: 'No ставится перед me', note: 'No me gusta el clima frío.' },
+          { kind: '+', ru: 'Мне нравятся эти туфли.', en: 'Me gustan estos zapatos.', hint: 'Множественное число → gustan', note: 'Так как zapatos во мн. числе, глагол получает -n: gustan.' },
+          { kind: '+', ru: 'Мне нравится путешествовать.', en: 'Me gusta viajar.', hint: 'С глаголом всегда me gusta', note: 'Me gusta viajar.' },
+          { kind: '+', ru: 'Я собираюсь работать завтра.', en: 'Yo voy a trabajar mañana.', hint: 'voy a + инфинитив', note: 'Ближайшее будущее строится через ir + a + инфинитив.' },
+          { kind: '?', ru: 'Что ты собираешься делать сегодня вечером?', en: '¿Qué vas a hacer esta noche?', hint: 'tú → vas a hacer', note: '¿Qué vas a hacer esta noche?' },
+          { kind: '-', ru: 'Я не собираюсь покупать это.', en: 'Yo no voy a comprar esto.', hint: 'no voy a comprar', note: 'Yo no voy a comprar esto.' },
+          { kind: '+', ru: 'Она собирается позвонить мне.', en: 'Ella va a llamarme.', hint: 'ella → va a', note: 'Ella va a llamarme.' },
+          { kind: '+', ru: 'Мы собираемся ужинать в ресторане.', en: 'Nosotros vamos a cenar en el restaurante.', hint: 'nosotros → vamos a', note: 'Nosotros vamos a cenar en el restaurante.' },
+          { kind: '?', ru: 'Куда вы собираетесь поехать?', en: '¿Adónde van a viajar ustedes?', hint: 'Куда = Adónde, ustedes → van a', note: '¿Adónde van a viajar ustedes?' },
+          { kind: '+', ru: 'Ему нравится готовить.', en: 'A él le gusta cocinar.', hint: 'Ему = le gusta', note: 'A él le gusta cocinar.' },
+          { kind: '-', ru: 'Нам не нравится ждать.', en: 'No nos gusta esperar.', hint: 'Нам = nos gusta', note: 'No nos gusta esperar.' },
+          { kind: '+', ru: 'Я собираюсь учить новые слова.', en: 'Yo voy a estudiar palabras nuevas.', hint: 'voy a estudiar', note: 'Yo voy a estudiar palabras nuevas.' },
+          { kind: '?', ru: 'Ты собираешься пойти с нами?', en: '¿Tú vas a ir con nosotros?', hint: 'с нами = con nosotros', note: '¿Tú vas a ir con nosotros?' },
+          { kind: '+', ru: 'Мне очень нравится этот ресторан.', en: 'Me gusta mucho este restaurante.', hint: 'очень нравится = me gusta mucho', note: 'С глаголами используется mucho, а не muy!' },
+          { kind: '-', ru: 'Они не собираются оставаться здесь.', en: 'Ellos no van a quedarse aquí.', hint: 'no van a', note: 'Ellos no van a quedarse aquí.' },
+          { kind: '+', ru: 'Я собираюсь отдохнуть на выходных.', en: 'Yo voy a descansar el fin de semana.', hint: 'на выходных = el fin de semana', note: 'Yo voy a descansar el fin de semana.' },
+          { kind: '?', ru: 'Тебе нравятся эти фильмы?', en: '¿Te gustan estas películas?', hint: 'películas (мн.ч.) → gustan', note: '¿Te gustan estas películas?' },
+          { kind: '+', ru: 'Завтра будет хороший день.', en: 'Mañana va a ser un buen día.', hint: 'va a ser', note: 'Mañana va a ser un buen día.' },
+          { kind: '-', ru: 'Мне не нравится этот фильм.', en: 'No me gusta esta película.', hint: 'No me gusta...', note: 'No me gusta esta película.' },
+          { kind: '+', ru: 'Мы собираемся купить билеты онлайн.', en: 'Nosotros vamos a comprar los boletos en línea.', hint: 'vamos a comprar', note: 'Nosotros vamos a comprar los boletos en línea.' },
+          { kind: '?', ru: 'Когда ты собираешься приехать?', en: '¿Cuándo vas a llegar tú?', hint: 'приехать = llegar', note: '¿Cuándo vas a llegar tú?' },
+          { kind: '+', ru: 'Мне нравится пить утренний кофе.', en: 'Me gusta tomar café por la mañana.', hint: 'утром = por la mañana', note: 'Me gusta tomar café por la mañana.' }
+        ]
+      },
+
+      // -------------------- УРОВЕНЬ A2 / B1 --------------------
+      {
+        id: 'ES_L6',
+        level: 'A2',
+        title: 'Урок 6. Прошедшее время (Pretérito Indefinido: ayer / anoche)',
+        subtitle: 'Рассказываем о завершённых событиях в прошлом: trabajé, comí, fui, hice',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Тип глагола</th>
+                <th class="p-2">Yo / Tú</th>
+                <th class="p-2">Él, Ella / Nosotros / Ellos</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200 font-mono">
+              <tr><td class="p-2 text-emerald-300">-ar (hablar)</td><td class="p-2">hablé · hablaste</td><td class="p-2">habló · hablamos · hablaron</td></tr>
+              <tr><td class="p-2 text-cyan-300">-er / -ir (comer)</td><td class="p-2">comí · comiste</td><td class="p-2">comió · comimos · comieron</td></tr>
+              <tr><td class="p-2 text-amber-300">ir / ser (неправ.)</td><td class="p-2">fui · fuiste</td><td class="p-2">fue · fuimos · fueron</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: 'ayer', ru: 'вчера' },
+          { en: 'anoche', ru: 'вчера вечером' },
+          { en: 'trabajé', ru: 'я работал' },
+          { en: 'fui', ru: 'я ходил / ездил' },
+          { en: 'compré', ru: 'я купил' },
+          { en: 'hice', ru: 'я сделал' }
+        ],
+        drills: [
+          { kind: '+', ru: 'Я работал вчера.', en: 'Yo trabajé ayer.', hint: 'trabajar (yo) → trabajé', note: 'Ударение на последний слог: trabajé.' },
+          { kind: '?', ru: 'Ты работал вчера?', en: '¿Tú trabajaste ayer?', hint: 'tú → trabajaste', note: '¿Tú trabajaste ayer?' },
+          { kind: '-', ru: 'Я не работал вчера.', en: 'Yo no trabajé ayer.', hint: 'no trabajé', note: 'Yo no trabajé ayer.' },
+          { kind: '+', ru: 'Я ходил в офис вчера.', en: 'Yo fui a la oficina ayer.', hint: 'ir (yo) → fui', note: 'Глагол ir в прошедшем времени: fui.' },
+          { kind: '?', ru: 'Куда ты ходил вчера?', en: '¿Adónde fuiste tú ayer?', hint: 'tú → fuiste', note: '¿Adónde fuiste tú ayer?' },
+          { kind: '+', ru: 'Мы купили новую машину.', en: 'Nosotros compramos un coche nuevo.', hint: 'nosotros → compramos', note: 'У -ar в мы форма совпадает с настоящим временем.' },
+          { kind: '?', ru: 'Что ты купил?', en: '¿Qué compraste tú?', hint: 'tú → compraste', note: '¿Qué compraste tú?' },
+          { kind: '-', ru: 'Она не позвонила мне вчера.', en: 'Ella no me llamó ayer.', hint: 'ella → llamó', note: 'Ella no me llamó ayer.' },
+          { kind: '+', ru: 'Я сделал свою работу.', en: 'Yo hice mi trabajo.', hint: 'hacer (yo) → hice', note: 'Неправильный глагол hacer → hice.' },
+          { kind: '?', ru: 'Что ты сделал вчера вечером?', en: '¿Qué hiciste anoche?', hint: 'tú → hiciste', note: '¿Qué hiciste anoche?' },
+          { kind: '+', ru: 'Мы поужинали в хорошем ресторане.', en: 'Nosotros cenamos en un buen restaurante.', hint: 'cenamos', note: 'Nosotros cenamos en un buen restaurante.' },
+          { kind: '-', ru: 'Они не пришли на встречу.', en: 'Ellos no vinieron a la reunión.', hint: 'venir → vinieron', note: 'Ellos no vinieron a la reunión.' },
+          { kind: '+', ru: 'Он приехал в Мадрид на прошлой неделе.', en: 'Él llegó a Madrid la semana pasada.', hint: 'на прошлой неделе = la semana pasada', note: 'Él llegó a Madrid la semana pasada.' },
+          { kind: '?', ru: 'Ты видел этот фильм?', en: '¿Tú viste esta película?', hint: 'ver (tú) → viste', note: '¿Tú viste esta película?' },
+          { kind: '+', ru: 'Я видел его вчера.', en: 'Yo lo vi ayer.', hint: 'ver (yo) → vi, его = lo', note: 'Yo lo vi ayer.' },
+          { kind: '-', ru: 'Мы не поняли вопрос.', en: 'Nosotros no entendimos la pregunta.', hint: 'entender → entendimos', note: 'Nosotros no entendimos la pregunta.' },
+          { kind: '+', ru: 'Встреча была отличной.', en: 'La reunión fue excelente.', hint: 'ser → fue', note: 'La reunión fue excelente.' },
+          { kind: '?', ru: 'Когда вы приехали?', en: '¿Cuándo llegaron ustedes?', hint: 'ustedes → llegaron', note: '¿Cuándo llegaron ustedes?' },
+          { kind: '+', ru: 'Я забронировал отель онлайн.', en: 'Yo reservé el hotel en línea.', hint: 'reservar → reservé', note: 'Yo reservé el hotel en línea.' },
+          { kind: '-', ru: 'Я не забыл о встрече.', en: 'Yo no olvidé la reunión.', hint: 'olvidar → olvidé', note: 'Yo no olvidé la reunión.' },
+          { kind: '+', ru: 'Она написала сообщение.', en: 'Ella escribió un mensaje.', hint: 'escribir → escribió', note: 'Ella escribió un mensaje.' },
+          { kind: '?', ru: 'Ты заплатил за ужин?', en: '¿Tú pagaste la cena?', hint: 'pagar → pagaste', note: '¿Tú pagaste la cena?' },
+          { kind: '+', ru: 'Мы отлично провели время.', en: 'Nosotros pasamos un tiempo genial.', hint: 'pasamos', note: 'Nosotros pasamos un tiempo genial.' },
+          { kind: '-', ru: 'Он не ответил на звонок.', en: 'Él no contestó la llamada.', hint: 'contestar → contestó', note: 'Él no contestó la llamada.' }
+        ]
+      },
+      {
+        id: 'ES_L7',
+        level: 'B1',
+        title: 'Урок 7. Живые разговорные выражения на испанском (¡No pasa nada! / ¡Vale!)',
+        subtitle: 'Повседневные фразы носителей: ¡Claro que sí!, ¡No te preocupes!, ¡Qué guay!',
+        matrixHtml: `
+          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
+            <thead>
+              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
+                <th class="p-2">Выражение ES</th>
+                <th class="p-2">Реальный смысл</th>
+                <th class="p-2">Пример</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-200">
+              <tr><td class="p-2 font-mono text-emerald-300"><b>¡No pasa nada! / ¡Vale!</b></td><td class="p-2">Ничего страшного! / Договорились!</td><td class="p-2">Perdón por llegar tarde. — ¡No pasa nada!</td></tr>
+              <tr><td class="p-2 font-mono text-cyan-300"><b>¡Claro que sí! / ¡Por supuesto!</b></td><td class="p-2">Конечно да! / Разумеется!</td><td class="p-2">¿Vamos a tomar un café? — ¡Claro que sí!</td></tr>
+              <tr><td class="p-2 font-mono text-amber-300"><b>¡Qué bien! / ¡Genial!</b></td><td class="p-2">Как здорово! / Отлично!</td><td class="p-2">Ya terminé el proyecto. — ¡Qué bien!</td></tr>
+            </tbody>
+          </table>`,
+        vocabChips: [
+          { en: '¡No pasa nada!', ru: 'Ничего страшного!' },
+          { en: '¡Claro que sí!', ru: 'Конечно да!' },
+          { en: '¡Vale!', ru: 'Ладно / Договорились!' },
+          { en: 'No tengo ni idea', ru: 'Понятия не имею' },
+          { en: 'tomar algo', ru: 'выпить / перекусить' },
+          { en: 'quedamos', ru: 'договоримся о встрече' }
+        ],
+        drills: [
+          { kind: '+', ru: 'Ничего страшного, всё хорошо.', en: 'No pasa nada todo está bien.', hint: 'Ничего страшного = No pasa nada', note: 'Самая частая дружеская реакция в Испании и Латинской Америке.' },
+          { kind: '+', ru: 'Конечно да, я согласен!', en: 'Claro que sí estoy de acuerdo.', hint: 'согласен = estoy de acuerdo', note: 'Claro que sí — энергичное «Конечно!»' },
+          { kind: '+', ru: 'Договорились, увидимся завтра!', en: 'Vale nos vemos mañana.', hint: 'увидимся = nos vemos', note: 'Vale — универсальное «ок / договорились».' },
+          { kind: '+', ru: 'Я понятия не имею, где он.', en: 'No tengo ni idea de dónde está.', hint: 'понятия не имею = no tengo ni idea', note: 'No tengo ni idea de dónde está.' },
+          { kind: '?', ru: 'Хочешь пойти перекусить и поболтать?', en: '¿Quieres ir a tomar algo y charlar?', hint: 'поболтать = charlar', note: '¿Quieres ir a tomar algo y charlar?' },
+          { kind: '+', ru: 'Не переживай из-за этого.', en: 'No te preocupes por eso.', hint: 'не переживай = no te preocupes', note: 'No te preocupes por eso.' },
+          { kind: '+', ru: 'Это было проще простого!', en: 'Eso fue pan comido.', hint: 'проще простого = pan comido', note: 'Идиома pan comido (буквально «съеденный хлеб») = проще простого.' },
+          { kind: '+', ru: 'Моя ошибка, извини.', en: 'Culpa mía perdona.', hint: 'моя вина/ошибка = culpa mía', note: 'Culpa mía, perdona.' },
+          { kind: '+', ru: 'Держи меня в курсе.', en: 'Mantenme al tanto.', hint: 'держать в курсе = mantener al tanto', note: 'Mantenme al tanto.' },
+          { kind: '+', ru: 'Как здорово, поздравляю!', en: 'Qué bien felicidades.', hint: 'поздравляю = felicidades', note: 'Qué bien, felicidades.' },
+          { kind: '?', ru: 'Как жизнь? Что нового?', en: '¿Qué tal? ¿Qué hay de nuevo?', hint: 'Как дела / что нового', note: '¿Qué tal? ¿Qué hay de nuevo?' },
+          { kind: '+', ru: 'На сегодня закругляемся.', en: 'Por hoy lo dejamos aquí.', hint: 'оставим на этом = lo dejamos aquí', note: 'Por hoy lo dejamos aquí.' },
+          { kind: '+', ru: 'Разумеется, без проблем.', en: 'Por supuesto sin problema.', hint: 'без проблем = sin problema', note: 'Por supuesto, sin problema.' },
+          { kind: '+', ru: 'Я очень устал и иду спать.', en: 'Estoy muy cansado y me voy a dormir.', hint: 'иду спать = me voy a dormir', note: 'Estoy muy cansado y me voy a dormir.' },
+          { kind: '+', ru: 'Давай созвонимся на следующей неделе.', en: 'Hablamos la próxima semana.', hint: 'на следующей неделе = la próxima semana', note: 'Hablamos la próxima semana.' },
+          { kind: '+', ru: 'Звучит как отличный план!', en: 'Suena como un plan genial.', hint: 'звучит = suena', note: 'Suena como un plan genial.' },
+          { kind: '-', ru: 'Не стоит волноваться.', en: 'No hace falta preocuparse.', hint: 'не нужно = no hace falta', note: 'No hace falta preocuparse.' },
+          { kind: '+', ru: 'Я полностью согласен с тобой.', en: 'Estoy totalmente de acuerdo contigo.', hint: 'с тобой = contigo', note: 'Estoy totalmente de acuerdo contigo.' },
+          { kind: '+', ru: 'Да ладно, не может быть!', en: 'No me digas en serio.', hint: 'серьёзно? = en serio', note: '¡No me digas! ¿En serio?' },
+          { kind: '+', ru: 'Мне нужно немного расслабиться.', en: 'Necesito relajarme un poco.', hint: 'расслабиться = relajarme', note: 'Necesito relajarme un poco.' },
+          { kind: '?', ru: 'Во сколько мы встречаемся?', en: '¿A qué hora quedamos?', hint: 'встречаемся / договариваемся = quedamos', note: '¿A qué hora quedamos?' },
+          { kind: '+', ru: 'Я скоро вернусь.', en: 'Vuelvo enseguida.', hint: 'вернусь сразу = vuelvo enseguida', note: 'Vuelvo enseguida.' },
+          { kind: '+', ru: 'Это стоит целое состояние.', en: 'Esto cuesta un ojo de la cara.', hint: 'очень дорого = un ojo de la cara', note: 'Испанская идиома для очень дорогой вещи.' },
+          { kind: '+', ru: 'Удачи тебе сегодня!', en: 'Mucha suerte hoy.', hint: 'удачи = mucha suerte', note: '¡Mucha suerte hoy!' }
+        ]
+      }
+    ];
+
+    const SPANISH_SUBTOPICS = {
+      scenarios: [
+        {
+          id: 'coffee',
+          label: '☕ Кафе в Мадриде',
+          promptContext: 'Roleplay at a cozy cafe in Madrid. You are the barista, user is ordering coffee and breakfast.',
+          openingEn: "¡Hola! Bienvenido a nuestro café. ¿Qué te pongo hoy?",
+          openingRu: "Привет! Добро пожаловать в наше кафе. Что тебе приготовить сегодня?",
+          words: [
+            { en: '¿Qué te pongo?', ipa: '/ke te ˈpoŋ.ɡo/', ru: 'Что вам принести / приготовить?', ex: '¿Qué te pongo para desayunar?' },
+            { en: 'para llevar', ipa: '/ˈpa.ɾa ʎeˈβaɾ/', ru: 'с собой (на вынос)', ex: 'Un café con leche para llevar, por favor.' }
+          ]
+        },
+        {
+          id: 'airport',
+          label: '✈️ Аэропорт',
+          promptContext: 'Roleplay at airport check-in in Spain. You are the airline agent.',
+          openingEn: "¡Hola! Bienvenido a facturación. ¿Adónde viajas hoy?",
+          openingRu: "Привет! Добро пожаловать на регистрацию. Куда вы сегодня летите?",
+          words: [
+            { en: 'tarjeta de embarque', ipa: '/taɾˈxe.ta ðe emˈbaɾ.ke/', ru: 'посадочный талон', ex: 'Aquí tiene su tarjeta de embarque.' },
+            { en: 'equipaje de mano', ipa: '/e.kiˈpa.xe ðe ˈma.no/', ru: 'ручная кладь', ex: 'Solo llevo equipaje de mano.' }
+          ]
+        },
+        {
+          id: 'hotel',
+          label: '🏨 Отель',
+          promptContext: 'Roleplay at a hotel reception in Barcelona. You are helping the guest check in.',
+          openingEn: "¡Hola! Bienvenido al hotel. ¿Tienes una reserva?",
+          openingRu: "Привет! Добро пожаловать в отель. У вас есть бронь?",
+          words: [
+            { en: 'una reserva', ipa: '/ˈu.na reˈseɾ.βa/', ru: 'бронирование', ex: 'Tengo una reserva para tres noches.' },
+            { en: 'la habitación', ipa: '/la a.βi.taˈθjon/', ru: 'номер в отеле', ex: 'La habitación está lista.' }
+          ]
+        },
+        {
+          id: 'es_slang',
+          label: '🇪🇸 Живой сленг ES',
+          promptContext: 'Casual chat with a friendly Spanish speaker using natural everyday expressions (¡Vale!, ¡No pasa nada!, ¡Claro que sí!, tomar algo, quedar).',
+          openingEn: "¡Hola! ¿Qué tal? ¿Quieres quedar luego para tomar algo?",
+          openingRu: "Привет! Как дела? Хочешь встретиться попозже перекусить?",
+          words: [
+            { en: '¿Qué tal?', ipa: '/ke tal/', ru: 'Как дела?', ex: '¡Hola! ¿Qué tal todo?' },
+            { en: 'tomar algo', ipa: '/toˈmaɾ ˈal.ɣo/', ru: 'выпить / перекусить', ex: 'Vamos a tomar algo esta tarde.' },
+            { en: '¡No pasa nada!', ipa: '/no ˈpa.sa ˈna.ða/', ru: 'Ничего страшного!', ex: '¿Llegas tarde? ¡No pasa nada!' }
+          ]
+        }
+      ],
+      grammar: [
+        {
+          id: 'ser_estar',
+          label: '⚖️ Ser vs Estar',
+          promptContext: 'Grammar practice distinguishing Ser vs Estar in short conversational questions.',
+          openingEn: "¡Practiquemos Ser y Estar! ¿De dónde eres y dónde estás ahora?",
+          openingRu: "Потренируем Ser и Estar! Откуда ты и где ты находишься сейчас?",
+          words: [
+            { en: 'soy de...', ipa: '/soi ðe/', ru: 'я из...', ex: 'Yo soy de Moscú.' },
+            { en: 'estoy en...', ipa: '/esˈtoi en/', ru: 'я нахожусь в...', ex: 'Ahora estoy en casa.' }
+          ]
+        },
+        {
+          id: 'past_es',
+          label: '🕒 Прошедшее время',
+          promptContext: 'Grammar practice using Pretérito Indefinido (ayer, anoche) in simple questions.',
+          openingEn: "¡Practiquemos el pasado! ¿Qué hiciste ayer por la mañana?",
+          openingRu: "Потренируем прошедшее время! Что ты делал вчера утром?",
+          words: [
+            { en: 'ayer', ipa: '/aˈʝeɾ/', ru: 'вчера', ex: 'Ayer trabajé mucho.' },
+            { en: 'anoche', ipa: '/aˈno.tʃe/', ru: 'вчера вечером', ex: 'Anoche cené en casa.' }
+          ]
+        }
+      ]
+    };
+
+    const SPANISH_CONFUSION_MAP = {
+      'soy': ['estoy', 'es', 'eres'],
+      'estoy': ['soy', 'está', 'estás'],
+      'es': ['está', 'soy', 'son'],
+      'está': ['es', 'estoy', 'están'],
+      'tengo': ['tienes', 'tiene', 'soy'],
+      'tienes': ['tengo', 'tiene', 'eres'],
+      'tiene': ['tengo', 'tienes', 'es'],
+      'quiero': ['quieres', 'quiere', 'puedo'],
+      'puedo': ['puedes', 'puede', 'quiero'],
+      'voy': ['vas', 'va', 'fui'],
+      'vas': ['voy', 'va', 'fuiste'],
+      'va': ['voy', 'vas', 'fue'],
+      'en': ['a', 'de', 'con', 'por'],
+      'a': ['en', 'de', 'por', 'para'],
+      'de': ['en', 'a', 'con', 'por'],
+      'por': ['para', 'en', 'de', 'con'],
+      'para': ['por', 'a', 'en', 'de'],
+      'el': ['la', 'los', 'las', 'un'],
+      'la': ['el', 'las', 'los', 'una'],
+      'un': ['una', 'el', 'la'],
+      'una': ['un', 'la', 'el'],
+      'gusta': ['gustan', 'quiero', 'tengo'],
+      'gustan': ['gusta', 'quieren', 'tienen'],
+      'ayer': ['mañana', 'hoy', 'anoche'],
+      'mañana': ['ayer', 'hoy', 'ahora'],
+      'hoy': ['ayer', 'mañana', 'ahora'],
+      'trabajé': ['trabajo', 'trabajó', 'trabajas'],
+      'fui': ['voy', 'fue', 'fuiste']
+    };
+
+    const SPANISH_getActiveGenericDistractors() = [
+      'no', 'en', 'a', 'de', 'el', 'la', 'un', 'una', 'muy', 'mucho', 'hoy', 'ayer', 'aquí', 'con', 'que'
+    ];
+
     // ==================== КОНСТАНТЫ, ПЕРСОНЫ И ТЕМЫ ====================
     const STORAGE_KEY = 'alex_ai_tutor_state_v7';
     const RATES = [0.9, 1.0, 0.75];
@@ -2545,7 +3057,29 @@
       return `${y}-${m}-${day}`;
     }
 
+    const DEFAULT_ES_BUCKET = {
+      level: 'A1',
+      levelConfirmed: false,
+      completedLessons: [],
+      lessonBestScores: {},
+      lessonProgress: {},
+      passedLevelExams: [],
+      mistakeDrills: [],
+      mode: 'placement',
+      subtopic: {
+        scenarios: 'coffee',
+        grammar: 'ser_estar'
+      },
+      placementStep: 1,
+      vocab: [
+        { id: 'es_w1', en: '¡No pasa nada!', ipa: '/no ˈpa.sa ˈna.ða/', ru: 'Ничего страшного!', ex: '¿Llegas tarde? ¡No pasa nada!', learned: false },
+        { id: 'es_w2', en: 'Mucho gusto', ipa: '/ˈmu.tʃo ˈɣus.to/', ru: 'Очень приятно', ex: 'Hola, soy Alex. ¡Mucho gusto!', learned: true }
+      ],
+      history: []
+    };
+
     const DEFAULT_STATE = {
+      targetLang: 'en',
       level: 'A2',
       levelConfirmed: false,
       streak: 1,
@@ -2566,6 +3100,7 @@
         grammar: 'past_present'
       },
       placementStep: 1,
+      esData: deepCopy(DEFAULT_ES_BUCKET),
       voiceGender: 'male',
       ttsEngine: 'gemini',
       autoSpeak: true,
@@ -2659,6 +3194,131 @@
     }
 
     let state = loadState();
+
+    function getActiveCourseLessons() {
+      return state.targetLang === 'es' ? SPANISH_COURSE_LESSONS : COURSE_LESSONS;
+    }
+    function getActiveSubtopicsMap() {
+      return state.targetLang === 'es' ? SPANISH_SUBTOPICS : SUBTOPICS;
+    }
+    function getActiveConfusionMap() {
+      return state.targetLang === 'es' ? SPANISH_CONFUSION_MAP : CONFUSION_MAP;
+    }
+    function getActiveGenericDistractors() {
+      return state.targetLang === 'es' ? SPANISH_getActiveGenericDistractors() : getActiveGenericDistractors();
+    }
+    function getTargetLangBcp47() {
+      return state.targetLang === 'es' ? 'es-ES' : 'en-US';
+    }
+    function getTargetLangLabelRu() {
+      return state.targetLang === 'es' ? 'испанский' : 'английский';
+    }
+    function getTargetLangNameEn() {
+      return state.targetLang === 'es' ? 'Spanish' : 'American English';
+    }
+
+    function switchTargetLanguage(nextLang) {
+      if (nextLang !== 'en' && nextLang !== 'es') return;
+      if (state.targetLang === nextLang) return;
+
+      stopAllAudio();
+      // Сохраняем текущее состояние в соответствующий слот перед переключением
+      const snapshot = {
+        level: state.level,
+        levelConfirmed: state.levelConfirmed,
+        completedLessons: deepCopy(state.completedLessons || []),
+        lessonBestScores: deepCopy(state.lessonBestScores || {}),
+        lessonProgress: deepCopy(state.lessonProgress || {}),
+        passedLevelExams: deepCopy(state.passedLevelExams || []),
+        mistakeDrills: deepCopy(state.mistakeDrills || []),
+        mode: state.mode,
+        subtopic: deepCopy(state.subtopic || {}),
+        placementStep: state.placementStep,
+        vocab: deepCopy(state.vocab || []),
+        history: deepCopy(state.history || [])
+      };
+
+      if (state.targetLang === 'en') {
+        state._enBackup = snapshot;
+        const es = state.esData || deepCopy(DEFAULT_ES_BUCKET);
+        Object.assign(state, deepCopy(es));
+      } else {
+        state.esData = snapshot;
+        const en = state._enBackup || {
+          level: 'A2',
+          levelConfirmed: false,
+          completedLessons: [],
+          lessonBestScores: {},
+          lessonProgress: {},
+          passedLevelExams: [],
+          mistakeDrills: [],
+          mode: 'placement',
+          subtopic: { scenarios: 'coffee', grammar: 'past_present' },
+          placementStep: 1,
+          vocab: deepCopy(DEFAULT_STATE.vocab),
+          history: []
+        };
+        Object.assign(state, deepCopy(en));
+      }
+
+      state.targetLang = nextLang;
+      if (speechRec) {
+        speechRec.lang = getTargetLangBcp47();
+      }
+
+      saveState(true);
+      syncTargetLangUI();
+      syncPersonaUI();
+      updateVocabCounters();
+      updateMistakeCounters();
+      renderSubtopicPicker();
+      updateModeInfoUI();
+
+      if (!state.history.length) {
+        startMode(state.mode || 'placement', false);
+      } else {
+        renderChat();
+      }
+      if (!document.getElementById('tab-lessons').classList.contains('hidden')) renderLessonsMap();
+      if (!document.getElementById('tab-vocab').classList.contains('hidden')) renderVocab();
+      if (!document.getElementById('tab-progress').classList.contains('hidden')) renderProgress();
+
+      showToast(nextLang === 'es' ? '🇪🇸 Язык переключён на испанский' : '🇺🇸 Язык переключён на английский');
+    }
+
+    function syncTargetLangUI() {
+      const isEs = state.targetLang === 'es';
+      document.querySelectorAll('.target-lang-btn').forEach(btn => {
+        const active = btn.dataset.targetLang === state.targetLang;
+        btn.className = active
+          ? (isEs
+              ? 'target-lang-btn px-2 py-1 rounded-lg text-[11px] font-bold bg-amber-600 text-white transition whitespace-nowrap'
+              : 'target-lang-btn px-2 py-1 rounded-lg text-[11px] font-bold bg-indigo-600 text-white transition whitespace-nowrap')
+          : 'target-lang-btn px-2 py-1 rounded-lg text-[11px] font-bold text-slate-400 hover:text-white transition whitespace-nowrap';
+      });
+
+      const courseHeading = document.querySelector('#lessons-map-view h2');
+      const courseSub = document.querySelector('#lessons-map-view p.text-xs.text-slate-400');
+      if (courseHeading) {
+        courseHeading.textContent = isEs
+          ? 'Интенсив-курс «Полиглот» — Испанский (A0 → B1)'
+          : 'Интенсив-курс «Полиглот» — Английский (A0 → B1)';
+      }
+      if (courseSub) {
+        courseSub.textContent = isEs
+          ? '7 базовых уроков испанского (включая живой сленг), экзамены уровней и аудирование'
+          : '17 уроков (включая живой US сленг), экзамены уровней и аудирование';
+      }
+
+      const slangBtn = document.getElementById('toggle-slang-style-btn');
+      if (slangBtn) {
+        const isSlang = Boolean(state.casualSlangMode);
+        slangBtn.textContent = isEs
+          ? (isSlang ? '🇪🇸 Сленг: ВКЛ' : '🇪🇸 Сленг: ВЫКЛ')
+          : (isSlang ? '🇺🇸 Сленг: ВКЛ' : '🇺🇸 Сленг: ВЫКЛ');
+      }
+    }
+
     let isSending = false;
     let isSpeakingNow = false;
     let isListeningNow = false;
@@ -2799,6 +3459,9 @@
         sequentialUnlock: Boolean(state.sequentialUnlock),
         hideCompletedLessons: Boolean(state.hideCompletedLessons),
         useDistractors: state.useDistractors !== false,
+        targetLang: state.targetLang || 'en',
+        esData: state.esData || deepCopy(DEFAULT_ES_BUCKET),
+        _enBackup: state._enBackup || null,
         casualSlangMode: Boolean(state.casualSlangMode),
         mistakeDrills: (state.mistakeDrills || []).map(sanitizeMistakeItem).filter(Boolean),
         voiceGender: state.voiceGender,
@@ -3215,7 +3878,11 @@
       avatarInnerEl.innerHTML = svgDesktop;
       avatarMobileInnerEl.innerHTML = svgMobile;
 
-      document.querySelectorAll('.voice-gender-btn').forEach(btn => {
+      document.querySelectorAll('.target-lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTargetLanguage(btn.dataset.targetLang));
+    });
+
+    document.querySelectorAll('.voice-gender-btn').forEach(btn => {
         const active = btn.dataset.voice === state.voiceGender;
         btn.className = active
           ? (isFemale
@@ -3291,6 +3958,14 @@
       if (!voices || !voices.length) return null;
 
       const persona = PERSONAS[gender] || PERSONAS.male;
+      if (state.targetLang === 'es') {
+        const esVoices = voices.filter(v => /^es/i.test(v.lang));
+        const maleEs = /jorge|diego|carlos|juan|pablo|alvaro|male/i;
+        const femaleEs = /monica|paulina|elena|laura|sabina|helena|female|lucia/i;
+        const exactEs = esVoices.find(v => gender === 'female' ? femaleEs.test(v.name) : maleEs.test(v.name));
+        return exactEs || esVoices[0] || null;
+      }
+
       const usVoices = voices.filter(v => /en[-_]US/i.test(v.lang));
       const enVoices = usVoices.length ? usVoices : voices.filter(v => /^en/i.test(v.lang));
 
@@ -3312,7 +3987,7 @@
         return;
       }
       const utter = new SpeechSynthesisUtterance(cleanText);
-      utter.lang = 'en-US';
+      utter.lang = getTargetLangBcp47();
       utter.rate = rate;
 
       const voice = pickBrowserUSVoice(state.voiceGender);
@@ -3380,7 +4055,9 @@
             {
               role: 'user',
               parts: [{
-                text: `Read the following English text aloud clearly and naturally with a friendly General American (US) accent. Do not add any extra words:\n\n${cleanText}`
+                text: state.targetLang === 'es'
+                  ? `Read the following Spanish text aloud clearly and naturally with a friendly native Spanish accent. Do not add any extra words:\n\n${cleanText}`
+                  : `Read the following English text aloud clearly and naturally with a friendly General American (US) accent. Do not add any extra words:\n\n${cleanText}`
               }]
             }
           ],
@@ -3559,7 +4236,7 @@
 
     function isLessonUnlocked(lessonIndex, completedSet) {
       if (!state.sequentialUnlock || lessonIndex === 0) return true;
-      const prevLesson = COURSE_LESSONS[lessonIndex - 1];
+      const prevLesson = getActiveCourseLessons()[lessonIndex - 1];
       return prevLesson ? completedSet.has(prevLesson.id) : true;
     }
 
@@ -3571,7 +4248,7 @@
       const passedSet = new Set(state.passedLevelExams || []);
 
       LEVEL_META_INFO.forEach(info => {
-        const blockLessons = COURSE_LESSONS.filter(l => l.level === info.level);
+        const blockLessons = getActiveCourseLessons().filter(l => l.level === info.level);
         const doneInBlock = blockLessons.filter(l => completedSet.has(l.id)).length;
         const allBlockDone = doneInBlock === blockLessons.length;
         const examPassed = passedSet.has(info.level);
@@ -3628,7 +4305,7 @@
       }
 
       const completedSet = new Set(state.completedLessons || []);
-      document.getElementById('lessons-completed-pill').textContent = `Пройдено: ${completedSet.size} из ${COURSE_LESSONS.length}`;
+      document.getElementById('lessons-completed-pill').textContent = `Пройдено: ${completedSet.size} из ${getActiveCourseLessons().length}`;
 
       renderLevelExams(completedSet);
 
@@ -3640,12 +4317,12 @@
 
       const filteredLessons = levelFilter === 'ALL'
         ? COURSE_LESSONS
-        : COURSE_LESSONS.filter(l => l.level === levelFilter);
+        : getActiveCourseLessons().filter(l => l.level === levelFilter);
 
       let hiddenCompletedCount = 0;
 
       filteredLessons.forEach(lesson => {
-        const globalIdx = COURSE_LESSONS.findIndex(l => l.id === lesson.id);
+        const globalIdx = getActiveCourseLessons().findIndex(l => l.id === lesson.id);
         const unlocked = isLessonUnlocked(globalIdx, completedSet);
         const done = completedSet.has(lesson.id);
         const bestPct = state.lessonBestScores?.[lesson.id] || 0;
@@ -3697,7 +4374,7 @@
 
         card.addEventListener('click', () => {
           if (!unlocked) {
-            const prev = COURSE_LESSONS[globalIdx - 1];
+            const prev = getActiveCourseLessons()[globalIdx - 1];
             showToast(`Сначала сдай предыдущий урок («${prev ? prev.title : ''}») на 80%+`);
             return;
           }
@@ -3761,7 +4438,7 @@
     }
 
     function openLesson(lessonId, forceRestart = false) {
-      const lesson = COURSE_LESSONS.find(l => l.id === lessonId);
+      const lesson = getActiveCourseLessons().find(l => l.id === lessonId);
       if (!lesson) return;
 
       isMistakeReviewMode = false;
@@ -3813,7 +4490,7 @@
     }
 
     function openLevelExam(levelCode) {
-      const blockLessons = COURSE_LESSONS.filter(l => l.level === levelCode);
+      const blockLessons = getActiveCourseLessons().filter(l => l.level === levelCode);
       if (!blockLessons.length) return;
 
       const pool = [];
@@ -3971,10 +4648,10 @@
       let variantA = '';
       for (let i = 0; i < tokens.length; i++) {
         const cleanTok = tokens[i].replace(/[^a-zA-Z']/g, '');
-        const lookupKey = /^[A-Z]/.test(cleanTok) && cleanTok !== 'I' && CONFUSION_MAP[cleanTok]
+        const lookupKey = /^[A-Z]/.test(cleanTok) && cleanTok !== 'I' && getActiveConfusionMap()[cleanTok]
           ? cleanTok
           : cleanTok.toLowerCase();
-        const pool = CONFUSION_MAP[lookupKey];
+        const pool = getActiveConfusionMap()[lookupKey];
         if (Array.isArray(pool) && pool.length) {
           const alt = pool.find(m => m.toLowerCase() !== cleanTok.toLowerCase());
           if (alt) {
@@ -4178,7 +4855,7 @@
       } else {
         srcEl.textContent = (isMistakeReviewMode || activeExamLevel) && cur?.lessonTitle
           ? `Из темы: ${cur.lessonTitle}`
-          : 'Переведи на английский';
+          : `Переведи на ${getTargetLangLabelRu()}`;
         ruEl.textContent = cur ? cur.ru : '';
         ruEl.className = 'text-base sm:text-lg font-bold text-white leading-snug';
       }
@@ -4404,7 +5081,7 @@
       'awesome': ['bad', 'boring', 'hard']
     };
 
-    const GENERIC_DISTRACTORS = [
+    const getActiveGenericDistractors() = [
       'to', 'the', 'a', 'in', 'on', 'at', 'for', 'is', 'are', 'do', 'does', 'did',
       'not', 'very', 'now', 'here', 'there', 'my', 'your', 'with', 'from', 'will', 'have'
     ];
@@ -4419,8 +5096,8 @@
         const clean = tok.replace(/[^a-zA-Z']/g, '');
         if (!clean) return;
         const isCap = /^[A-Z]/.test(clean) && clean !== 'I';
-        const lookupKey = isCap && CONFUSION_MAP[clean] ? clean : clean.toLowerCase();
-        const matches = CONFUSION_MAP[lookupKey];
+        const lookupKey = isCap && getActiveConfusionMap()[clean] ? clean : clean.toLowerCase();
+        const matches = getActiveConfusionMap()[lookupKey];
         if (Array.isArray(matches)) {
           matches.forEach(m => {
             const formatted = isCap && m !== 'I' ? (m.charAt(0).toUpperCase() + m.slice(1)) : m;
@@ -4457,7 +5134,7 @@
       const result = uniqueCandidates.slice(0, targetCount);
 
       if (result.length < targetCount) {
-        for (const g of shuffleArray(GENERIC_DISTRACTORS)) {
+        for (const g of shuffleArray(getActiveGenericDistractors())) {
           if (result.length >= targetCount) break;
           if (!seen.has(g.toLowerCase()) && !lowerExisting.has(g.toLowerCase())) {
             seen.add(g.toLowerCase());
@@ -4863,7 +5540,7 @@ Return strictly valid JSON:
 
     // ==================== РЕЖИМЫ, ПОДТЕМЫ И СТАРТОВЫЕ РЕПЛИКИ ЧАТА ====================
     function getActiveSubtopicObj(mode) {
-      const list = SUBTOPICS[mode];
+      const list = getActiveSubtopicsMap()[mode];
       if (!list) return null;
       const selectedId = state.subtopic?.[mode];
       return list.find(t => t.id === selectedId) || list[0];
@@ -4871,18 +5548,31 @@ Return strictly valid JSON:
 
     function getInitialTutorMessage(mode) {
       const p = PERSONAS[state.voiceGender] || PERSONAS.male;
+      const isEs = state.targetLang === 'es';
       if (mode === 'placement') {
-        return {
-          role: 'assistant',
-          english: `Hi! I'm ${p.name}. Let's chat for 6 quick questions. First: what do you like to do on weekends?`,
-          ruTranslation: `Привет! Я ${p.name}. Поболтаем — всего 6 коротких вопросов. Первый: что ты любишь делать по выходным?`,
-          correction: null,
-          natural: null,
-          words: [
-            { en: 'on weekends', ipa: '/ɑːn ˈwiːk.endz/', ru: 'по выходным', ex: 'I relax on weekends.' },
-            { en: 'in my free time', ipa: '/ɪn maɪ friː taɪm/', ru: 'в свободное время', ex: 'I read in my free time.' }
-          ]
-        };
+        return isEs
+          ? {
+              role: 'assistant',
+              english: `¡Hola! Soy ${p.name}. Hagamos 6 preguntas rápidas. Primero: ¿qué te gusta hacer los fines de semana?`,
+              ruTranslation: `Привет! Я ${p.name}. Задам 6 быстрых вопросов. Первый: что ты любишь делать по выходным?`,
+              correction: null,
+              natural: null,
+              words: [
+                { en: 'los fines de semana', ipa: '/los ˈfi.nes ðe seˈma.na/', ru: 'по выходным', ex: 'Descanso los fines de semana.' },
+                { en: 'en mi tiempo libre', ipa: '/en mi ˈtjem.po ˈli.βɾe/', ru: 'в свободное время', ex: 'Leo en mi tiempo libre.' }
+              ]
+            }
+          : {
+              role: 'assistant',
+              english: `Hi! I'm ${p.name}. Let's chat for 6 quick questions. First: what do you like to do on weekends?`,
+              ruTranslation: `Привет! Я ${p.name}. Поболтаем — всего 6 коротких вопросов. Первый: что ты любишь делать по выходным?`,
+              correction: null,
+              natural: null,
+              words: [
+                { en: 'on weekends', ipa: '/ɑːn ˈwiːk.endz/', ru: 'по выходным', ex: 'I relax on weekends.' },
+                { en: 'in my free time', ipa: '/ɪn maɪ friː taɪm/', ru: 'в свободное время', ex: 'I read in my free time.' }
+              ]
+            };
       }
       if (mode === 'scenarios' || mode === 'grammar') {
         const topic = getActiveSubtopicObj(mode);
@@ -4895,24 +5585,36 @@ Return strictly valid JSON:
           words: deepCopy(topic.words || [])
         };
       }
-      return {
-        role: 'assistant',
-        english: `Hey! I'm ${p.name}. How is your day going so far?`,
-        ruTranslation: `Привет! Я ${p.name}. Как проходит твой день?`,
-        correction: null,
-        natural: null,
-        words: [
-          { en: 'so far', ipa: '/soʊ fɑːr/', ru: 'пока что / на данный момент', ex: 'My day is going great so far.' },
-          { en: 'pretty good', ipa: '/ˈprɪt.i ɡʊd/', ru: 'довольно хорошо', ex: 'Things are going pretty good.' }
-        ]
-      };
+      return isEs
+        ? {
+            role: 'assistant',
+            english: `¡Hola! Soy ${p.name}. ¿Cómo va tu día hoy?`,
+            ruTranslation: `Привет! Я ${p.name}. Как проходит твой день сегодня?`,
+            correction: null,
+            natural: null,
+            words: [
+              { en: '¿Cómo va tu día?', ipa: '/ˈko.mo βa tu ˈði.a/', ru: 'Как проходит твой день?', ex: '¡Hola! ¿Cómo va tu día?' },
+              { en: 'muy bien', ipa: '/mwi βjen/', ru: 'очень хорошо', ex: 'Todo va muy bien hoy.' }
+            ]
+          }
+        : {
+            role: 'assistant',
+            english: `Hey! I'm ${p.name}. How is your day going so far?`,
+            ruTranslation: `Привет! Я ${p.name}. Как проходит твой день?`,
+            correction: null,
+            natural: null,
+            words: [
+              { en: 'so far', ipa: '/soʊ fɑːr/', ru: 'пока что / на данный момент', ex: 'My day is going great so far.' },
+              { en: 'pretty good', ipa: '/ˈprɪt.i ɡʊd/', ru: 'довольно хорошо', ex: 'Things are going pretty good.' }
+            ]
+          };
     }
 
     function renderSubtopicPicker() {
       const wrap = document.getElementById('subtopic-picker-wrap');
       const chipsEl = document.getElementById('subtopic-chips');
       const labelEl = document.getElementById('subtopic-picker-label');
-      const list = SUBTOPICS[state.mode];
+      const list = getActiveSubtopicsMap()[state.mode];
 
       if (!list) {
         wrap.classList.add('hidden');
@@ -5229,26 +5931,37 @@ Return strictly valid JSON:
         pacingRule = `CONFIDENT CONVERSATION STAGE (turn ${userTurnsCount} of session): Speak at a natural conversational pace for ${state.level}, gently stretching toward the next CEFR level with natural follow-up questions.`;
       }
 
-      return `You are ${p.name}, a warm, encouraging native American English speaker and tutor helping a Russian speaker (level: ${state.level}) practice live spoken US English.
-Use natural General American spelling, rhythm, and everyday US expressions.
+      const isEs = state.targetLang === 'es';
+      const targetLangName = isEs ? 'Spanish' : 'American English';
+      const nativeRole = isEs
+        ? `You are ${p.name}, a warm, encouraging native Spanish speaker and tutor helping a Russian speaker (level: ${state.level}) practice live spoken Spanish.`
+        : `You are ${p.name}, a warm, encouraging native American English speaker and tutor helping a Russian speaker (level: ${state.level}) practice live spoken US English.`;
+      const recastExample = isEs
+        ? `(for example: "¡Entendido! En español natural decimos: 'Trabajo mucho últimamente.' ¡Qué ocupado! ¿En qué trabajas?")`
+        : `(for example: "Gotcha! In everyday English we'd say: 'I have been working a lot lately.' That sounds busy! What kind of project is it?")`;
+      const effectiveSlangInstruction = isEs && isSlangActive
+        ? `CASUAL SPANISH SLANG & IDIOMS STYLE IS ON: Speak like a friendly native Spanish speaker using safe, everyday casual expressions (such as "¡Vale!", "¡No pasa nada!", "¡Claro que sí!", "pan comido", "no tengo ni idea", "tomar algo", "quedar"). Always include them in "suggested_words" with Russian translations.`
+        : slangInstruction;
+
+      return `${nativeRole}
 Current mode: ${state.mode}. ${topicLine}
-${slangInstruction}
+${effectiveSlangInstruction}
 Placement question step: ${state.placementStep} of 6.
 ${pacingRule}
 
 CRITICAL RULES FOR SPOKEN RECASTING (like a real native speaker):
-1. Whenever the user makes a grammar mistake OR sounds unnatural/translated from Russian, gently model the correct, natural American phrasing right at the start of "reply_en" as a warm conversational recast BEFORE continuing the dialogue (for example: "Gotcha! In everyday English we'd say: 'I have been working a lot lately.' That sounds busy! What kind of project is it?").
+1. Whenever the user makes a grammar mistake OR sounds unnatural/translated from Russian, gently model the correct, natural ${targetLangName} phrasing right at the start of "reply_en" as a warm conversational recast BEFORE continuing the dialogue ${recastExample}.
 2. Keep "reply_en" concise (1–3 short sentences) because it is read aloud via TTS.
-3. Also provide a short Russian explanation in "correction" and the clean natural English phrase in "natural_phrasing" (or null if the user's English was already completely natural and error-free).
+3. Also provide a short Russian explanation in "correction" and the clean natural ${targetLangName} phrase in "natural_phrasing" (or null if the user's sentence was already completely natural and error-free).
 
 Respond strictly as valid JSON with this exact schema:
 {
-  "reply_en": "Your spoken native-speaker response (including gentle spoken recast if the user made a mistake/unnatural phrase) + next conversational prompt in US English",
+  "reply_en": "Your spoken native-speaker response (including gentle spoken recast if needed) + next conversational prompt in ${targetLangName}",
   "reply_ru": "Accurate Russian translation of reply_en",
   "correction": "Brief, friendly grammar/word-choice note in Russian explaining why the native phrasing is better, or null if user's sentence was already great",
-  "natural_phrasing": "Clean natural US English version of what the user meant, or null if already natural",
+  "natural_phrasing": "Clean natural ${targetLangName} version of what the user meant, or null if already natural",
   "suggested_words": [
-    {"en": "useful US phrase or word", "ipa": "/US phonetic transcription/", "ru": "русский перевод", "ex": "short example sentence"}
+    {"en": "useful ${targetLangName} phrase or word", "ipa": "/phonetic transcription/", "ru": "русский перевод", "ex": "short example sentence in ${targetLangName}"}
   ],
   "detected_cefr": "A1 or A2 or B1 or B2",
   "placement_done": false
@@ -5559,7 +6272,7 @@ If mode is "placement": adapt question difficulty to the user's answers across 6
         }
 
         speechRec = new SpeechRecognition();
-        speechRec.lang = 'en-US';
+        speechRec.lang = getTargetLangBcp47();
         speechRec.interimResults = false;
 
         speechRec.onstart = () => {
@@ -5898,7 +6611,7 @@ If mode is "placement": adapt question difficulty to the user's answers across 6
     function renderProgress() {
       document.getElementById('stat-level').textContent = state.level;
       document.getElementById('stat-level-sub').textContent = state.levelConfirmed ? 'Подтверждён тестом' : 'Предварительный';
-      document.getElementById('stat-lessons').textContent = `${(state.completedLessons || []).length}/${COURSE_LESSONS.length}`;
+      document.getElementById('stat-lessons').textContent = `${(state.completedLessons || []).length}/${getActiveCourseLessons().length}`;
       document.getElementById('stat-streak-sub').textContent = `Серия: ${state.streak} дн. 🔥`;
       document.getElementById('stat-replies').textContent = state.repliesCount;
       updateMistakeCounters();
@@ -6012,6 +6725,7 @@ If mode is "placement": adapt question difficulty to the user's answers across 6
       state.voiceGender = document.getElementById('settings-voice-gender').value;
       state.ttsEngine = document.getElementById('settings-tts-engine').value;
       saveState(false, false);
+      syncTargetLangUI();
       syncPersonaUI();
       renderProgress();
       showToast('Настройки сохранены');
