@@ -238,7 +238,7 @@
 
   <!-- Верхняя панель -->
   <header
-    class="shrink-0 bg-slate-900/95 backdrop-blur border-b border-slate-800/80 px-2.5 sm:px-5 py-2 flex items-center justify-between gap-2"
+    class="shrink-0 bg-slate-900/95 backdrop-blur border-b border-slate-800/170 px-2.5 sm:px-5 py-2 flex items-center justify-between gap-2"
     style="padding-top: calc(0.5rem + var(--safe-top));"
   >
     <div class="flex items-center gap-2 min-w-0">
@@ -256,7 +256,7 @@
     </div>
 
     <!-- Навигация по вкладкам на планшетах и ПК -->
-    <nav class="hidden md:flex items-center gap-1.5 bg-slate-950/80 p-1 rounded-xl border border-slate-800">
+    <nav class="hidden md:flex items-center gap-1.5 bg-slate-950/170 p-1 rounded-xl border border-slate-800">
       <button type="button" data-tab="lessons" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 text-slate-300 hover:text-white">
         <span>🎓</span>
         <span>Уроки</span>
@@ -353,7 +353,7 @@
               🔓 Все открыты
             </button>
             <span id="lessons-completed-pill" class="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 whitespace-nowrap">
-              Пройдено: 0 из 8
+              Пройдено: 0 из 17
             </span>
           </div>
         </div>
@@ -388,19 +388,19 @@
         <!-- Фильтр по уровням -->
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
           <button type="button" data-level-filter="ALL" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white transition whitespace-nowrap">
-            Все уровни (8)
+            Все уровни (17)
           </button>
           <button type="button" data-level-filter="A0" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            🌱 A0 База (3)
+            🌱 A0 База (4)
           </button>
           <button type="button" data-level-filter="A1" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            🚀 A1 Старт (2)
+            🚀 A1 Старт (4)
           </button>
           <button type="button" data-level-filter="A2" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            ⚡ A2 Разговорный (2)
+            ⚡ A2 Разговорный (4)
           </button>
           <button type="button" data-level-filter="B1" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            🏆 B1 Интервью (1)
+            🏆 B1 Морской B1 (5)
           </button>
         </div>
 
@@ -411,7 +411,7 @@
           <button
             type="button"
             id="completed-accordion-toggle"
-            class="w-full flex items-center justify-between px-4 py-3 rounded-2xl bg-slate-900/80 hover:bg-slate-800/80 border border-emerald-500/30 text-left transition"
+            class="w-full flex items-center justify-between px-4 py-3 rounded-2xl bg-slate-900/170 hover:bg-slate-800/170 border border-emerald-500/30 text-left transition"
           >
             <span class="flex items-center gap-2 text-xs sm:text-sm font-bold text-emerald-300">
               <span>✅ Пройденные уроки</span>
@@ -464,7 +464,7 @@
             </button>
           </div>
 
-          <div id="lesson-formula-body" class="space-y-2.5 pt-1 border-t border-slate-800/80">
+          <div id="lesson-formula-body" class="space-y-2.5 pt-1 border-t border-slate-800/170">
             <!-- Таблица-матрица Полиглота -->
             <div id="lesson-matrix-box" class="overflow-x-auto rounded-xl border border-indigo-500/30 bg-slate-950"></div>
             <!-- Опорные глаголы/слова урока -->
@@ -691,7 +691,7 @@
           </div>
 
           <!-- Информационный блок текущего режима -->
-          <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3 space-y-1.5">
+          <div class="bg-slate-900/170 border border-slate-800 rounded-2xl p-3 space-y-1.5">
             <div class="flex items-center justify-between text-xs">
               <span id="mode-info-title" class="font-semibold text-slate-200">Диагностика CEFR</span>
               <span id="placement-step-label" class="text-indigo-300 font-medium">Вопрос 1 из 6</span>
@@ -711,7 +711,7 @@
         <div id="chat-messages" class="flex-1 min-h-0 overflow-y-auto p-3 sm:p-4 space-y-3.5"></div>
 
         <!-- Компактная панель управления звуком и подсказками -->
-        <div class="shrink-0 px-2.5 py-1.5 bg-slate-900/95 border-t border-slate-800/80 flex items-center justify-between gap-1.5 overflow-x-auto no-scrollbar">
+        <div class="shrink-0 px-2.5 py-1.5 bg-slate-900/95 border-t border-slate-800/170 flex items-center justify-between gap-1.5 overflow-x-auto no-scrollbar">
           <div class="flex items-center gap-1.5 shrink-0">
             <button
               type="button"
@@ -844,7 +844,7 @@
 
         <div id="fc-card" class="perspective-1000 cursor-pointer">
           <div id="fc-card-inner" class="relative min-h-[170px] transition-transform duration-300 preserve-3d">
-            <div class="backface-hidden bg-slate-950 border border-slate-700/80 rounded-2xl p-6 flex flex-col items-center justify-center text-center min-h-[170px]">
+            <div class="backface-hidden bg-slate-950 border border-slate-700/170 rounded-2xl p-6 flex flex-col items-center justify-center text-center min-h-[170px]">
               <p id="fc-front-word" class="text-2xl font-bold text-white"></p>
               <p id="fc-front-ipa" class="text-xs text-indigo-300 mt-1"></p>
               <p class="text-[11px] text-slate-500 mt-3">Нажми, чтобы увидеть перевод</p>
@@ -889,7 +889,7 @@
         </div>
         <div class="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 sm:p-4">
           <p class="text-[11px] text-slate-400">Пройдено уроков</p>
-          <p id="stat-lessons" class="text-2xl font-extrabold text-amber-400 mt-1">0/8</p>
+          <p id="stat-lessons" class="text-2xl font-extrabold text-amber-400 mt-1">0/17</p>
           <p id="stat-mistakes-sub" class="text-[11px] text-slate-500 mt-0.5">Ошибок к повтору: 0</p>
         </div>
         <div class="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 sm:p-4">
@@ -1333,9 +1333,9 @@
   {
     "id": "L1",
     "level": "A0",
-    "title": "Урок 1. Первые команды на палубе и вахте (I / you / we / they)",
-    "subtitle": "Базовые действия моряка в настоящем времени: work, check, haul, clean, help",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Do</b> I/you/we/they + V1?</td><td class='p-2 font-mono text-emerald-300'>I/You/We/They + <b>V1</b></td><td class='p-2 font-mono text-rose-300'>I/You/We/They <b>don't</b> + V1</td></tr><tr class='text-slate-400'><td class='p-2'>Do you copy? - Принято?</td><td class='p-2'>I work on deck. - На палубе.</td><td class='p-2'>We don't stop. - Не стоим.</td></tr></tbody></table>",
+    "title": "Урок 1. Базовая таблица на борту (I / you / we / they)",
+    "subtitle": "Команды и действия в настоящем времени: work, check, haul, clean, copy",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-cyan-300'><b>Do</b> I/you/we/they + V1?</span></td><td class='p-2'><span class='font-mono text-emerald-300'>I/You/We/They + <b>V1</b></span></td><td class='p-2'><span class='font-mono text-rose-300'>I/You/We/They <b>don't</b> + V1</span></td></tr><tr><td class='p-2'>Do you copy? — Принято?</td><td class='p-2'>I work on deck. — На палубе.</td><td class='p-2'>We don't stop. — Не стоим.</td></tr></tbody></table>",
     "vocabChips": [
       {
         "en": "deck",
@@ -1347,19 +1347,19 @@
       },
       {
         "en": "haul",
-        "ru": "тянуть / выбирать сеть"
+        "ru": "выбирать сеть"
       },
       {
         "en": "clean",
-        "ru": "мыть / чистить"
+        "ru": "мыть"
       },
       {
         "en": "copy",
-        "ru": "принято (по рации)"
+        "ru": "принято"
       },
       {
         "en": "watch",
-        "ru": "вахта / смена"
+        "ru": "вахта"
       }
     ],
     "drills": [
@@ -1367,174 +1367,405 @@
         "kind": "+",
         "ru": "Я работаю на палубе.",
         "en": "I work on deck.",
-        "hint": "на палубе = on deck",
-        "note": "Устойчивое морское выражение: on deck."
+        "hint": "on deck",
+        "note": "Без артикля: on deck."
       },
       {
         "kind": "?",
         "ru": "Ты работаешь на палубе?",
         "en": "Do you work on deck?",
-        "hint": "Вопрос начинается с Do",
-        "note": "Do + you + work on deck?"
+        "hint": "Do you work...",
+        "note": "Вопрос через Do."
       },
       {
         "kind": "-",
         "ru": "Я не работаю на мостике.",
         "en": "I do not work on the bridge.",
-        "hint": "мостик = the bridge",
-        "note": "I do not work on the bridge."
+        "hint": "the bridge",
+        "note": "Отрицание с do not."
       },
       {
         "kind": "+",
-        "ru": "Мы проверяем сеть каждый день.",
-        "en": "We check the net every day.",
-        "hint": "проверять = check",
-        "note": "We check the net every day."
+        "ru": "Мы проверяем снасти каждый день.",
+        "en": "We check the gear every day.",
+        "hint": "gear = снасти",
+        "note": "We check the gear."
       },
       {
         "kind": "?",
         "ru": "Ты меня слышишь? (Принято?)",
         "en": "Do you copy?",
         "hint": "Do you copy?",
-        "note": "На флоте вместо hear часто говорят copy."
+        "note": "Стандарт по рации."
       },
       {
         "kind": "-",
-        "ru": "Они не чистят трюм сегодня.",
-        "en": "They do not clean the hold today.",
-        "hint": "трюм = the hold",
-        "note": "They do not clean the hold today."
+        "ru": "Они не моют трюм сегодня.",
+        "en": "They do not wash the hold today.",
+        "hint": "hold = трюм",
+        "note": "They do not wash..."
       },
       {
         "kind": "+",
-        "ru": "Я тяну канат.",
-        "en": "I pull the rope.",
-        "hint": "pull the rope",
-        "note": "I pull the rope."
+        "ru": "Я тяну швартов.",
+        "en": "I pull the mooring line.",
+        "hint": "mooring line",
+        "note": "I pull the mooring line."
       },
       {
         "kind": "?",
         "ru": "Вы выбираете трал сейчас?",
         "en": "Do you haul the trawl now?",
         "hint": "haul the trawl",
-        "note": "Do you haul the trawl now?"
+        "note": "Do you haul..."
       },
       {
         "kind": "-",
-        "ru": "Мы не работаем ночью без света.",
-        "en": "We do not work at night without light.",
+        "ru": "Мы не работаем без света.",
+        "en": "We do not work without light.",
         "hint": "without light",
-        "note": "We do not work at night without light."
+        "note": "Без света."
       },
       {
         "kind": "+",
         "ru": "Я понимаю эту команду.",
         "en": "I understand this order.",
-        "hint": "order",
+        "hint": "order = команда",
         "note": "I understand this order."
       },
       {
         "kind": "?",
         "ru": "Ты понимаешь задачу?",
         "en": "Do you understand the task?",
-        "hint": "task",
-        "note": "Do you understand the task?"
+        "hint": "task = задача",
+        "note": "Do you understand..."
       },
       {
         "kind": "-",
         "ru": "Я не знаю этот узел.",
         "en": "I do not know this knot.",
-        "hint": "knot",
-        "note": "I do not know this knot."
+        "hint": "knot = узел",
+        "note": "I do not know..."
       },
       {
         "kind": "+",
         "ru": "Мы сортируем рыбу.",
         "en": "We sort the fish.",
-        "hint": "sort",
+        "hint": "sort = сортировать",
         "note": "We sort the fish."
       },
       {
         "kind": "?",
-        "ru": "Вы храните рыбу в трюме?",
-        "en": "Do you keep fish in the hold?",
-        "hint": "keep fish",
-        "note": "Do you keep fish in the hold?"
+        "ru": "Вы держите улов в трюме?",
+        "en": "Do you keep the catch in the hold?",
+        "hint": "catch = улов",
+        "note": "Do you keep..."
       },
       {
         "kind": "-",
         "ru": "Я не трогаю лебёдку.",
         "en": "I do not touch the winch.",
-        "hint": "winch",
-        "note": "I do not touch the winch."
+        "hint": "winch = лебёдка",
+        "note": "I do not touch..."
       },
       {
         "kind": "+",
         "ru": "Я помогаю экипажу.",
         "en": "I help the crew.",
-        "hint": "crew",
+        "hint": "crew = экипаж",
         "note": "I help the crew."
       },
       {
-        "kind": "?",
-        "ru": "Где ты спишь?",
-        "en": "Where do you sleep?",
-        "hint": "Where",
-        "note": "Where do you sleep?"
+        "kind": "+",
+        "ru": "Я работаю на палубе.",
+        "en": "I work on deck.",
+        "hint": "on deck",
+        "note": "Без артикля: on deck."
       },
       {
-        "kind": "+",
-        "ru": "Мы едим на камбузе.",
-        "en": "We eat in the galley.",
-        "hint": "in the galley",
-        "note": "In the galley - на камбузе."
+        "kind": "?",
+        "ru": "Ты работаешь на палубе?",
+        "en": "Do you work on deck?",
+        "hint": "Do you work...",
+        "note": "Вопрос через Do."
       },
       {
         "kind": "-",
-        "ru": "Они не говорят по-русски.",
-        "en": "They do not speak Russian.",
-        "hint": "Russian",
-        "note": "They do not speak Russian."
+        "ru": "Я не работаю на мостике.",
+        "en": "I do not work on the bridge.",
+        "hint": "the bridge",
+        "note": "Отрицание с do not."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы проверяем снасти каждый день.",
+        "en": "We check the gear every day.",
+        "hint": "gear = снасти",
+        "note": "We check the gear."
       },
       {
         "kind": "?",
-        "ru": "Когда ты начинаешь вахту?",
-        "en": "When do you start your watch?",
-        "hint": "watch",
-        "note": "When do you start your watch?"
+        "ru": "Ты меня слышишь? (Принято?)",
+        "en": "Do you copy?",
+        "hint": "Do you copy?",
+        "note": "Стандарт по рации."
+      },
+      {
+        "kind": "-",
+        "ru": "Они не моют трюм сегодня.",
+        "en": "They do not wash the hold today.",
+        "hint": "hold = трюм",
+        "note": "They do not wash..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я тяну швартов.",
+        "en": "I pull the mooring line.",
+        "hint": "mooring line",
+        "note": "I pull the mooring line."
+      },
+      {
+        "kind": "?",
+        "ru": "Вы выбираете трал сейчас?",
+        "en": "Do you haul the trawl now?",
+        "hint": "haul the trawl",
+        "note": "Do you haul..."
       }
     ]
   },
   {
     "id": "L2",
     "level": "A0",
-    "title": "Урок 2. Места на судне и глагол to be (am / is / are)",
-    "subtitle": "Ориентируемся на борту: bow, stern, port, starboard, cabin, galley, hold",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Стороны</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Are</b> you ready?</td><td class='p-2 font-mono text-emerald-300'>I <b>am</b> / He <b>is</b> / We <b>are</b></td><td class='p-2 font-mono text-amber-300'>bow / stern / port / starboard</td></tr></tbody></table>",
+    "title": "Урок 2. Экипаж и снаряжение (he / she / it + s, have / has)",
+    "subtitle": "Говорим о капитане, боцмане, механике и наличии экипировки",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-cyan-300'><b>Does</b> he/she + V1?</span></td><td class='p-2'><span class='font-mono text-emerald-300'>He/She + <b>V1+s</b> (<b>has</b>)</span></td><td class='p-2'><span class='font-mono text-rose-300'>He/She <b>doesn't</b> + V1</span></td></tr><tr><td class='p-2'>Does he have gloves?</td><td class='p-2'>The bosun checks the lines.</td><td class='p-2'>The radio does not work.</td></tr></tbody></table>",
     "vocabChips": [
       {
-        "en": "bow",
-        "ru": "нос судна"
+        "en": "bosun",
+        "ru": "боцман"
       },
       {
-        "en": "stern",
-        "ru": "корма"
+        "en": "engineer",
+        "ru": "механик"
       },
       {
-        "en": "port side",
-        "ru": "левый борт"
+        "en": "gloves",
+        "ru": "перчатки"
       },
       {
-        "en": "starboard",
-        "ru": "правый борт"
+        "en": "boots",
+        "ru": "сапоги"
+      },
+      {
+        "en": "helmet",
+        "ru": "каска"
+      },
+      {
+        "en": "has",
+        "ru": "имеет"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "У меня есть перчатки.",
+        "en": "I have gloves.",
+        "hint": "gloves",
+        "note": "I have gloves."
+      },
+      {
+        "kind": "?",
+        "ru": "У тебя есть каска?",
+        "en": "Do you have a helmet?",
+        "hint": "helmet",
+        "note": "Do you have a helmet?"
+      },
+      {
+        "kind": "-",
+        "ru": "У меня нет рации.",
+        "en": "I do not have a radio.",
+        "hint": "radio",
+        "note": "I do not have a radio."
+      },
+      {
+        "kind": "+",
+        "ru": "У боцмана есть ключи.",
+        "en": "The bosun has the keys.",
+        "hint": "has",
+        "note": "He -> has."
+      },
+      {
+        "kind": "+",
+        "ru": "Механик проверяет двигатель.",
+        "en": "The engineer checks the engine.",
+        "hint": "checks",
+        "note": "3-е лицо + -s."
+      },
+      {
+        "kind": "?",
+        "ru": "Он проверяет лебёдку?",
+        "en": "Does he check the winch?",
+        "hint": "Does he check",
+        "note": "После Does без -s."
+      },
+      {
+        "kind": "-",
+        "ru": "Он не работает на камбузе.",
+        "en": "He does not work in the galley.",
+        "hint": "galley",
+        "note": "He does not work..."
+      },
+      {
+        "kind": "+",
+        "ru": "Повар готовит обед.",
+        "en": "The cook prepares lunch.",
+        "hint": "prepares",
+        "note": "The cook prepares..."
+      },
+      {
+        "kind": "?",
+        "ru": "У него есть жилет?",
+        "en": "Does he have a lifejacket?",
+        "hint": "lifejacket",
+        "note": "Does he have..."
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан вызывает тебя.",
+        "en": "The captain calls you.",
+        "hint": "calls",
+        "note": "The captain calls you."
+      },
+      {
+        "kind": "-",
+        "ru": "Эта рация не работает.",
+        "en": "This radio does not work.",
+        "hint": "does not work",
+        "note": "It -> does not work."
+      },
+      {
+        "kind": "+",
+        "ru": "У нас хороший улов.",
+        "en": "We have a good catch.",
+        "hint": "good catch",
+        "note": "We have a good catch."
+      },
+      {
+        "kind": "?",
+        "ru": "Он знает этот порт?",
+        "en": "Does he know this port?",
+        "hint": "port",
+        "note": "Does he know..."
+      },
+      {
+        "kind": "+",
+        "ru": "Она держит курс.",
+        "en": "She holds the course.",
+        "hint": "course",
+        "note": "She holds the course."
+      },
+      {
+        "kind": "-",
+        "ru": "У него нет сапог.",
+        "en": "He does not have boots.",
+        "hint": "boots",
+        "note": "После does not -> have."
+      },
+      {
+        "kind": "+",
+        "ru": "Насос качает воду.",
+        "en": "The pump moves water.",
+        "hint": "pump",
+        "note": "The pump moves water."
+      },
+      {
+        "kind": "+",
+        "ru": "У меня есть перчатки.",
+        "en": "I have gloves.",
+        "hint": "gloves",
+        "note": "I have gloves."
+      },
+      {
+        "kind": "?",
+        "ru": "У тебя есть каска?",
+        "en": "Do you have a helmet?",
+        "hint": "helmet",
+        "note": "Do you have a helmet?"
+      },
+      {
+        "kind": "-",
+        "ru": "У меня нет рации.",
+        "en": "I do not have a radio.",
+        "hint": "radio",
+        "note": "I do not have a radio."
+      },
+      {
+        "kind": "+",
+        "ru": "У боцмана есть ключи.",
+        "en": "The bosun has the keys.",
+        "hint": "has",
+        "note": "He -> has."
+      },
+      {
+        "kind": "+",
+        "ru": "Механик проверяет двигатель.",
+        "en": "The engineer checks the engine.",
+        "hint": "checks",
+        "note": "3-е лицо + -s."
+      },
+      {
+        "kind": "?",
+        "ru": "Он проверяет лебёдку?",
+        "en": "Does he check the winch?",
+        "hint": "Does he check",
+        "note": "После Does без -s."
+      },
+      {
+        "kind": "-",
+        "ru": "Он не работает на камбузе.",
+        "en": "He does not work in the galley.",
+        "hint": "galley",
+        "note": "He does not work..."
+      },
+      {
+        "kind": "+",
+        "ru": "Повар готовит обед.",
+        "en": "The cook prepares lunch.",
+        "hint": "prepares",
+        "note": "The cook prepares..."
+      }
+    ]
+  },
+  {
+    "id": "L3",
+    "level": "A0",
+    "title": "Урок 3. Помещения и стороны судна (am / is / are)",
+    "subtitle": "Каюта, камбуз, трюм, мостик, нос, корма, левый и правый борт",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Стороны</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-cyan-300'><b>Are</b> you ready? / <b>Is</b> he in the cabin?</span></td><td class='p-2'><span class='font-mono text-emerald-300'>I <b>am</b> · He/It <b>is</b> · We <b>are</b></span></td><td class='p-2'><span class='font-mono text-amber-300'>bow · stern · port · starboard</span></td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "cabin",
+        "ru": "каюта"
       },
       {
         "en": "galley",
         "ru": "камбуз"
       },
       {
-        "en": "cabin",
-        "ru": "каюта"
+        "en": "bow",
+        "ru": "нос"
+      },
+      {
+        "en": "stern",
+        "ru": "корма"
+      },
+      {
+        "en": "port",
+        "ru": "левый борт"
+      },
+      {
+        "en": "starboard",
+        "ru": "правый борт"
       }
     ],
     "drills": [
@@ -1554,10 +1785,10 @@
       },
       {
         "kind": "-",
-        "ru": "Палуба не чистая.",
-        "en": "The deck is not clean.",
-        "hint": "not clean",
-        "note": "The deck is not clean."
+        "ru": "Палуба не сухая.",
+        "en": "The deck is not dry.",
+        "hint": "dry = сухая",
+        "note": "The deck is not dry."
       },
       {
         "kind": "+",
@@ -1589,628 +1820,740 @@
       },
       {
         "kind": "-",
-        "ru": "Лебёдка не сломана.",
-        "en": "The winch is not broken.",
-        "hint": "not broken",
-        "note": "The winch is not broken."
+        "ru": "Лебёдка не исправна.",
+        "en": "The winch is not ready.",
+        "hint": "not ready",
+        "note": "The winch is not ready."
       },
       {
         "kind": "+",
-        "ru": "Сеть на правом борту.",
+        "ru": "Сеть по правому борту.",
         "en": "The net is on the starboard side.",
-        "hint": "starboard side",
-        "note": "Starboard = правый борт."
+        "hint": "starboard",
+        "note": "Правый борт."
       },
       {
         "kind": "+",
         "ru": "Причал по левому борту.",
         "en": "The dock is on the port side.",
-        "hint": "port side",
-        "note": "Port side = левый борт."
+        "hint": "port",
+        "note": "Левый борт."
       },
       {
         "kind": "?",
-        "ru": "Кофе готов на камбузе?",
-        "en": "Is coffee ready in the galley?",
+        "ru": "Ужин готов на камбузе?",
+        "en": "Is dinner ready in the galley?",
         "hint": "in the galley",
-        "note": "Is coffee ready in the galley?"
+        "note": "Is dinner ready..."
       },
       {
         "kind": "+",
-        "ru": "Моя каюта рядом.",
-        "en": "My cabin is close.",
-        "hint": "cabin",
-        "note": "My cabin is close."
+        "ru": "Моя каюта внизу.",
+        "en": "My cabin is downstairs.",
+        "hint": "downstairs",
+        "note": "My cabin is downstairs."
       },
       {
         "kind": "-",
         "ru": "Трюм не пустой.",
         "en": "The hold is not empty.",
-        "hint": "not empty",
+        "hint": "empty",
         "note": "The hold is not empty."
       },
       {
         "kind": "+",
-        "ru": "Море спокойное сегодня.",
-        "en": "The sea is calm today.",
+        "ru": "Море спокойное.",
+        "en": "The sea is calm.",
         "hint": "calm",
-        "note": "The sea is calm today."
+        "note": "The sea is calm."
       },
       {
         "kind": "?",
-        "ru": "Ты на смене сейчас?",
-        "en": "Are you on duty now?",
-        "hint": "on duty",
-        "note": "Are you on duty now?"
-      },
-      {
-        "kind": "+",
-        "ru": "Погода плохая.",
-        "en": "The weather is bad.",
-        "hint": "bad weather",
-        "note": "The weather is bad."
+        "ru": "Ты на вахте?",
+        "en": "Are you on watch?",
+        "hint": "on watch",
+        "note": "Are you on watch?"
       },
       {
         "kind": "-",
-        "ru": "Канат не закреплён.",
-        "en": "The line is not secure.",
-        "hint": "not secure",
-        "note": "The line is not secure."
+        "ru": "Я не болен морской болезнью.",
+        "en": "I am not seasick.",
+        "hint": "seasick",
+        "note": "I am not seasick."
       },
       {
         "kind": "+",
-        "ru": "Спасательные жилеты здесь.",
-        "en": "The lifejackets are here.",
-        "hint": "lifejackets",
-        "note": "The lifejackets are here."
+        "ru": "Я готов к вахте.",
+        "en": "I am ready for watch.",
+        "hint": "ready for watch",
+        "note": "I am ready for watch."
       },
       {
         "kind": "?",
-        "ru": "Ты устал?",
-        "en": "Are you tired?",
-        "hint": "tired",
-        "note": "Are you tired?"
-      },
-      {
-        "kind": "+",
-        "ru": "Всё чисто (безопасно).",
-        "en": "All clear.",
-        "hint": "All clear",
-        "note": "All clear - всё чисто."
-      }
-    ]
-  },
-  {
-    "id": "L3",
-    "level": "A0",
-    "title": "Урок 3. Капитан и боцман (he / she / it + s) и инструмент (have / has)",
-    "subtitle": "Говорим о действиях капитана, боцмана, механика и о наличии снаряжения",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Does</b> he/she + V1?</td><td class='p-2 font-mono text-emerald-300'>He/She + <b>V1+s</b> (<b>has</b>)</td><td class='p-2 font-mono text-rose-300'>He/She <b>doesn't</b> + V1</td></tr></tbody></table>",
-    "vocabChips": [
-      {
-        "en": "bosun",
-        "ru": "боцман"
-      },
-      {
-        "en": "engineer",
-        "ru": "механик"
-      },
-      {
-        "en": "gloves",
-        "ru": "перчатки"
-      },
-      {
-        "en": "boots",
-        "ru": "сапоги"
-      },
-      {
-        "en": "helmet",
-        "ru": "каска"
-      },
-      {
-        "en": "radio",
-        "ru": "рация"
-      }
-    ],
-    "drills": [
-      {
-        "kind": "+",
-        "ru": "У меня есть перчатки.",
-        "en": "I have gloves.",
-        "hint": "gloves",
-        "note": "I have gloves."
-      },
-      {
-        "kind": "?",
-        "ru": "У тебя есть каска?",
-        "en": "Do you have a helmet?",
-        "hint": "helmet",
-        "note": "Do you have a helmet?"
+        "ru": "Ты готов?",
+        "en": "Are you ready?",
+        "hint": "Are you ready?",
+        "note": "Are you ready?"
       },
       {
         "kind": "-",
-        "ru": "У меня нет рации.",
-        "en": "I do not have a radio.",
-        "hint": "radio",
-        "note": "I do not have a radio."
+        "ru": "Палуба не сухая.",
+        "en": "The deck is not dry.",
+        "hint": "dry = сухая",
+        "note": "The deck is not dry."
       },
       {
         "kind": "+",
-        "ru": "У боцмана есть ключи.",
-        "en": "The bosun has the keys.",
-        "hint": "has",
-        "note": "Для he/she используем has."
-      },
-      {
-        "kind": "+",
-        "ru": "Механик проверяет двигатель.",
-        "en": "The engineer checks the engine.",
-        "hint": "checks",
-        "note": "The engineer checks the engine."
-      },
-      {
-        "kind": "?",
-        "ru": "Он проверяет лебёдку?",
-        "en": "Does he check the winch?",
-        "hint": "Does he check",
-        "note": "Does he check the winch?"
-      },
-      {
-        "kind": "-",
-        "ru": "Он не работает на камбузе.",
-        "en": "He does not work in the galley.",
-        "hint": "does not work",
-        "note": "He does not work in the galley."
-      },
-      {
-        "kind": "+",
-        "ru": "Повар готовит ужин.",
-        "en": "The cook prepares dinner.",
-        "hint": "prepares",
-        "note": "The cook prepares dinner."
-      },
-      {
-        "kind": "?",
-        "ru": "У него есть спасательный жилет?",
-        "en": "Does he have a lifejacket?",
-        "hint": "Does he have",
-        "note": "Does he have a lifejacket?"
-      },
-      {
-        "kind": "+",
-        "ru": "Капитан зовёт тебя.",
-        "en": "The captain calls you.",
-        "hint": "calls",
-        "note": "The captain calls you."
-      },
-      {
-        "kind": "-",
-        "ru": "Эта рация не работает.",
-        "en": "This radio does not work.",
-        "hint": "does not work",
-        "note": "This radio does not work."
-      },
-      {
-        "kind": "+",
-        "ru": "У нас есть хороший улов.",
-        "en": "We have a good catch.",
-        "hint": "catch",
-        "note": "We have a good catch."
-      },
-      {
-        "kind": "?",
-        "ru": "Где лебёдка?",
-        "en": "Where is the winch?",
-        "hint": "Where is",
-        "note": "Where is the winch?"
-      },
-      {
-        "kind": "+",
-        "ru": "Она стоит на корме.",
-        "en": "It is on the stern.",
+        "ru": "Он на корме.",
+        "en": "He is on the stern.",
         "hint": "on the stern",
-        "note": "It is on the stern."
-      },
-      {
-        "kind": "-",
-        "ru": "У нас нет времени.",
-        "en": "We do not have time.",
-        "hint": "do not have",
-        "note": "We do not have time."
+        "note": "He is on the stern."
       },
       {
         "kind": "+",
-        "ru": "У него есть новые сапоги.",
-        "en": "He has new boots.",
-        "hint": "boots",
-        "note": "He has new boots."
+        "ru": "Мы на носу судна.",
+        "en": "We are on the bow.",
+        "hint": "on the bow",
+        "note": "We are on the bow."
       },
       {
         "kind": "?",
-        "ru": "Когда приходит лодка?",
-        "en": "When does the boat arrive?",
-        "hint": "arrive",
-        "note": "When does the boat arrive?"
+        "ru": "Где капитан?",
+        "en": "Where is the captain?",
+        "hint": "Where is",
+        "note": "Where is the captain?"
       },
       {
         "kind": "+",
-        "ru": "Корабль идёт в порт.",
-        "en": "The ship goes to port.",
-        "hint": "goes",
-        "note": "The ship goes to port."
+        "ru": "Капитан на мостике.",
+        "en": "The captain is on the bridge.",
+        "hint": "on the bridge",
+        "note": "The captain is on the bridge."
       },
       {
         "kind": "-",
-        "ru": "Он не понимает.",
-        "en": "He does not understand.",
-        "hint": "does not understand",
-        "note": "He does not understand."
-      },
-      {
-        "kind": "?",
-        "ru": "У тебя есть нож?",
-        "en": "Do you have a knife?",
-        "hint": "knife",
-        "note": "Do you have a knife?"
+        "ru": "Лебёдка не исправна.",
+        "en": "The winch is not ready.",
+        "hint": "not ready",
+        "note": "The winch is not ready."
       }
     ]
   },
   {
     "id": "L4",
-    "level": "A1",
-    "title": "Урок 4. Приказы и безопасность (need to / have to / can / must)",
-    "subtitle": "Чёткие инструкции на палубе: что нужно сделать прямо сейчас",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Связка</th><th class='p-2'>Смысл</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-emerald-300'><b>need to / have to</b></td><td class='p-2'>нужно / обязан</td><td class='p-2'>We need to haul the net.</td></tr><tr><td class='p-2 font-mono text-amber-300'><b>must</b></td><td class='p-2'>строго (ТБ)</td><td class='p-2'>You must wear a lifejacket.</td></tr></tbody></table>",
+    "level": "A0",
+    "title": "Урок 4. Вопросы на борту (Where, What, When, Why, Who, How)",
+    "subtitle": "Спрашиваем капитана, боцмана и вахтенного по делу",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>1. Вопрос. слово</th><th class='p-2'>2. Связка</th><th class='p-2'>3. Кто + Действие</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-amber-300'>Where / What / When / Why</span></td><td class='p-2'><span class='font-mono text-cyan-300'><b>do / does / is / are</b></span></td><td class='p-2'><span class='font-mono text-emerald-300'>you / the captain / we</span></td></tr></tbody></table>",
     "vocabChips": [
       {
-        "en": "stand by",
-        "ru": "быть наготове"
+        "en": "Where",
+        "ru": "где/куда"
       },
       {
-        "en": "watch out",
-        "ru": "осторожно"
+        "en": "What",
+        "ru": "что/какой"
       },
       {
-        "en": "secure",
-        "ru": "закрепить"
+        "en": "When",
+        "ru": "когда"
       },
       {
-        "en": "lifejacket",
-        "ru": "спасательный жилет"
+        "en": "Why",
+        "ru": "почему"
       },
       {
-        "en": "hold on",
-        "ru": "держись"
+        "en": "Who",
+        "ru": "кто"
       },
       {
-        "en": "clear the deck",
-        "ru": "освободить палубу"
+        "en": "How",
+        "ru": "как"
       }
     ],
     "drills": [
       {
-        "kind": "+",
-        "ru": "Ты должен носить спасательный жилет.",
-        "en": "You must wear a lifejacket.",
-        "hint": "wear a lifejacket",
-        "note": "После must частица to не ставится."
+        "kind": "?",
+        "ru": "Где спасательные жилеты?",
+        "en": "Where are the lifejackets?",
+        "hint": "Where are",
+        "note": "Where are the lifejackets?"
       },
       {
         "kind": "?",
-        "ru": "Ты можешь подержать этот канат?",
-        "en": "Can you hold this line?",
-        "hint": "hold this line",
-        "note": "Can you hold this line?"
-      },
-      {
-        "kind": "+",
-        "ru": "Нам нужно освободить палубу.",
-        "en": "We need to clear the deck.",
-        "hint": "clear the deck",
-        "note": "We need to clear the deck."
-      },
-      {
-        "kind": "+",
-        "ru": "Мне нужно закрепить швартов.",
-        "en": "I have to secure the mooring line.",
-        "hint": "mooring line",
-        "note": "I have to secure the mooring line."
-      },
-      {
-        "kind": "-",
-        "ru": "Я не могу открыть этот люк.",
-        "en": "I cannot open this hatch.",
-        "hint": "hatch",
-        "note": "I cannot open this hatch."
+        "ru": "Куда мы кладём улов?",
+        "en": "Where do we put the catch?",
+        "hint": "Where do we put",
+        "note": "Where do we put the catch?"
       },
       {
         "kind": "?",
-        "ru": "Ты можешь помочь мне здесь?",
-        "en": "Can you help me here?",
-        "hint": "help me",
-        "note": "Can you help me here?"
-      },
-      {
-        "kind": "+",
-        "ru": "Тебе нужно быть осторожным.",
-        "en": "You need to be careful.",
-        "hint": "be careful",
-        "note": "You need to be careful."
-      },
-      {
-        "kind": "-",
-        "ru": "Ты не должен стоять здесь.",
-        "en": "You must not stand here.",
-        "hint": "must not stand",
-        "note": "You must not stand here."
-      },
-      {
-        "kind": "+",
-        "ru": "Мы можем начать прямо сейчас.",
-        "en": "We can start right now.",
-        "hint": "right now",
-        "note": "We can start right now."
+        "ru": "Когда начинается смена?",
+        "en": "When does the shift start?",
+        "hint": "shift start",
+        "note": "When does the shift start?"
       },
       {
         "kind": "?",
-        "ru": "Могу я повторить вопрос?",
-        "en": "Can I repeat the question?",
-        "hint": "repeat",
-        "note": "Can I repeat the question?"
-      },
-      {
-        "kind": "+",
-        "ru": "Будь наготове у лебёдки.",
-        "en": "Stand by at the winch.",
-        "hint": "stand by",
-        "note": "Stand by at the winch."
-      },
-      {
-        "kind": "+",
-        "ru": "Берегись!",
-        "en": "Watch out!",
-        "hint": "Watch out!",
-        "note": "Короткое предупреждение."
-      },
-      {
-        "kind": "-",
-        "ru": "Мы не можем ждать.",
-        "en": "We cannot wait.",
-        "hint": "cannot wait",
-        "note": "We cannot wait."
-      },
-      {
-        "kind": "+",
-        "ru": "Мне нужно помыть руки.",
-        "en": "I need to wash my hands.",
-        "hint": "wash hands",
-        "note": "I need to wash my hands."
+        "ru": "Что мы тянем сейчас?",
+        "en": "What do we haul now?",
+        "hint": "haul now",
+        "note": "What do we haul now?"
       },
       {
         "kind": "?",
-        "ru": "Можешь говорить медленнее?",
-        "en": "Can you speak slower?",
-        "hint": "slower",
-        "note": "Can you speak slower?"
-      },
-      {
-        "kind": "+",
-        "ru": "Мы должны проверить ящики.",
-        "en": "We must check the boxes.",
-        "hint": "boxes",
-        "note": "We must check the boxes."
-      },
-      {
-        "kind": "+",
-        "ru": "Тебе нужно спуститься в трюм.",
-        "en": "You need to go down to the hold.",
-        "hint": "go down",
-        "note": "You need to go down to the hold."
-      },
-      {
-        "kind": "-",
-        "ru": "Не трогай этот трос.",
-        "en": "Do not touch this cable.",
-        "hint": "cable",
-        "note": "Do not touch this cable."
+        "ru": "Кто на вахте на мостике?",
+        "en": "Who is on watch on the bridge?",
+        "hint": "Who is",
+        "note": "Who is on watch..."
       },
       {
         "kind": "?",
-        "ru": "Тебе нужно идти на камбуз?",
-        "en": "Do you need to go to the galley?",
-        "hint": "galley",
-        "note": "Do you need to go to the galley?"
+        "ru": "Как работает эта лебёдка?",
+        "en": "How does this winch work?",
+        "hint": "How does",
+        "note": "How does this winch work?"
       },
       {
-        "kind": "+",
-        "ru": "Держись крепко!",
-        "en": "Hold on tight!",
-        "hint": "Hold on tight",
-        "note": "Важно при качке."
+        "kind": "?",
+        "ru": "Почему мы стоим?",
+        "en": "Why do we stop?",
+        "hint": "Why do we",
+        "note": "Why do we stop?"
+      },
+      {
+        "kind": "?",
+        "ru": "Какой канал VHF?",
+        "en": "What is the VHF channel?",
+        "hint": "VHF channel",
+        "note": "What is the VHF channel?"
+      },
+      {
+        "kind": "?",
+        "ru": "Где моя каюта?",
+        "en": "Where is my cabin?",
+        "hint": "my cabin",
+        "note": "Where is my cabin?"
+      },
+      {
+        "kind": "?",
+        "ru": "Когда мы заходим в порт?",
+        "en": "When do we enter port?",
+        "hint": "enter port",
+        "note": "When do we enter port?"
+      },
+      {
+        "kind": "?",
+        "ru": "Сколько ящиков в трюме?",
+        "en": "How many boxes are in the hold?",
+        "hint": "How many",
+        "note": "How many boxes..."
+      },
+      {
+        "kind": "?",
+        "ru": "Почему палуба скользкая?",
+        "en": "Why is the deck slippery?",
+        "hint": "slippery",
+        "note": "Why is the deck slippery?"
+      },
+      {
+        "kind": "?",
+        "ru": "Кто отвечает за рацию?",
+        "en": "Who answers the radio?",
+        "hint": "answers",
+        "note": "Who answers the radio?"
+      },
+      {
+        "kind": "?",
+        "ru": "Куда идёт боцман?",
+        "en": "Where does the bosun go?",
+        "hint": "bosun go",
+        "note": "Where does the bosun go?"
+      },
+      {
+        "kind": "?",
+        "ru": "Что это за сигнал?",
+        "en": "What is this alarm?",
+        "hint": "alarm",
+        "note": "What is this alarm?"
+      },
+      {
+        "kind": "?",
+        "ru": "Как дела на корме?",
+        "en": "How is the stern?",
+        "hint": "stern",
+        "note": "How is the stern?"
+      },
+      {
+        "kind": "?",
+        "ru": "Где спасательные жилеты?",
+        "en": "Where are the lifejackets?",
+        "hint": "Where are",
+        "note": "Where are the lifejackets?"
+      },
+      {
+        "kind": "?",
+        "ru": "Куда мы кладём улов?",
+        "en": "Where do we put the catch?",
+        "hint": "Where do we put",
+        "note": "Where do we put the catch?"
+      },
+      {
+        "kind": "?",
+        "ru": "Когда начинается смена?",
+        "en": "When does the shift start?",
+        "hint": "shift start",
+        "note": "When does the shift start?"
+      },
+      {
+        "kind": "?",
+        "ru": "Что мы тянем сейчас?",
+        "en": "What do we haul now?",
+        "hint": "haul now",
+        "note": "What do we haul now?"
+      },
+      {
+        "kind": "?",
+        "ru": "Кто на вахте на мостике?",
+        "en": "Who is on watch on the bridge?",
+        "hint": "Who is",
+        "note": "Who is on watch..."
+      },
+      {
+        "kind": "?",
+        "ru": "Как работает эта лебёдка?",
+        "en": "How does this winch work?",
+        "hint": "How does",
+        "note": "How does this winch work?"
+      },
+      {
+        "kind": "?",
+        "ru": "Почему мы стоим?",
+        "en": "Why do we stop?",
+        "hint": "Why do we",
+        "note": "Why do we stop?"
+      },
+      {
+        "kind": "?",
+        "ru": "Какой канал VHF?",
+        "en": "What is the VHF channel?",
+        "hint": "VHF channel",
+        "note": "What is the VHF channel?"
       }
     ]
   },
   {
     "id": "L5",
     "level": "A1",
-    "title": "Урок 5. Промысел и переработка рыбы (gut / sort / freeze / pack)",
-    "subtitle": "Работа на рыбной палубе и в цеху: действия прямо сейчас",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Действие</th><th class='p-2'>Формула</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>Сейчас</td><td class='p-2 font-mono text-cyan-300'><b>am / is / are + V+ing</b></td><td class='p-2 font-mono text-emerald-300'>I am sorting the fish.</td></tr></tbody></table>",
+    "title": "Урок 5. Сцепка глаголов в рейсе (want to / need to / have to)",
+    "subtitle": "Обязанности, планы и задачи матроса",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Конструкция</th><th class='p-2'>Значение</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-emerald-300'>want to + V1</span></td><td class='p-2'>хотеть</td><td class='p-2'>I want to rest.</td></tr><tr><td class='p-2'><span class='font-mono text-cyan-300'>need to + V1</span></td><td class='p-2'>нужно</td><td class='p-2'>We need to haul the net.</td></tr><tr><td class='p-2'><span class='font-mono text-amber-300'>have to + V1</span></td><td class='p-2'>приходится</td><td class='p-2'>I have to check the lines.</td></tr></tbody></table>",
     "vocabChips": [
       {
-        "en": "gut and sort",
-        "ru": "потрошить и сортировать"
+        "en": "want to",
+        "ru": "хотеть"
       },
       {
-        "en": "freeze",
-        "ru": "замораживать"
+        "en": "need to",
+        "ru": "нужно"
       },
       {
-        "en": "pack",
-        "ru": "упаковывать"
+        "en": "have to",
+        "ru": "приходится"
       },
       {
-        "en": "catch",
-        "ru": "улов"
+        "en": "secure",
+        "ru": "закрепить"
       },
       {
-        "en": "conveyor",
-        "ru": "конвейер"
+        "en": "report",
+        "ru": "доложить"
       },
       {
-        "en": "fish hold",
-        "ru": "рыбный трюм"
+        "en": "rest",
+        "ru": "отдохнуть"
       }
     ],
     "drills": [
       {
         "kind": "+",
-        "ru": "Я сейчас сортирую рыбу.",
-        "en": "I am sorting the fish now.",
-        "hint": "sorting",
-        "note": "I am sorting the fish now."
+        "ru": "Мне нужно закрепить швартов.",
+        "en": "I need to secure the line.",
+        "hint": "need to secure",
+        "note": "I need to secure the line."
       },
       {
         "kind": "?",
-        "ru": "Что ты сейчас делаешь?",
-        "en": "What are you doing now?",
-        "hint": "doing now",
-        "note": "What are you doing now?"
-      },
-      {
-        "kind": "+",
-        "ru": "Мы выбираем сеть.",
-        "en": "We are hauling the net.",
-        "hint": "hauling",
-        "note": "We are hauling the net."
-      },
-      {
-        "kind": "+",
-        "ru": "Они пакуют коробки.",
-        "en": "They are packing the boxes.",
-        "hint": "packing",
-        "note": "They are packing the boxes."
+        "ru": "Тебе нужно идти на палубу?",
+        "en": "Do you need to go on deck?",
+        "hint": "need to go",
+        "note": "Do you need to go on deck?"
       },
       {
         "kind": "-",
-        "ru": "Морозильная камера не работает.",
-        "en": "The freezer is not working.",
-        "hint": "freezer",
-        "note": "The freezer is not working."
+        "ru": "Нам не нужно спешить.",
+        "en": "We do not need to hurry.",
+        "hint": "do not need to",
+        "note": "We do not need to hurry."
       },
       {
         "kind": "+",
-        "ru": "Я несу лёд в трюм.",
-        "en": "I am bringing ice to the hold.",
-        "hint": "ice",
-        "note": "I am bringing ice to the hold."
+        "ru": "Мне приходится вставать в четыре.",
+        "en": "I have to wake up at four.",
+        "hint": "have to wake up",
+        "note": "I have to wake up at four."
       },
       {
         "kind": "?",
-        "ru": "Куда ты несёшь эту рыбу?",
-        "en": "Where are you taking this fish?",
-        "hint": "taking",
-        "note": "Where are you taking this fish?"
-      },
-      {
-        "kind": "+",
-        "ru": "Мы моем конвейер.",
-        "en": "We are washing the conveyor.",
-        "hint": "conveyor",
-        "note": "We are washing the conveyor."
-      },
-      {
-        "kind": "+",
-        "ru": "Они поднимают трал.",
-        "en": "They are lifting the trawl.",
-        "hint": "lifting",
-        "note": "They are lifting the trawl."
+        "ru": "Ему нужно доложить капитану?",
+        "en": "Does he need to report to the captain?",
+        "hint": "report to",
+        "note": "Does he need to report..."
       },
       {
         "kind": "-",
-        "ru": "Я сейчас не сплю.",
-        "en": "I am not sleeping now.",
-        "hint": "not sleeping",
-        "note": "I am not sleeping now."
+        "ru": "Я не хочу работать в шторм.",
+        "en": "I do not want to work in a storm.",
+        "hint": "in a storm",
+        "note": "I do not want to work..."
       },
       {
         "kind": "+",
-        "ru": "Смена начинается сейчас.",
-        "en": "The shift is starting now.",
-        "hint": "shift",
-        "note": "The shift is starting now."
+        "ru": "Мы хотим поймать больше рыбы.",
+        "en": "We want to catch more fish.",
+        "hint": "want to catch",
+        "note": "We want to catch more fish."
+      },
+      {
+        "kind": "+",
+        "ru": "Ей приходится мыть посуду на камбузе.",
+        "en": "She has to wash dishes in the galley.",
+        "hint": "has to",
+        "note": "She has to wash..."
       },
       {
         "kind": "?",
-        "ru": "Ты ждёшь боцмана?",
-        "en": "Are you waiting for the bosun?",
-        "hint": "bosun",
-        "note": "Are you waiting for the bosun?"
-      },
-      {
-        "kind": "+",
-        "ru": "Я надеваю сапоги.",
-        "en": "I am putting on my boots.",
-        "hint": "putting on",
-        "note": "I am putting on my boots."
-      },
-      {
-        "kind": "+",
-        "ru": "Море штормит.",
-        "en": "The sea is getting rough.",
-        "hint": "rough",
-        "note": "The sea is getting rough."
+        "ru": "Тебе приходится носить каску?",
+        "en": "Do you have to wear a helmet?",
+        "hint": "have to wear",
+        "note": "Do you have to wear..."
       },
       {
         "kind": "-",
-        "ru": "Сейчас дождь не идёт.",
-        "en": "It is not raining now.",
-        "hint": "not raining",
-        "note": "It is not raining now."
+        "ru": "Он не хочет спускаться в трюм.",
+        "en": "He does not want to go down.",
+        "hint": "go down",
+        "note": "He does not want to go down."
       },
       {
         "kind": "+",
-        "ru": "Мы спускаем шлюпку.",
-        "en": "We are lowering the boat.",
-        "hint": "lowering",
-        "note": "We are lowering the boat."
+        "ru": "Я стараюсь держать равновесие.",
+        "en": "I try to keep balance.",
+        "hint": "keep balance",
+        "note": "I try to keep balance."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы планируем выйти в море утром.",
+        "en": "We plan to sail in the morning.",
+        "hint": "plan to sail",
+        "note": "We plan to sail..."
       },
       {
         "kind": "?",
-        "ru": "Сколько рыбы в трюме?",
-        "en": "How much fish is in the hold?",
-        "hint": "How much fish",
-        "note": "How much fish is in the hold?"
+        "ru": "Что нам нужно проверить?",
+        "en": "What do we need to check?",
+        "hint": "need to check",
+        "note": "What do we need to check?"
       },
       {
         "kind": "+",
-        "ru": "Ветер усиливается.",
-        "en": "The wind is getting stronger.",
-        "hint": "wind",
-        "note": "The wind is getting stronger."
+        "ru": "Мне нужно надеть перчатки.",
+        "en": "I need to put on gloves.",
+        "hint": "put on",
+        "note": "I need to put on gloves."
+      },
+      {
+        "kind": "-",
+        "ru": "Нам не приходится ждать долго.",
+        "en": "We do not have to wait long.",
+        "hint": "wait long",
+        "note": "We do not have to wait long."
       },
       {
         "kind": "+",
-        "ru": "Я иду на палубу.",
-        "en": "I am going on deck.",
-        "hint": "on deck",
-        "note": "I am going on deck."
+        "ru": "Я хочу попить кофе.",
+        "en": "I want to drink coffee.",
+        "hint": "drink coffee",
+        "note": "I want to drink coffee."
+      },
+      {
+        "kind": "+",
+        "ru": "Мне нужно закрепить швартов.",
+        "en": "I need to secure the line.",
+        "hint": "need to secure",
+        "note": "I need to secure the line."
       },
       {
         "kind": "?",
-        "ru": "Механик чинит насос?",
-        "en": "Is the engineer fixing the pump?",
-        "hint": "pump",
-        "note": "Is the engineer fixing the pump?"
+        "ru": "Тебе нужно идти на палубу?",
+        "en": "Do you need to go on deck?",
+        "hint": "need to go",
+        "note": "Do you need to go on deck?"
+      },
+      {
+        "kind": "-",
+        "ru": "Нам не нужно спешить.",
+        "en": "We do not need to hurry.",
+        "hint": "do not need to",
+        "note": "We do not need to hurry."
+      },
+      {
+        "kind": "+",
+        "ru": "Мне приходится вставать в четыре.",
+        "en": "I have to wake up at four.",
+        "hint": "have to wake up",
+        "note": "I have to wake up at four."
+      },
+      {
+        "kind": "?",
+        "ru": "Ему нужно доложить капитану?",
+        "en": "Does he need to report to the captain?",
+        "hint": "report to",
+        "note": "Does he need to report..."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не хочу работать в шторм.",
+        "en": "I do not want to work in a storm.",
+        "hint": "in a storm",
+        "note": "I do not want to work..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы хотим поймать больше рыбы.",
+        "en": "We want to catch more fish.",
+        "hint": "want to catch",
+        "note": "We want to catch more fish."
+      },
+      {
+        "kind": "+",
+        "ru": "Ей приходится мыть посуду на камбузе.",
+        "en": "She has to wash dishes in the galley.",
+        "hint": "has to",
+        "note": "She has to wash..."
       }
     ]
   },
   {
     "id": "L6",
-    "level": "A2",
-    "title": "Урок 6. Прошедшая вахта и отчёт капитану (Past Simple)",
-    "subtitle": "Рассказываем, что сделали за смену: checked, cleaned, hauled, fixed, saw",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Did</b> you check?</td><td class='p-2 font-mono text-emerald-300'>I <b>checked / saw / fixed</b></td><td class='p-2 font-mono text-rose-300'>I <b>didn't</b> check</td></tr></tbody></table>",
+    "level": "A1",
+    "title": "Урок 6. Модальные глаголы и ТБ (can / should / must)",
+    "subtitle": "Запреты, советы и обязательные правила на судне",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Модальный</th><th class='p-2'>Смысл</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-emerald-300'>can / cannot</span></td><td class='p-2'>могу / не могу</td><td class='p-2'>Can you hold this rope?</td></tr><tr><td class='p-2'><span class='font-mono text-cyan-300'>should</span></td><td class='p-2'>стоит / совет</td><td class='p-2'>You should wear boots.</td></tr><tr><td class='p-2'><span class='font-mono text-amber-300'>must / must not</span></td><td class='p-2'>обязательно / запрещено</td><td class='p-2'>You must not run on deck.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "can",
+        "ru": "могу"
+      },
+      {
+        "en": "should",
+        "ru": "стоит"
+      },
+      {
+        "en": "must",
+        "ru": "обязан"
+      },
+      {
+        "en": "must not",
+        "ru": "запрещено"
+      },
+      {
+        "en": "lifejacket",
+        "ru": "спасжилет"
+      },
+      {
+        "en": "harness",
+        "ru": "страховка"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Ты должен надеть спасательный жилет.",
+        "en": "You must wear a lifejacket.",
+        "hint": "must wear",
+        "note": "Без to после must."
+      },
+      {
+        "kind": "-",
+        "ru": "Не бегай по мокрой палубе.",
+        "en": "You must not run on wet deck.",
+        "hint": "must not run",
+        "note": "Запрет по ТБ."
+      },
+      {
+        "kind": "?",
+        "ru": "Можешь подержать этот канат?",
+        "en": "Can you hold this rope?",
+        "hint": "Can you hold",
+        "note": "Вежливая просьба."
+      },
+      {
+        "kind": "+",
+        "ru": "Тебе стоит надеть страховку.",
+        "en": "You should wear a harness.",
+        "hint": "harness = страховка",
+        "note": "Мягкий совет."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не могу открыть этот люк.",
+        "en": "I cannot open this hatch.",
+        "hint": "hatch = люк",
+        "note": "I cannot open..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы можем остановить лебёдку.",
+        "en": "We can stop the winch.",
+        "hint": "stop the winch",
+        "note": "We can stop..."
+      },
+      {
+        "kind": "?",
+        "ru": "Что мне следует сделать?",
+        "en": "What should I do?",
+        "hint": "What should I do?",
+        "note": "Вопрос о действии."
+      },
+      {
+        "kind": "+",
+        "ru": "Экипаж должен знать место сбора.",
+        "en": "The crew must know the muster station.",
+        "hint": "muster station",
+        "note": "The crew must know..."
+      },
+      {
+        "kind": "-",
+        "ru": "Не кури в машинном отделении.",
+        "en": "You must not smoke in the engine room.",
+        "hint": "engine room",
+        "note": "Строгий запрет."
+      },
+      {
+        "kind": "+",
+        "ru": "Ты можешь идти в каюту.",
+        "en": "You can go to the cabin.",
+        "hint": "go to the cabin",
+        "note": "You can go..."
+      },
+      {
+        "kind": "?",
+        "ru": "Могу я взять аптечку?",
+        "en": "Can I take the first aid kit?",
+        "hint": "first aid kit",
+        "note": "Can I take..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы должны закрыть водонепроницаемые двери.",
+        "en": "We must close watertight doors.",
+        "hint": "watertight doors",
+        "note": "We must close..."
+      },
+      {
+        "kind": "-",
+        "ru": "Тебе не стоит стоять под грузом.",
+        "en": "You should not stand under the load.",
+        "hint": "under the load",
+        "note": "Совет по ТБ."
+      },
+      {
+        "kind": "+",
+        "ru": "Я слышу тебя по рации.",
+        "en": "I can hear you on the radio.",
+        "hint": "on the radio",
+        "note": "I can hear you..."
+      },
+      {
+        "kind": "?",
+        "ru": "Можем мы швартоваться сейчас?",
+        "en": "Can we moor now?",
+        "hint": "moor = швартоваться",
+        "note": "Can we moor now?"
+      },
+      {
+        "kind": "+",
+        "ru": "Каждый должен проверить фонарь.",
+        "en": "Everyone must check the flashlight.",
+        "hint": "flashlight",
+        "note": "Everyone must check..."
+      },
+      {
+        "kind": "+",
+        "ru": "Ты должен надеть спасательный жилет.",
+        "en": "You must wear a lifejacket.",
+        "hint": "must wear",
+        "note": "Без to после must."
+      },
+      {
+        "kind": "-",
+        "ru": "Не бегай по мокрой палубе.",
+        "en": "You must not run on wet deck.",
+        "hint": "must not run",
+        "note": "Запрет по ТБ."
+      },
+      {
+        "kind": "?",
+        "ru": "Можешь подержать этот канат?",
+        "en": "Can you hold this rope?",
+        "hint": "Can you hold",
+        "note": "Вежливая просьба."
+      },
+      {
+        "kind": "+",
+        "ru": "Тебе стоит надеть страховку.",
+        "en": "You should wear a harness.",
+        "hint": "harness = страховка",
+        "note": "Мягкий совет."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не могу открыть этот люк.",
+        "en": "I cannot open this hatch.",
+        "hint": "hatch = люк",
+        "note": "I cannot open..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы можем остановить лебёдку.",
+        "en": "We can stop the winch.",
+        "hint": "stop the winch",
+        "note": "We can stop..."
+      },
+      {
+        "kind": "?",
+        "ru": "Что мне следует сделать?",
+        "en": "What should I do?",
+        "hint": "What should I do?",
+        "note": "Вопрос о действии."
+      },
+      {
+        "kind": "+",
+        "ru": "Экипаж должен знать место сбора.",
+        "en": "The crew must know the muster station.",
+        "hint": "muster station",
+        "note": "The crew must know..."
+      }
+    ]
+  },
+  {
+    "id": "L7",
+    "level": "A1",
+    "title": "Урок 7. Прошлая смена (Past Simple: -ed и did / didn't)",
+    "subtitle": "Отчитываемся о проверках, уборке и работе на палубе",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-cyan-300'><b>Did</b> you check?</span></td><td class='p-2'><span class='font-mono text-emerald-300'>I <b>checked / cleaned / secured</b></span></td><td class='p-2'><span class='font-mono text-rose-300'>I <b>didn't</b> check</span></td></tr></tbody></table>",
     "vocabChips": [
       {
         "en": "checked",
@@ -2218,515 +2561,2223 @@
       },
       {
         "en": "cleaned",
-        "ru": "почистил"
+        "ru": "помыл"
+      },
+      {
+        "en": "secured",
+        "ru": "закрепил"
       },
       {
         "en": "fixed",
         "ru": "починил"
       },
       {
-        "en": "caught",
-        "ru": "поймали"
+        "en": "did not",
+        "ru": "не делал"
       },
       {
-        "en": "yesterday",
-        "ru": "вчера"
-      },
-      {
-        "en": "last watch",
-        "ru": "прошлая вахта"
+        "en": "shift",
+        "ru": "смена"
       }
     ],
     "drills": [
       {
         "kind": "+",
-        "ru": "Я проверил все канаты.",
-        "en": "I checked all lines.",
+        "ru": "Я проверил все швартовы.",
+        "en": "I checked all mooring lines.",
         "hint": "checked",
-        "note": "I checked all lines."
+        "note": "I checked all..."
       },
       {
         "kind": "?",
         "ru": "Ты проверил лебёдку?",
         "en": "Did you check the winch?",
         "hint": "Did you check",
-        "note": "Did you check the winch?"
+        "note": "После Did без -ed."
       },
       {
         "kind": "-",
-        "ru": "Я не видел проблему.",
-        "en": "I did not see the problem.",
-        "hint": "did not see",
-        "note": "I did not see the problem."
+        "ru": "Я не мыл палубу вчера.",
+        "en": "I did not wash the deck yesterday.",
+        "hint": "did not wash",
+        "note": "Отрицание в Past."
       },
       {
         "kind": "+",
-        "ru": "Мы поймали много рыбы вчера.",
-        "en": "We caught a lot of fish yesterday.",
-        "hint": "caught",
-        "note": "catch -> caught."
-      },
-      {
-        "kind": "+",
-        "ru": "Я почистил палубу.",
-        "en": "I cleaned the deck.",
-        "hint": "cleaned",
-        "note": "I cleaned the deck."
-      },
-      {
-        "kind": "+",
-        "ru": "Механик починил двигатель.",
-        "en": "The engineer fixed the engine.",
-        "hint": "fixed",
-        "note": "The engineer fixed the engine."
+        "ru": "Мы закрепили трал.",
+        "en": "We secured the trawl.",
+        "hint": "secured",
+        "note": "We secured the trawl."
       },
       {
         "kind": "?",
-        "ru": "Вы закончили сортировку?",
+        "ru": "Они закрыли люки?",
+        "en": "Did they close the hatches?",
+        "hint": "Did they close",
+        "note": "Did they close..."
+      },
+      {
+        "kind": "-",
+        "ru": "Механик не починил насос.",
+        "en": "The engineer did not fix the pump.",
+        "hint": "did not fix",
+        "note": "The engineer did not..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я позвал боцмана по рации.",
+        "en": "I called the bosun on the radio.",
+        "hint": "called",
+        "note": "I called the bosun..."
+      },
+      {
+        "kind": "+",
+        "ru": "Экипаж отработал тревогу.",
+        "en": "The crew practiced the drill.",
+        "hint": "drill = тревога",
+        "note": "The crew practiced..."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты закончил сортировку?",
         "en": "Did you finish sorting?",
         "hint": "finish sorting",
-        "note": "Did you finish sorting?"
+        "note": "Did you finish..."
       },
       {
         "kind": "-",
-        "ru": "Мы не закончили работу.",
-        "en": "We did not finish the job.",
-        "hint": "did not finish",
-        "note": "We did not finish the job."
+        "ru": "Мы не потеряли буй.",
+        "en": "We did not lose the buoy.",
+        "hint": "buoy = буй",
+        "note": "We did not lose..."
       },
       {
         "kind": "+",
-        "ru": "Вахта была тяжёлой.",
-        "en": "The watch was hard.",
-        "hint": "was hard",
-        "note": "The watch was hard."
+        "ru": "Я проверил спасательные жилеты.",
+        "en": "I checked the lifejackets.",
+        "hint": "lifejackets",
+        "note": "I checked..."
+      },
+      {
+        "kind": "+",
+        "ru": "Они заправили судно.",
+        "en": "They refueled the vessel.",
+        "hint": "refueled",
+        "note": "They refueled..."
       },
       {
         "kind": "?",
-        "ru": "Где ты был вчера вечером?",
-        "en": "Where were you last night?",
-        "hint": "last night",
-        "note": "Where were you last night?"
-      },
-      {
-        "kind": "+",
-        "ru": "Волны были большими.",
-        "en": "The waves were big.",
-        "hint": "waves",
-        "note": "The waves were big."
-      },
-      {
-        "kind": "+",
-        "ru": "Я спал хорошо.",
-        "en": "I slept well.",
-        "hint": "slept",
-        "note": "sleep -> slept."
+        "ru": "Когда вы начали траление?",
+        "en": "When did you start trawling?",
+        "hint": "trawling",
+        "note": "When did you start..."
       },
       {
         "kind": "-",
-        "ru": "Никто не пострадал.",
-        "en": "Nobody was hurt.",
-        "hint": "was hurt",
-        "note": "Nobody was hurt."
+        "ru": "Капитан не отменил выход.",
+        "en": "The captain did not cancel sailing.",
+        "hint": "cancel",
+        "note": "The captain did not..."
       },
       {
         "kind": "+",
-        "ru": "Мы вернулись в порт.",
-        "en": "We came back to port.",
-        "hint": "came back",
-        "note": "We came back to port."
+        "ru": "Я вытер воду с трапа.",
+        "en": "I wiped water off the ladder.",
+        "hint": "ladder",
+        "note": "I wiped water..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы доложили о готовности.",
+        "en": "We reported readiness.",
+        "hint": "reported",
+        "note": "We reported readiness."
+      },
+      {
+        "kind": "+",
+        "ru": "Я проверил все швартовы.",
+        "en": "I checked all mooring lines.",
+        "hint": "checked",
+        "note": "I checked all..."
       },
       {
         "kind": "?",
-        "ru": "Когда вы бросили якорь?",
-        "en": "When did you drop the anchor?",
-        "hint": "anchor",
-        "note": "When did you drop the anchor?"
-      },
-      {
-        "kind": "+",
-        "ru": "Я закрыл дверь трюма.",
-        "en": "I closed the hold door.",
-        "hint": "closed",
-        "note": "I closed the hold door."
-      },
-      {
-        "kind": "+",
-        "ru": "Он помог мне с ящиками.",
-        "en": "He helped me with the boxes.",
-        "hint": "helped",
-        "note": "He helped me with the boxes."
+        "ru": "Ты проверил лебёдку?",
+        "en": "Did you check the winch?",
+        "hint": "Did you check",
+        "note": "После Did без -ed."
       },
       {
         "kind": "-",
-        "ru": "Мы не потеряли сеть.",
-        "en": "We did not lose the net.",
-        "hint": "lose",
-        "note": "We did not lose the net."
-      },
-      {
-        "kind": "?",
-        "ru": "Ты сообщил капитану?",
-        "en": "Did you tell the captain?",
-        "hint": "tell",
-        "note": "Did you tell the captain?"
+        "ru": "Я не мыл палубу вчера.",
+        "en": "I did not wash the deck yesterday.",
+        "hint": "did not wash",
+        "note": "Отрицание в Past."
       },
       {
         "kind": "+",
-        "ru": "Я сказал боцману.",
-        "en": "I told the bosun.",
-        "hint": "told",
-        "note": "I told the bosun."
+        "ru": "Мы закрепили трал.",
+        "en": "We secured the trawl.",
+        "hint": "secured",
+        "note": "We secured the trawl."
+      },
+      {
+        "kind": "?",
+        "ru": "Они закрыли люки?",
+        "en": "Did they close the hatches?",
+        "hint": "Did they close",
+        "note": "Did they close..."
+      },
+      {
+        "kind": "-",
+        "ru": "Механик не починил насос.",
+        "en": "The engineer did not fix the pump.",
+        "hint": "did not fix",
+        "note": "The engineer did not..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я позвал боцмана по рации.",
+        "en": "I called the bosun on the radio.",
+        "hint": "called",
+        "note": "I called the bosun..."
+      },
+      {
+        "kind": "+",
+        "ru": "Экипаж отработал тревогу.",
+        "en": "The crew practiced the drill.",
+        "hint": "drill = тревога",
+        "note": "The crew practiced..."
       }
     ]
   },
   {
-    "id": "L7",
-    "level": "A2",
-    "title": "Урок 7. Радиообмен VHF и тревоги (Copy that / Man Overboard)",
-    "subtitle": "Критически важные фразы безопасности на море и общение по рации",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-rose-950/60 text-rose-300 border-b border-slate-800'><th class='p-2'>Фраза VHF</th><th class='p-2'>Значение</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-emerald-300'><b>Copy that / Roger</b></td><td class='p-2'>Принято / Понял</td></tr><tr><td class='p-2 font-mono text-amber-300'><b>Say again / Over</b></td><td class='p-2'>Повторите / Приём</td></tr><tr><td class='p-2 font-mono text-rose-300'><b>Man overboard!</b></td><td class='p-2'>Человек за бортом!</td></tr></tbody></table>",
+    "id": "L8",
+    "level": "A1",
+    "title": "Урок 8. На борту в прошлом (was / were и неправильные глаголы)",
+    "subtitle": "«Он спустился в каюту», «Мы поймали улов», «Я был на мостике»",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>V1</th><th class='p-2'>V2 (Прошлое +)</th><th class='p-2'>Перевод</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>go / come / see</td><td class='p-2'><span class='font-mono text-emerald-300'>went / came / saw</span></td><td class='p-2'>пошёл / пришёл / увидел</td></tr><tr><td class='p-2'>catch / take / get</td><td class='p-2'><span class='font-mono text-cyan-300'>caught / took / got</span></td><td class='p-2'>поймал / взял / получил</td></tr><tr><td class='p-2'>am, is / are</td><td class='p-2'><span class='font-mono text-amber-300'>was / were</span></td><td class='p-2'>был / были</td></tr></tbody></table>",
     "vocabChips": [
       {
-        "en": "copy that",
-        "ru": "принято"
+        "en": "went down",
+        "ru": "спустился"
       },
       {
-        "en": "say again",
-        "ru": "повторите"
+        "en": "cabin",
+        "ru": "каюта"
       },
       {
-        "en": "man overboard",
-        "ru": "человек за бортом"
+        "en": "caught",
+        "ru": "поймали"
       },
       {
-        "en": "muster station",
-        "ru": "место сбора"
+        "en": "saw",
+        "ru": "увидел"
       },
       {
-        "en": "emergency",
-        "ru": "авария / тревога"
+        "en": "was / were",
+        "ru": "был / были"
       },
       {
-        "en": "fire",
-        "ru": "пожар"
+        "en": "took",
+        "ru": "взял"
       }
     ],
     "drills": [
       {
         "kind": "+",
-        "ru": "Принято, я иду.",
-        "en": "Copy that I am coming.",
-        "hint": "Copy that",
-        "note": "Стандартный ответ по рации."
+        "ru": "Он спустился в каюту.",
+        "en": "He went down to the cabin.",
+        "hint": "go -> went down",
+        "note": "Классическая фраза в рейсе."
+      },
+      {
+        "kind": "?",
+        "ru": "Куда он пошёл?",
+        "en": "Where did he go?",
+        "hint": "Did he go",
+        "note": "После did возвращаем go."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не спускался в трюм.",
+        "en": "I did not go down to the hold.",
+        "hint": "did not go down",
+        "note": "Отрицание в Past."
       },
       {
         "kind": "+",
-        "ru": "Повторите, пожалуйста.",
-        "en": "Say again please.",
-        "hint": "Say again",
-        "note": "По радиосвязи принято говорить Say again."
+        "ru": "Мы поймали большой улов.",
+        "en": "We caught a big catch.",
+        "hint": "catch -> caught",
+        "note": "We caught a big catch."
+      },
+      {
+        "kind": "?",
+        "ru": "Что вы поймали?",
+        "en": "What did you catch?",
+        "hint": "What did you catch",
+        "note": "What did you catch?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я увидел буй по правому борту.",
+        "en": "I saw a buoy on starboard.",
+        "hint": "see -> saw",
+        "note": "I saw a buoy..."
+      },
+      {
+        "kind": "+",
+        "ru": "Боцман взял канат.",
+        "en": "The bosun took the line.",
+        "hint": "take -> took",
+        "note": "The bosun took..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я был на ночной вахте.",
+        "en": "I was on night watch.",
+        "hint": "was on watch",
+        "note": "I was on night watch."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты был на палубе?",
+        "en": "Were you on deck?",
+        "hint": "Were you",
+        "note": "Were you on deck?"
+      },
+      {
+        "kind": "-",
+        "ru": "Волны не были высокими.",
+        "en": "The waves were not high.",
+        "hint": "were not",
+        "note": "The waves were not high."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы пришли в порт утром.",
+        "en": "We came to port in the morning.",
+        "hint": "come -> came",
+        "note": "We came to port..."
+      },
+      {
+        "kind": "+",
+        "ru": "Команда получила приказ.",
+        "en": "The crew got the order.",
+        "hint": "get -> got",
+        "note": "The crew got the order."
+      },
+      {
+        "kind": "?",
+        "ru": "Где ты был во время шторма?",
+        "en": "Where were you during the storm?",
+        "hint": "during the storm",
+        "note": "Where were you..."
+      },
+      {
+        "kind": "-",
+        "ru": "Она не видела сигнал.",
+        "en": "She did not see the signal.",
+        "hint": "did not see",
+        "note": "She did not see..."
+      },
+      {
+        "kind": "+",
+        "ru": "У нас был хороший рейс.",
+        "en": "We had a good trip.",
+        "hint": "have -> had",
+        "note": "We had a good trip."
+      },
+      {
+        "kind": "+",
+        "ru": "Он вышел на палубу.",
+        "en": "He came out on deck.",
+        "hint": "came out",
+        "note": "He came out on deck."
+      },
+      {
+        "kind": "+",
+        "ru": "Он спустился в каюту.",
+        "en": "He went down to the cabin.",
+        "hint": "go -> went down",
+        "note": "Классическая фраза в рейсе."
+      },
+      {
+        "kind": "?",
+        "ru": "Куда он пошёл?",
+        "en": "Where did he go?",
+        "hint": "Did he go",
+        "note": "После did возвращаем go."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не спускался в трюм.",
+        "en": "I did not go down to the hold.",
+        "hint": "did not go down",
+        "note": "Отрицание в Past."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы поймали большой улов.",
+        "en": "We caught a big catch.",
+        "hint": "catch -> caught",
+        "note": "We caught a big catch."
+      },
+      {
+        "kind": "?",
+        "ru": "Что вы поймали?",
+        "en": "What did you catch?",
+        "hint": "What did you catch",
+        "note": "What did you catch?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я увидел буй по правому борту.",
+        "en": "I saw a buoy on starboard.",
+        "hint": "see -> saw",
+        "note": "I saw a buoy..."
+      },
+      {
+        "kind": "+",
+        "ru": "Боцман взял канат.",
+        "en": "The bosun took the line.",
+        "hint": "take -> took",
+        "note": "The bosun took..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я был на ночной вахте.",
+        "en": "I was on night watch.",
+        "hint": "was on watch",
+        "note": "I was on night watch."
+      }
+    ]
+  },
+  {
+    "id": "L9",
+    "level": "A2",
+    "title": "Урок 9. Предстоящий рейс (will и going to)",
+    "subtitle": "Планы экипажа и быстрые решения по рации",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Будущее</th><th class='p-2'>Формула</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='text-cyan-300 font-semibold'>will + V1</span></td><td class='p-2'>решение / радио</td><td class='p-2'>I will check the stern now.</td></tr><tr><td class='p-2'><span class='text-emerald-300 font-semibold'>going to + V1</span></td><td class='p-2'>план рейса</td><td class='p-2'>We are going to sail at 06:00.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "will",
+        "ru": "сделаю (сейчас)"
+      },
+      {
+        "en": "going to",
+        "ru": "собираюсь (план)"
+      },
+      {
+        "en": "sail",
+        "ru": "выходить в море"
+      },
+      {
+        "en": "dock",
+        "ru": "швартоваться"
+      },
+      {
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "en": "tonight",
+        "ru": "сегодня ночью"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я проверю корму прямо сейчас.",
+        "en": "I will check the stern now.",
+        "hint": "will check",
+        "note": "Быстрое решение."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты пойдёшь на вахту?",
+        "en": "Will you go on watch?",
+        "hint": "Will you go",
+        "note": "Will you go on watch?"
+      },
+      {
+        "kind": "-",
+        "ru": "Мы не выйдем в шторм.",
+        "en": "We will not sail in a storm.",
+        "hint": "will not sail",
+        "note": "We will not sail..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы собираемся выйти в шесть утра.",
+        "en": "We are going to sail at six.",
+        "hint": "going to sail",
+        "note": "Запланированный выход."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда вы будете швартоваться?",
+        "en": "When are you going to dock?",
+        "hint": "going to dock",
+        "note": "When are you going to dock?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я принесу спасательные жилеты.",
+        "en": "I will bring the lifejackets.",
+        "hint": "will bring",
+        "note": "I will bring..."
+      },
+      {
+        "kind": "-",
+        "ru": "Он не будет спать на смене.",
+        "en": "He will not sleep on duty.",
+        "hint": "will not sleep",
+        "note": "He will not sleep..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы собираемся чистить трюм.",
+        "en": "We are going to clean the hold.",
+        "hint": "going to clean",
+        "note": "We are going to clean..."
+      },
+      {
+        "kind": "?",
+        "ru": "Улов будет большим?",
+        "en": "Will the catch be big?",
+        "hint": "Will the catch be",
+        "note": "Will the catch be big?"
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан свяжется с портом.",
+        "en": "The captain will call the port.",
+        "hint": "will call",
+        "note": "The captain will call..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я отправлю отчёт вечером.",
+        "en": "I will send the report tonight.",
+        "hint": "tonight",
+        "note": "I will send..."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не собираюсь менять курс.",
+        "en": "I am not going to change course.",
+        "hint": "not going to",
+        "note": "I am not going to..."
+      },
+      {
+        "kind": "?",
+        "ru": "Кто пойдёт в машинное отделение?",
+        "en": "Who will go to the engine room?",
+        "hint": "Who will go",
+        "note": "Who will go..."
+      },
+      {
+        "kind": "+",
+        "ru": "Погода улучшится завтра.",
+        "en": "The weather will improve tomorrow.",
+        "hint": "improve",
+        "note": "The weather will improve..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы будем готовы через минуту.",
+        "en": "We will be ready in a minute.",
+        "hint": "in a minute",
+        "note": "We will be ready..."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты будешь на связи?",
+        "en": "Will you stay on radio?",
+        "hint": "on radio",
+        "note": "Will you stay on radio?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я проверю корму прямо сейчас.",
+        "en": "I will check the stern now.",
+        "hint": "will check",
+        "note": "Быстрое решение."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты пойдёшь на вахту?",
+        "en": "Will you go on watch?",
+        "hint": "Will you go",
+        "note": "Will you go on watch?"
+      },
+      {
+        "kind": "-",
+        "ru": "Мы не выйдем в шторм.",
+        "en": "We will not sail in a storm.",
+        "hint": "will not sail",
+        "note": "We will not sail..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы собираемся выйти в шесть утра.",
+        "en": "We are going to sail at six.",
+        "hint": "going to sail",
+        "note": "Запланированный выход."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда вы будете швартоваться?",
+        "en": "When are you going to dock?",
+        "hint": "going to dock",
+        "note": "When are you going to dock?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я принесу спасательные жилеты.",
+        "en": "I will bring the lifejackets.",
+        "hint": "will bring",
+        "note": "I will bring..."
+      },
+      {
+        "kind": "-",
+        "ru": "Он не будет спать на смене.",
+        "en": "He will not sleep on duty.",
+        "hint": "will not sleep",
+        "note": "He will not sleep..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы собираемся чистить трюм.",
+        "en": "We are going to clean the hold.",
+        "hint": "going to clean",
+        "note": "We are going to clean..."
+      }
+    ]
+  },
+  {
+    "id": "L10",
+    "level": "A2",
+    "title": "Урок 10. Работа в данную секунду (Present Continuous)",
+    "subtitle": "Докладываем о процессе: траление, сортировка, откачка, ремонт",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-cyan-300'><b>Are</b> you hauling?</span></td><td class='p-2'><span class='font-mono text-emerald-300'>I <b>am sorting</b> fish.</span></td><td class='p-2'><span class='font-mono text-rose-300'>The pump <b>is not working</b>.</span></td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "hauling",
+        "ru": "выбирающий"
+      },
+      {
+        "en": "sorting",
+        "ru": "сортирующий"
+      },
+      {
+        "en": "pumping",
+        "ru": "откачивающий"
+      },
+      {
+        "en": "towing",
+        "ru": "буксирующий"
+      },
+      {
+        "en": "right now",
+        "ru": "прямо сейчас"
+      },
+      {
+        "en": "steering",
+        "ru": "рулящий"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я сейчас сортирую рыбу.",
+        "en": "I am sorting the fish now.",
+        "hint": "am sorting",
+        "note": "Процесс прямо сейчас."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты сейчас выбираешь сеть?",
+        "en": "Are you hauling the net now?",
+        "hint": "hauling the net",
+        "note": "Are you hauling..."
+      },
+      {
+        "kind": "-",
+        "ru": "Лебёдка сейчас не работает.",
+        "en": "The winch is not working now.",
+        "hint": "is not working",
+        "note": "The winch is not working."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы откачиваем воду из трюма.",
+        "en": "We are pumping water from the hold.",
+        "hint": "pumping water",
+        "note": "We are pumping..."
+      },
+      {
+        "kind": "?",
+        "ru": "Куда вы буксируете лодку?",
+        "en": "Where are you towing the boat?",
+        "hint": "towing",
+        "note": "Where are you towing..."
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан держит курс на север.",
+        "en": "The captain is steering north.",
+        "hint": "steering",
+        "note": "The captain is steering..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я надеваю гидрокостюм.",
+        "en": "I am putting on a survival suit.",
+        "hint": "survival suit",
+        "note": "I am putting on..."
+      },
+      {
+        "kind": "-",
+        "ru": "Я сейчас не отдыхаю.",
+        "en": "I am not resting now.",
+        "hint": "not resting",
+        "note": "I am not resting now."
+      },
+      {
+        "kind": "?",
+        "ru": "Что делает механик?",
+        "en": "What is the engineer doing?",
+        "hint": "doing",
+        "note": "What is the engineer doing?"
+      },
+      {
+        "kind": "+",
+        "ru": "Волны бьют в правый борт.",
+        "en": "Waves are hitting the starboard side.",
+        "hint": "hitting",
+        "note": "Waves are hitting..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы грузим лёд.",
+        "en": "We are loading ice.",
+        "hint": "loading ice",
+        "note": "We are loading ice."
+      },
+      {
+        "kind": "-",
+        "ru": "Рация не передаёт сигнал.",
+        "en": "The radio is not transmitting.",
+        "hint": "transmitting",
+        "note": "The radio is not transmitting."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты слушаешь канал 16?",
+        "en": "Are you monitoring channel 16?",
+        "hint": "channel 16",
+        "note": "Are you monitoring..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я иду на корму.",
+        "en": "I am going to the stern.",
+        "hint": "going to the stern",
+        "note": "I am going..."
+      },
+      {
+        "kind": "+",
+        "ru": "Команда готовит буксир.",
+        "en": "The crew is preparing the tow.",
+        "hint": "preparing",
+        "note": "The crew is preparing..."
+      },
+      {
+        "kind": "?",
+        "ru": "Кто держит трос?",
+        "en": "Who is holding the cable?",
+        "hint": "holding",
+        "note": "Who is holding the cable?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я сейчас сортирую рыбу.",
+        "en": "I am sorting the fish now.",
+        "hint": "am sorting",
+        "note": "Процесс прямо сейчас."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты сейчас выбираешь сеть?",
+        "en": "Are you hauling the net now?",
+        "hint": "hauling the net",
+        "note": "Are you hauling..."
+      },
+      {
+        "kind": "-",
+        "ru": "Лебёдка сейчас не работает.",
+        "en": "The winch is not working now.",
+        "hint": "is not working",
+        "note": "The winch is not working."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы откачиваем воду из трюма.",
+        "en": "We are pumping water from the hold.",
+        "hint": "pumping water",
+        "note": "We are pumping..."
+      },
+      {
+        "kind": "?",
+        "ru": "Куда вы буксируете лодку?",
+        "en": "Where are you towing the boat?",
+        "hint": "towing",
+        "note": "Where are you towing..."
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан держит курс на север.",
+        "en": "The captain is steering north.",
+        "hint": "steering",
+        "note": "The captain is steering..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я надеваю гидрокостюм.",
+        "en": "I am putting on a survival suit.",
+        "hint": "survival suit",
+        "note": "I am putting on..."
+      },
+      {
+        "kind": "-",
+        "ru": "Я сейчас не отдыхаю.",
+        "en": "I am not resting now.",
+        "hint": "not resting",
+        "note": "I am not resting now."
+      }
+    ]
+  },
+  {
+    "id": "L11",
+    "level": "A2",
+    "title": "Урок 11. Морские предлоги (on / in / at / to / from)",
+    "subtitle": "Точное положение на судне, в порту и по времени вахты",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Предлог</th><th class='p-2'>На судне</th><th class='p-2'>Время / Связь</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-emerald-300'>on</span></td><td class='p-2'>on deck, on the bridge, on watch</td><td class='p-2'>on Monday, on channel 16</td></tr><tr><td class='p-2'><span class='font-mono text-cyan-300'>in</span></td><td class='p-2'>in the hold, in the cabin, in port</td><td class='p-2'>in ten minutes, in fog</td></tr><tr><td class='p-2'><span class='font-mono text-amber-300'>at / to</span></td><td class='p-2'>at the bow, go to the stern</td><td class='p-2'>at 04:00, at sea</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "on deck",
+        "ru": "на палубе"
+      },
+      {
+        "en": "in the hold",
+        "ru": "в трюме"
+      },
+      {
+        "en": "at sea",
+        "ru": "в море"
+      },
+      {
+        "en": "to port",
+        "ru": "в порт"
+      },
+      {
+        "en": "at 04:00",
+        "ru": "в 04:00"
+      },
+      {
+        "en": "from stern",
+        "ru": "с кормы"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я на палубе.",
+        "en": "I am on deck.",
+        "hint": "on deck",
+        "note": "На открытой палубе -> on."
+      },
+      {
+        "kind": "+",
+        "ru": "Улов в трюме.",
+        "en": "The catch is in the hold.",
+        "hint": "in the hold",
+        "note": "Внутри помещения -> in."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы в море уже три дня.",
+        "en": "We are at sea for three days.",
+        "hint": "at sea",
+        "note": "Устойчивое выражение at sea."
+      },
+      {
+        "kind": "+",
+        "ru": "Спустись в каюту.",
+        "en": "Go down to the cabin.",
+        "hint": "to the cabin",
+        "note": "Направление -> to."
+      },
+      {
+        "kind": "+",
+        "ru": "Вахта начинается в 04:00.",
+        "en": "Watch starts at four AM.",
+        "hint": "at four AM",
+        "note": "Точное время -> at."
+      },
+      {
+        "kind": "+",
+        "ru": "Сигнал на 16-м канале.",
+        "en": "The call is on channel 16.",
+        "hint": "on channel 16",
+        "note": "Радиоканал -> on."
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан на мостике.",
+        "en": "The captain is on the bridge.",
+        "hint": "on the bridge",
+        "note": "On the bridge."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы в тумане.",
+        "en": "We are in thick fog.",
+        "hint": "in thick fog",
+        "note": "В тумане -> in."
+      },
+      {
+        "kind": "+",
+        "ru": "Подай канат с кормы.",
+        "en": "Pass the line from the stern.",
+        "hint": "from the stern",
+        "note": "Откуда -> from."
+      },
+      {
+        "kind": "+",
+        "ru": "Вернёмся в порт завтра.",
+        "en": "We return to port tomorrow.",
+        "hint": "to port",
+        "note": "To port."
+      },
+      {
+        "kind": "+",
+        "ru": "Огнетушитель у двери.",
+        "en": "The extinguisher is at the door.",
+        "hint": "at the door",
+        "note": "У точки -> at."
+      },
+      {
+        "kind": "+",
+        "ru": "Помощь придёт через час.",
+        "en": "Help arrives in an hour.",
+        "hint": "in an hour",
+        "note": "Через время -> in."
+      },
+      {
+        "kind": "+",
+        "ru": "Держись за поручень.",
+        "en": "Hold onto the rail.",
+        "hint": "onto the rail",
+        "note": "Держаться за -> onto."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы работаем в ночную смену.",
+        "en": "We work on night shift.",
+        "hint": "on night shift",
+        "note": "На смене -> on."
+      },
+      {
+        "kind": "+",
+        "ru": "Лодка у причала.",
+        "en": "The boat is at the dock.",
+        "hint": "at the dock",
+        "note": "At the dock."
+      },
+      {
+        "kind": "+",
+        "ru": "Вода в машинном отделении.",
+        "en": "Water is in the engine room.",
+        "hint": "in the engine room",
+        "note": "In the engine room."
+      },
+      {
+        "kind": "+",
+        "ru": "Я на палубе.",
+        "en": "I am on deck.",
+        "hint": "on deck",
+        "note": "На открытой палубе -> on."
+      },
+      {
+        "kind": "+",
+        "ru": "Улов в трюме.",
+        "en": "The catch is in the hold.",
+        "hint": "in the hold",
+        "note": "Внутри помещения -> in."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы в море уже три дня.",
+        "en": "We are at sea for three days.",
+        "hint": "at sea",
+        "note": "Устойчивое выражение at sea."
+      },
+      {
+        "kind": "+",
+        "ru": "Спустись в каюту.",
+        "en": "Go down to the cabin.",
+        "hint": "to the cabin",
+        "note": "Направление -> to."
+      },
+      {
+        "kind": "+",
+        "ru": "Вахта начинается в 04:00.",
+        "en": "Watch starts at four AM.",
+        "hint": "at four AM",
+        "note": "Точное время -> at."
+      },
+      {
+        "kind": "+",
+        "ru": "Сигнал на 16-м канале.",
+        "en": "The call is on channel 16.",
+        "hint": "on channel 16",
+        "note": "Радиоканал -> on."
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан на мостике.",
+        "en": "The captain is on the bridge.",
+        "hint": "on the bridge",
+        "note": "On the bridge."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы в тумане.",
+        "en": "We are in thick fog.",
+        "hint": "in thick fog",
+        "note": "В тумане -> in."
+      }
+    ]
+  },
+  {
+    "id": "L12",
+    "level": "A2",
+    "title": "Урок 12. Сравнения в море (bigger / rougher / safer)",
+    "subtitle": "Сравниваем суда, волны, глубину и безопасность",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Степень</th><th class='p-2'>Примеры</th><th class='p-2'>Фраза</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>Сравнение</td><td class='p-2'>bigger, rougher, safer</td><td class='p-2'>This vessel is safer than that boat.</td></tr><tr><td class='p-2'>Превосходная</td><td class='p-2'>the biggest, the safest</td><td class='p-2'>Safety is the most important rule.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "safer",
+        "ru": "безопаснее"
+      },
+      {
+        "en": "rougher",
+        "ru": "более буйный"
+      },
+      {
+        "en": "bigger",
+        "ru": "больше"
+      },
+      {
+        "en": "deeper",
+        "ru": "глубже"
+      },
+      {
+        "en": "the safest",
+        "ru": "самый безопасный"
+      },
+      {
+        "en": "than",
+        "ru": "чем"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Это судно безопаснее той лодки.",
+        "en": "This vessel is safer than that boat.",
+        "hint": "safer than",
+        "note": "safe -> safer."
+      },
+      {
+        "kind": "+",
+        "ru": "Сегодня море спокойнее, чем вчера.",
+        "en": "The sea is calmer than yesterday.",
+        "hint": "calmer than",
+        "note": "calm -> calmer."
+      },
+      {
+        "kind": "+",
+        "ru": "Траулер больше шлюпки.",
+        "en": "The trawler is bigger than the boat.",
+        "hint": "bigger than",
+        "note": "big -> bigger."
+      },
+      {
+        "kind": "+",
+        "ru": "Здесь вода глубже.",
+        "en": "The water is deeper here.",
+        "hint": "deeper",
+        "note": "deep -> deeper."
+      },
+      {
+        "kind": "+",
+        "ru": "Безопасность — главное правило.",
+        "en": "Safety is the most important rule.",
+        "hint": "most important",
+        "note": "Длинное прилагательное."
+      },
+      {
+        "kind": "+",
+        "ru": "Это самый надёжный узел.",
+        "en": "This is the safest knot.",
+        "hint": "the safest",
+        "note": "Превосходная степень."
+      },
+      {
+        "kind": "+",
+        "ru": "Шторм сильнее ночью.",
+        "en": "The storm is stronger at night.",
+        "hint": "stronger",
+        "note": "strong -> stronger."
+      },
+      {
+        "kind": "+",
+        "ru": "Новая лебёдка быстрее.",
+        "en": "The new winch is faster.",
+        "hint": "faster",
+        "note": "fast -> faster."
+      },
+      {
+        "kind": "+",
+        "ru": "Улов лучше прошлой недели.",
+        "en": "The catch is better than last week.",
+        "hint": "better than",
+        "note": "good -> better."
+      },
+      {
+        "kind": "+",
+        "ru": "Каюта меньше камбуза.",
+        "en": "The cabin is smaller than the galley.",
+        "hint": "smaller than",
+        "note": "small -> smaller."
+      },
+      {
+        "kind": "+",
+        "ru": "Гидрокостюм теплее куртки.",
+        "en": "The survival suit is warmer.",
+        "hint": "warmer",
+        "note": "warm -> warmer."
+      },
+      {
+        "kind": "+",
+        "ru": "Этот маршрут короче.",
+        "en": "This route is shorter.",
+        "hint": "shorter",
+        "note": "short -> shorter."
+      },
+      {
+        "kind": "?",
+        "ru": "Какой борт ближе к причалу?",
+        "en": "Which side is closer to the dock?",
+        "hint": "closer to",
+        "note": "close -> closer."
+      },
+      {
+        "kind": "+",
+        "ru": "Это худшая погода в рейсе.",
+        "en": "This is the worst weather on trip.",
+        "hint": "the worst",
+        "note": "bad -> the worst."
+      },
+      {
+        "kind": "+",
+        "ru": "Второй насос мощнее.",
+        "en": "The second pump is stronger.",
+        "hint": "stronger",
+        "note": "Second pump."
+      },
+      {
+        "kind": "+",
+        "ru": "Нам нужно больше льда.",
+        "en": "We need more ice.",
+        "hint": "more ice",
+        "note": "More ice."
+      },
+      {
+        "kind": "+",
+        "ru": "Это судно безопаснее той лодки.",
+        "en": "This vessel is safer than that boat.",
+        "hint": "safer than",
+        "note": "safe -> safer."
+      },
+      {
+        "kind": "+",
+        "ru": "Сегодня море спокойнее, чем вчера.",
+        "en": "The sea is calmer than yesterday.",
+        "hint": "calmer than",
+        "note": "calm -> calmer."
+      },
+      {
+        "kind": "+",
+        "ru": "Траулер больше шлюпки.",
+        "en": "The trawler is bigger than the boat.",
+        "hint": "bigger than",
+        "note": "big -> bigger."
+      },
+      {
+        "kind": "+",
+        "ru": "Здесь вода глубже.",
+        "en": "The water is deeper here.",
+        "hint": "deeper",
+        "note": "deep -> deeper."
+      },
+      {
+        "kind": "+",
+        "ru": "Безопасность — главное правило.",
+        "en": "Safety is the most important rule.",
+        "hint": "most important",
+        "note": "Длинное прилагательное."
+      },
+      {
+        "kind": "+",
+        "ru": "Это самый надёжный узел.",
+        "en": "This is the safest knot.",
+        "hint": "the safest",
+        "note": "Превосходная степень."
+      },
+      {
+        "kind": "+",
+        "ru": "Шторм сильнее ночью.",
+        "en": "The storm is stronger at night.",
+        "hint": "stronger",
+        "note": "strong -> stronger."
+      },
+      {
+        "kind": "+",
+        "ru": "Новая лебёдка быстрее.",
+        "en": "The new winch is faster.",
+        "hint": "faster",
+        "note": "fast -> faster."
+      }
+    ]
+  },
+  {
+    "id": "L13",
+    "level": "B1",
+    "title": "Урок 13. Опыт и готовность к рейсу (Present Perfect)",
+    "subtitle": "Докладываем о выполненном и об опыте в море: already, yet, ever",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Форма</th><th class='p-2'>Маркеры</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-emerald-300'>have/has + V3</span></td><td class='p-2'>already · yet · ever · never</td><td class='p-2'>I have already checked the lines.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "already",
+        "ru": "уже"
+      },
+      {
+        "en": "yet",
+        "ru": "ещё не / уже"
+      },
+      {
+        "en": "ever",
+        "ru": "когда-нибудь"
+      },
+      {
+        "en": "never",
+        "ru": "никогда"
+      },
+      {
+        "en": "checked",
+        "ru": "проверил"
+      },
+      {
+        "en": "been at sea",
+        "ru": "бывал в море"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я уже проверил все тросы.",
+        "en": "I have already checked all cables.",
+        "hint": "already checked",
+        "note": "Результат важен сейчас."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты уже закрыл люки?",
+        "en": "Have you closed the hatches yet?",
+        "hint": "yet",
+        "note": "В вопросе в конце."
+      },
+      {
+        "kind": "-",
+        "ru": "Я ещё не отдыхал.",
+        "en": "I have not rested yet.",
+        "hint": "not ... yet",
+        "note": "Ещё не."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты когда-нибудь работал в море?",
+        "en": "Have you ever worked at sea?",
+        "hint": "ever worked",
+        "note": "Опыт в жизни."
+      },
+      {
+        "kind": "+",
+        "ru": "Я никогда не терял снаряжение.",
+        "en": "I have never lost gear.",
+        "hint": "never lost",
+        "note": "Never без not."
+      },
+      {
+        "kind": "+",
+        "ru": "Команда уже отработала тревогу.",
+        "en": "The crew has already done the drill.",
+        "hint": "has already done",
+        "note": "3-е лицо -> has."
+      },
+      {
+        "kind": "?",
+        "ru": "Вы уже вызвали берег?",
+        "en": "Have you called shore yet?",
+        "hint": "called shore",
+        "note": "Have you called..."
+      },
+      {
+        "kind": "-",
+        "ru": "Насос ещё не остановили.",
+        "en": "They have not stopped the pump yet.",
+        "hint": "not stopped",
+        "note": "Present Perfect passive/active."
+      },
+      {
+        "kind": "+",
+        "ru": "Я только что проверил рацию.",
+        "en": "I have just checked the radio.",
+        "hint": "just checked",
+        "note": "Только что."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты бывал на траулере?",
+        "en": "Have you ever been on a trawler?",
+        "hint": "ever been",
+        "note": "Опыт работы."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы загрузили весь лёд.",
+        "en": "We have loaded all ice.",
+        "hint": "loaded",
+        "note": "We have loaded..."
+      },
+      {
+        "kind": "-",
+        "ru": "Капитан ещё не дал курс.",
+        "en": "The captain has not set course yet.",
+        "hint": "set course",
+        "note": "Has not set..."
+      },
+      {
+        "kind": "+",
+        "ru": "Сигнал бедствия принят.",
+        "en": "We have received the distress call.",
+        "hint": "received",
+        "note": "Distress call."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты проверил аптечку?",
+        "en": "Have you checked the first aid kit?",
+        "hint": "first aid kit",
+        "note": "Have you checked..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я уже в гидрокостюме.",
+        "en": "I have put on the survival suit.",
+        "hint": "put on",
+        "note": "I have put on..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы прошли опасный риф.",
+        "en": "We have passed the reef.",
+        "hint": "reef",
+        "note": "We have passed..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я уже проверил все тросы.",
+        "en": "I have already checked all cables.",
+        "hint": "already checked",
+        "note": "Результат важен сейчас."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты уже закрыл люки?",
+        "en": "Have you closed the hatches yet?",
+        "hint": "yet",
+        "note": "В вопросе в конце."
+      },
+      {
+        "kind": "-",
+        "ru": "Я ещё не отдыхал.",
+        "en": "I have not rested yet.",
+        "hint": "not ... yet",
+        "note": "Ещё не."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты когда-нибудь работал в море?",
+        "en": "Have you ever worked at sea?",
+        "hint": "ever worked",
+        "note": "Опыт в жизни."
+      },
+      {
+        "kind": "+",
+        "ru": "Я никогда не терял снаряжение.",
+        "en": "I have never lost gear.",
+        "hint": "never lost",
+        "note": "Never без not."
+      },
+      {
+        "kind": "+",
+        "ru": "Команда уже отработала тревогу.",
+        "en": "The crew has already done the drill.",
+        "hint": "has already done",
+        "note": "3-е лицо -> has."
+      },
+      {
+        "kind": "?",
+        "ru": "Вы уже вызвали берег?",
+        "en": "Have you called shore yet?",
+        "hint": "called shore",
+        "note": "Have you called..."
+      },
+      {
+        "kind": "-",
+        "ru": "Насос ещё не остановили.",
+        "en": "They have not stopped the pump yet.",
+        "hint": "not stopped",
+        "note": "Present Perfect passive/active."
+      }
+    ]
+  },
+  {
+    "id": "L14",
+    "level": "B1",
+    "title": "Урок 14. Инциденты в рейсе (Past Continuous vs Past Simple)",
+    "subtitle": "Что происходило на фоне, когда случился сбой или тревога",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Фон (was/were + ing)</th><th class='p-2'>Связка</th><th class='p-2'>Событие (V2)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-cyan-300'>We were hauling the net</span></td><td class='p-2'><span class='text-amber-300 font-mono'>when</span></td><td class='p-2'><span class='font-mono text-emerald-300'>the line snapped.</span></td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "was hauling",
+        "ru": "выбирал (процесс)"
+      },
+      {
+        "en": "snapped",
+        "ru": "лопнул (трос)"
+      },
+      {
+        "en": "when",
+        "ru": "когда"
+      },
+      {
+        "en": "while",
+        "ru": "пока"
+      },
+      {
+        "en": "alarm rang",
+        "ru": "прозвучала тревога"
+      },
+      {
+        "en": "lost power",
+        "ru": "пропал ток"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Мы выбирали сеть, когда лопнул трос.",
+        "en": "We were hauling when the line snapped.",
+        "hint": "snapped",
+        "note": "Фон + короткое событие."
+      },
+      {
+        "kind": "+",
+        "ru": "Я спал в каюте, когда зазвонил сигнал.",
+        "en": "I was sleeping when the alarm rang.",
+        "hint": "alarm rang",
+        "note": "I was sleeping..."
+      },
+      {
+        "kind": "+",
+        "ru": "Механик чинил насос, когда пропал свет.",
+        "en": "The engineer was fixing when power failed.",
+        "hint": "power failed",
+        "note": "Power failed."
+      },
+      {
+        "kind": "?",
+        "ru": "Что ты делал, когда началась качка?",
+        "en": "What were you doing when rolling started?",
+        "hint": "rolling",
+        "note": "What were you doing..."
+      },
+      {
+        "kind": "+",
+        "ru": "Пока мы сортировали улов, пошёл дождь.",
+        "en": "While we were sorting it started to rain.",
+        "hint": "While",
+        "note": "Параллельный процесс."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не смотрел на борт, когда он упал.",
+        "en": "I was not looking when he fell.",
+        "hint": "fell",
+        "note": "I was not looking..."
+      },
+      {
+        "kind": "+",
+        "ru": "Вахтенный держал курс, когда появился туман.",
+        "en": "The watchkeeper steered when fog came.",
+        "hint": "fog came",
+        "note": "The watchkeeper steered..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы спускали шлюпку во время шторма.",
+        "en": "We were lowering the boat in storm.",
+        "hint": "lowering",
+        "note": "We were lowering..."
+      },
+      {
+        "kind": "?",
+        "ru": "Канал работал, когда вы звали?",
+        "en": "Was the channel working when you called?",
+        "hint": "Was working",
+        "note": "Was the channel working..."
+      },
+      {
+        "kind": "+",
+        "ru": "Он мыл палубу, пока шёл снег.",
+        "en": "He was washing deck while snow fell.",
+        "hint": "snow fell",
+        "note": "He was washing..."
+      },
+      {
+        "kind": "+",
+        "ru": "Трал тянулся, когда мы заметили сеть.",
+        "en": "We were towing when we spotted gear.",
+        "hint": "spotted",
+        "note": "We were towing..."
+      },
+      {
+        "kind": "-",
+        "ru": "Они не спали во время тревоги.",
+        "en": "They were not sleeping during alarm.",
+        "hint": "during alarm",
+        "note": "They were not sleeping..."
+      },
+      {
+        "kind": "+",
+        "ru": "Я проверял клапаны, когда услышал шум.",
+        "en": "I was checking valves when I heard noise.",
+        "hint": "valves",
+        "note": "I was checking..."
+      },
+      {
+        "kind": "+",
+        "ru": "Шторм усиливался, пока мы шли к берегу.",
+        "en": "The storm grew while we headed shore.",
+        "hint": "headed shore",
+        "note": "While we headed..."
+      },
+      {
+        "kind": "?",
+        "ru": "Кто стоял у лебёдки?",
+        "en": "Who was standing at the winch?",
+        "hint": "standing",
+        "note": "Who was standing..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы грузили ящики, когда пришёл капитан.",
+        "en": "We were loading when captain arrived.",
+        "hint": "arrived",
+        "note": "We were loading..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы выбирали сеть, когда лопнул трос.",
+        "en": "We were hauling when the line snapped.",
+        "hint": "snapped",
+        "note": "Фон + короткое событие."
+      },
+      {
+        "kind": "+",
+        "ru": "Я спал в каюте, когда зазвонил сигнал.",
+        "en": "I was sleeping when the alarm rang.",
+        "hint": "alarm rang",
+        "note": "I was sleeping..."
+      },
+      {
+        "kind": "+",
+        "ru": "Механик чинил насос, когда пропал свет.",
+        "en": "The engineer was fixing when power failed.",
+        "hint": "power failed",
+        "note": "Power failed."
+      },
+      {
+        "kind": "?",
+        "ru": "Что ты делал, когда началась качка?",
+        "en": "What were you doing when rolling started?",
+        "hint": "rolling",
+        "note": "What were you doing..."
+      },
+      {
+        "kind": "+",
+        "ru": "Пока мы сортировали улов, пошёл дождь.",
+        "en": "While we were sorting it started to rain.",
+        "hint": "While",
+        "note": "Параллельный процесс."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не смотрел на борт, когда он упал.",
+        "en": "I was not looking when he fell.",
+        "hint": "fell",
+        "note": "I was not looking..."
+      },
+      {
+        "kind": "+",
+        "ru": "Вахтенный держал курс, когда появился туман.",
+        "en": "The watchkeeper steered when fog came.",
+        "hint": "fog came",
+        "note": "The watchkeeper steered..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы спускали шлюпку во время шторма.",
+        "en": "We were lowering the boat in storm.",
+        "hint": "lowering",
+        "note": "We were lowering..."
+      }
+    ]
+  },
+  {
+    "id": "L15",
+    "level": "B1",
+    "title": "Урок 15. Условия и решения в море (If ... will / would)",
+    "subtitle": "Реальные действия по погоде и сценарии действий экипажа",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Реальное (1-й тип)</th><th class='p-2'>Воображаемое (2-й тип)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>If weather worsens, we will return.</td><td class='p-2'>If I were captain, I would stop.</td></tr><tr><td class='p-2'>После If в 1-м типе — настоящее время</td><td class='p-2'>В 2-м типе — прошедшее + would</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "if",
+        "ru": "если"
+      },
+      {
+        "en": "worsens",
+        "ru": "ухудшится"
+      },
+      {
+        "en": "return",
+        "ru": "вернуться"
+      },
+      {
+        "en": "would",
+        "ru": "бы"
+      },
+      {
+        "en": "were",
+        "ru": "был бы"
+      },
+      {
+        "en": "abandon",
+        "ru": "оставить"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Если погода ухудшится, мы вернёмся.",
+        "en": "If weather worsens we will return.",
+        "hint": "worsens",
+        "note": "1-й тип: If + V1, will."
+      },
+      {
+        "kind": "+",
+        "ru": "Если услышишь тревогу, иди к сбору.",
+        "en": "If you hear alarm go to muster.",
+        "hint": "hear alarm",
+        "note": "Инструкция по ТБ."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы остановим трал, если трос зацепится.",
+        "en": "We will stop trawl if line catches.",
+        "hint": "if line catches",
+        "note": "1-й тип."
+      },
+      {
+        "kind": "?",
+        "ru": "Что мы сделаем, если откажет связь?",
+        "en": "What will we do if radio fails?",
+        "hint": "radio fails",
+        "note": "What will we do..."
+      },
+      {
+        "kind": "+",
+        "ru": "На твоём месте я бы надел страховку.",
+        "en": "If I were you I would wear harness.",
+        "hint": "If I were you",
+        "note": "Совет 2-го типа."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы бы вернулись, если бы был шторм.",
+        "en": "We would return if there were storm.",
+        "hint": "would return",
+        "note": "2-й тип."
+      },
+      {
+        "kind": "-",
+        "ru": "Не спускай шлюпку, если нет приказа.",
+        "en": "Do not lower boat if no order.",
+        "hint": "no order",
+        "note": "Запрет с условием."
+      },
+      {
+        "kind": "+",
+        "ru": "Если найдёшь течь, доложи сразу.",
+        "en": "If you find leak report right away.",
+        "hint": "find leak",
+        "note": "Доклад о течи."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты пойдёшь в рейс, если будет контракт?",
+        "en": "Will you join if there is contract?",
+        "hint": "join",
+        "note": "Will you join..."
+      },
+      {
+        "kind": "+",
+        "ru": "Если видимость ноль, включи радар.",
+        "en": "If visibility is zero use radar.",
+        "hint": "radar",
+        "note": "Навигация в тумане."
+      },
+      {
+        "kind": "+",
+        "ru": "Я помогу на палубе, если нужно.",
+        "en": "I will help on deck if needed.",
+        "hint": "if needed",
+        "note": "I will help..."
+      },
+      {
+        "kind": "+",
+        "ru": "Если бы я знал канал, я бы ответил.",
+        "en": "If I knew channel I would answer.",
+        "hint": "knew",
+        "note": "2-й тип."
+      },
+      {
+        "kind": "?",
+        "ru": "Что бы ты сделал при пожаре?",
+        "en": "What would you do in a fire?",
+        "hint": "in a fire",
+        "note": "What would you do..."
+      },
+      {
+        "kind": "+",
+        "ru": "Если трюм затопит, включим помпу.",
+        "en": "If hold floods we start pump.",
+        "hint": "floods",
+        "note": "Аварийный план."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы останемся в порту, если ветер сильный.",
+        "en": "We stay in port if wind is strong.",
+        "hint": "strong wind",
+        "note": "We stay in port..."
+      },
+      {
+        "kind": "+",
+        "ru": "Если человек за бортом, кинь круг.",
+        "en": "If man overboard throw lifebuoy.",
+        "hint": "lifebuoy",
+        "note": "Спасение."
+      },
+      {
+        "kind": "+",
+        "ru": "Если погода ухудшится, мы вернёмся.",
+        "en": "If weather worsens we will return.",
+        "hint": "worsens",
+        "note": "1-й тип: If + V1, will."
+      },
+      {
+        "kind": "+",
+        "ru": "Если услышишь тревогу, иди к сбору.",
+        "en": "If you hear alarm go to muster.",
+        "hint": "hear alarm",
+        "note": "Инструкция по ТБ."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы остановим трал, если трос зацепится.",
+        "en": "We will stop trawl if line catches.",
+        "hint": "if line catches",
+        "note": "1-й тип."
+      },
+      {
+        "kind": "?",
+        "ru": "Что мы сделаем, если откажет связь?",
+        "en": "What will we do if radio fails?",
+        "hint": "radio fails",
+        "note": "What will we do..."
+      },
+      {
+        "kind": "+",
+        "ru": "На твоём месте я бы надел страховку.",
+        "en": "If I were you I would wear harness.",
+        "hint": "If I were you",
+        "note": "Совет 2-го типа."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы бы вернулись, если бы был шторм.",
+        "en": "We would return if there were storm.",
+        "hint": "would return",
+        "note": "2-й тип."
+      },
+      {
+        "kind": "-",
+        "ru": "Не спускай шлюпку, если нет приказа.",
+        "en": "Do not lower boat if no order.",
+        "hint": "no order",
+        "note": "Запрет с условием."
+      },
+      {
+        "kind": "+",
+        "ru": "Если найдёшь течь, доложи сразу.",
+        "en": "If you find leak report right away.",
+        "hint": "find leak",
+        "note": "Доклад о течи."
+      }
+    ]
+  },
+  {
+    "id": "L16",
+    "level": "B1",
+    "title": "Урок 16. Морские фразовые глаголы (stand by / shut down / haul up)",
+    "subtitle": "Короткие связки для живой работы с лебёдкой, связью и двигателем",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Фразовый глагол</th><th class='p-2'>Значение</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'><span class='font-mono text-emerald-300'>stand by</span></td><td class='p-2'>быть наготове</td><td class='p-2'>Stand by at the stern.</td></tr><tr><td class='p-2'><span class='font-mono text-cyan-300'>shut down</span></td><td class='p-2'>заглушить / выключить</td><td class='p-2'>Shut down the auxiliary engine.</td></tr><tr><td class='p-2'><span class='font-mono text-amber-300'>haul up</span></td><td class='p-2'>поднять наверх</td><td class='p-2'>Haul up the net now.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "stand by",
+        "ru": "наготове"
+      },
+      {
+        "en": "shut down",
+        "ru": "заглушить"
+      },
+      {
+        "en": "haul up",
+        "ru": "поднять"
+      },
+      {
+        "en": "cast off",
+        "ru": "отдать швартовы"
+      },
+      {
+        "en": "pick up",
+        "ru": "подобрать"
+      },
+      {
+        "en": "watch out",
+        "ru": "осторожно"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Будь наготове на корме.",
+        "en": "Stand by on the stern.",
+        "hint": "stand by",
+        "note": "Stand by on the stern."
+      },
+      {
+        "kind": "+",
+        "ru": "Заглуши вспомогательный двигатель.",
+        "en": "Shut down the auxiliary engine.",
+        "hint": "shut down",
+        "note": "Shut down..."
+      },
+      {
+        "kind": "+",
+        "ru": "Поднимите трал на палубу.",
+        "en": "Haul up the trawl on deck.",
+        "hint": "haul up",
+        "note": "Haul up..."
+      },
+      {
+        "kind": "+",
+        "ru": "Отдать швартовы! (Отходим)",
+        "en": "Cast off all lines!",
+        "hint": "cast off",
+        "note": "Cast off all lines!"
+      },
+      {
+        "kind": "+",
+        "ru": "Подберите человека из воды.",
+        "en": "Pick up the man from water.",
+        "hint": "pick up",
+        "note": "Pick up..."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты можешь заглушить помпу?",
+        "en": "Can you shut down the pump?",
+        "hint": "shut down",
+        "note": "Can you shut down..."
+      },
+      {
+        "kind": "+",
+        "ru": "Осторожно, трос в натяжении.",
+        "en": "Watch out for the tight cable.",
+        "hint": "watch out",
+        "note": "Watch out..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы подобрали буй.",
+        "en": "We picked up the buoy.",
+        "hint": "picked up",
+        "note": "We picked up..."
+      },
+      {
+        "kind": "+",
+        "ru": "Выключите палубный свет.",
+        "en": "Turn off the deck lights.",
+        "hint": "turn off",
+        "note": "Turn off..."
+      },
+      {
+        "kind": "+",
+        "ru": "Включите аварийный маяк.",
+        "en": "Turn on the beacon.",
+        "hint": "turn on",
+        "note": "Turn on..."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда мы отдадим швартовы?",
+        "en": "When do we cast off?",
+        "hint": "cast off",
+        "note": "When do we cast off?"
+      },
+      {
+        "kind": "+",
+        "ru": "Разберись с этим узлом.",
+        "en": "Sort out this knot.",
+        "hint": "sort out",
+        "note": "Sort out..."
+      },
+      {
+        "kind": "+",
+        "ru": "Удерживай судно на месте.",
+        "en": "Hold off the vessel.",
+        "hint": "hold off",
+        "note": "Hold off..."
+      },
+      {
+        "kind": "+",
+        "ru": "Заправь канистру.",
+        "en": "Top up the fuel can.",
+        "hint": "top up",
+        "note": "Top up..."
+      },
+      {
+        "kind": "+",
+        "ru": "Поднимите трап.",
+        "en": "Heave up the gangway.",
+        "hint": "heave up",
+        "note": "Heave up..."
+      },
+      {
+        "kind": "+",
+        "ru": "Сверните шланги.",
+        "en": "Coil up the hoses.",
+        "hint": "coil up",
+        "note": "Coil up..."
+      },
+      {
+        "kind": "+",
+        "ru": "Будь наготове на корме.",
+        "en": "Stand by on the stern.",
+        "hint": "stand by",
+        "note": "Stand by on the stern."
+      },
+      {
+        "kind": "+",
+        "ru": "Заглуши вспомогательный двигатель.",
+        "en": "Shut down the auxiliary engine.",
+        "hint": "shut down",
+        "note": "Shut down..."
+      },
+      {
+        "kind": "+",
+        "ru": "Поднимите трал на палубу.",
+        "en": "Haul up the trawl on deck.",
+        "hint": "haul up",
+        "note": "Haul up..."
+      },
+      {
+        "kind": "+",
+        "ru": "Отдать швартовы! (Отходим)",
+        "en": "Cast off all lines!",
+        "hint": "cast off",
+        "note": "Cast off all lines!"
+      },
+      {
+        "kind": "+",
+        "ru": "Подберите человека из воды.",
+        "en": "Pick up the man from water.",
+        "hint": "pick up",
+        "note": "Pick up..."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты можешь заглушить помпу?",
+        "en": "Can you shut down the pump?",
+        "hint": "shut down",
+        "note": "Can you shut down..."
+      },
+      {
+        "kind": "+",
+        "ru": "Осторожно, трос в натяжении.",
+        "en": "Watch out for the tight cable.",
+        "hint": "watch out",
+        "note": "Watch out..."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы подобрали буй.",
+        "en": "We picked up the buoy.",
+        "hint": "picked up",
+        "note": "We picked up..."
+      }
+    ]
+  },
+  {
+    "id": "L17",
+    "level": "B1",
+    "title": "Урок 17. Спасение, пожар на судне и радиообмен с капитаном",
+    "subtitle": "Man Overboard, Fire on Board, Mayday, Pan-Pan и финальный диалог с экипажем",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Ситуация</th><th class='p-2'>Команда / Сигнал</th><th class='p-2'>Ответ матроса</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>Человек за бортом</td><td class='p-2'><span class='text-rose-300 font-mono'>Man overboard!</span></td><td class='p-2'>Lifebuoy thrown, visual contact!</td></tr><tr><td class='p-2'>Пожар на судне</td><td class='p-2'><span class='text-amber-300 font-mono'>Fire on board!</span></td><td class='p-2'>Extinguisher ready, power off!</td></tr><tr><td class='p-2'>Бедствие / VHF</td><td class='p-2'><span class='text-cyan-300 font-mono'>Mayday / Pan-Pan</span></td><td class='p-2'>Copy that, standing by!</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "Man overboard",
+        "ru": "человек за бортом"
+      },
+      {
+        "en": "Fire on board",
+        "ru": "пожар на борту"
+      },
+      {
+        "en": "Mayday",
+        "ru": "сигнал бедствия"
+      },
+      {
+        "en": "fire extinguisher",
+        "ru": "огнетушитель"
+      },
+      {
+        "en": "lifebuoy",
+        "ru": "спасательный круг"
+      },
+      {
+        "en": "abandon ship",
+        "ru": "оставление судна"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Человек за бортом по правому борту!",
+        "en": "Man overboard on starboard side!",
+        "hint": "Man overboard",
+        "note": "Немедленный доклад."
+      },
+      {
+        "kind": "+",
+        "ru": "Я бросил спасательный круг.",
+        "en": "I threw the lifebuoy.",
+        "hint": "lifebuoy",
+        "note": "I threw the lifebuoy."
+      },
+      {
+        "kind": "+",
+        "ru": "Не теряй его из виду!",
+        "en": "Keep visual contact!",
+        "hint": "visual contact",
+        "note": "Keep visual contact!"
+      },
+      {
+        "kind": "+",
+        "ru": "Пожар на борту в камбузе!",
+        "en": "Fire on board in the galley!",
+        "hint": "Fire on board",
+        "note": "Доклад о пожаре."
+      },
+      {
+        "kind": "+",
+        "ru": "Неси порошковый огнетушитель.",
+        "en": "Bring the powder extinguisher.",
+        "hint": "extinguisher",
+        "note": "Bring the extinguisher."
+      },
+      {
+        "kind": "+",
+        "ru": "Отключи вентиляцию и топливо.",
+        "en": "Shut off ventilation and fuel.",
+        "hint": "ventilation",
+        "note": "Ограничение огня."
+      },
+      {
+        "kind": "+",
+        "ru": "Передаю Mayday на 16-м канале.",
+        "en": "Sending Mayday on channel 16.",
+        "hint": "Mayday",
+        "note": "Высший сигнал бедствия."
+      },
+      {
+        "kind": "+",
+        "ru": "Pan-Pan: нужна буксировка без угрозы жизни.",
+        "en": "Pan-Pan: need tow, no danger.",
+        "hint": "Pan-Pan",
+        "note": "Срочность."
+      },
+      {
+        "kind": "+",
+        "ru": "Все к месту сбора с жилетами.",
+        "en": "All to muster station with vests.",
+        "hint": "muster station",
+        "note": "Сбор команды."
+      },
+      {
+        "kind": "+",
+        "ru": "Приказ: оставление судна.",
+        "en": "Order: abandon ship.",
+        "hint": "abandon ship",
+        "note": "Крайняя мера."
+      },
+      {
+        "kind": "+",
+        "ru": "Спускаем спасательный плот.",
+        "en": "Launching the liferaft.",
+        "hint": "liferaft",
+        "note": "Launching the liferaft."
+      },
+      {
+        "kind": "+",
+        "ru": "Я проверил всех членов экипажа.",
+        "en": "I accounted for all crew.",
+        "hint": "accounted for",
+        "note": "Перекличка экипажа."
+      },
+      {
+        "kind": "+",
+        "ru": "Пожар потушен, дыма нет.",
+        "en": "Fire is out, no smoke.",
+        "hint": "Fire is out",
+        "note": "Доклад мостику."
+      },
+      {
+        "kind": "+",
+        "ru": "Готов к докладу, капитан.",
+        "en": "Ready to report, captain.",
+        "hint": "Ready to report",
+        "note": "Общение с капитаном."
+      },
+      {
+        "kind": "+",
+        "ru": "Принято, действую по инструкции.",
+        "en": "Copy that, following procedure.",
+        "hint": "procedure",
+        "note": "Copy that..."
+      },
+      {
+        "kind": "+",
+        "ru": "Конец связи, вахта завершена.",
+        "en": "Out, watch complete.",
+        "hint": "watch complete",
+        "note": "Out, watch complete."
       },
       {
         "kind": "+",
         "ru": "Человек за бортом по правому борту!",
         "en": "Man overboard on starboard side!",
         "hint": "Man overboard",
-        "note": "Главная команда спасения."
+        "note": "Немедленный доклад."
       },
       {
         "kind": "+",
-        "ru": "Все на палубу (аврал)!",
-        "en": "All hands on deck!",
-        "hint": "All hands on deck",
-        "note": "Общий сбор команды на палубе."
+        "ru": "Я бросил спасательный круг.",
+        "en": "I threw the lifebuoy.",
+        "hint": "lifebuoy",
+        "note": "I threw the lifebuoy."
       },
       {
         "kind": "+",
-        "ru": "Идите к месту сбора.",
-        "en": "Go to the muster station.",
-        "hint": "muster station",
-        "note": "Go to the muster station."
+        "ru": "Не теряй его из виду!",
+        "en": "Keep visual contact!",
+        "hint": "visual contact",
+        "note": "Keep visual contact!"
       },
       {
         "kind": "+",
-        "ru": "Пожар в машинном отделении!",
-        "en": "Fire in the engine room!",
-        "hint": "engine room",
-        "note": "Fire in the engine room!"
+        "ru": "Пожар на борту в камбузе!",
+        "en": "Fire on board in the galley!",
+        "hint": "Fire on board",
+        "note": "Доклад о пожаре."
       },
       {
         "kind": "+",
-        "ru": "Нужна помощь немедленно.",
-        "en": "We need help now.",
-        "hint": "need help now",
-        "note": "We need help now."
+        "ru": "Неси порошковый огнетушитель.",
+        "en": "Bring the powder extinguisher.",
+        "hint": "extinguisher",
+        "note": "Bring the extinguisher."
       },
       {
         "kind": "+",
-        "ru": "Наденьте спасательный костюм.",
-        "en": "Put on your survival suit.",
-        "hint": "survival suit",
-        "note": "Put on your survival suit."
-      },
-      {
-        "kind": "?",
-        "ru": "Ты в порядке?",
-        "en": "Are you okay?",
-        "hint": "Are you okay?",
-        "note": "Are you okay?"
+        "ru": "Отключи вентиляцию и топливо.",
+        "en": "Shut off ventilation and fuel.",
+        "hint": "ventilation",
+        "note": "Ограничение огня."
       },
       {
         "kind": "+",
-        "ru": "Я в порядке.",
-        "en": "I am okay.",
-        "hint": "I am okay",
-        "note": "I am okay."
+        "ru": "Передаю Mayday на 16-м канале.",
+        "en": "Sending Mayday on channel 16.",
+        "hint": "Mayday",
+        "note": "Высший сигнал бедствия."
       },
       {
         "kind": "+",
-        "ru": "Отпусти канат!",
-        "en": "Let go of the line!",
-        "hint": "Let go",
-        "note": "Let go of the line!"
-      },
-      {
-        "kind": "+",
-        "ru": "Остановите лебёдку!",
-        "en": "Stop the winch!",
-        "hint": "Stop the winch",
-        "note": "Stop the winch!"
-      },
-      {
-        "kind": "+",
-        "ru": "Выключите двигатель.",
-        "en": "Turn off the engine.",
-        "hint": "Turn off",
-        "note": "Turn off the engine."
-      },
-      {
-        "kind": "+",
-        "ru": "Осторожно, скользкая палуба.",
-        "en": "Careful slippery deck.",
-        "hint": "slippery",
-        "note": "Careful, slippery deck."
-      },
-      {
-        "kind": "+",
-        "ru": "Я слышу вас громко и чётко.",
-        "en": "I hear you loud and clear.",
-        "hint": "loud and clear",
-        "note": "Проверка связи."
-      },
-      {
-        "kind": "-",
-        "ru": "Не бегите по палубе.",
-        "en": "Do not run on deck.",
-        "hint": "do not run",
-        "note": "Do not run on deck."
-      },
-      {
-        "kind": "+",
-        "ru": "Закройте водонепроницаемую дверь.",
-        "en": "Close the watertight door.",
-        "hint": "watertight door",
-        "note": "Close the watertight door."
-      },
-      {
-        "kind": "+",
-        "ru": "Возьмите аптечку.",
-        "en": "Bring the first aid kit.",
-        "hint": "first aid kit",
-        "note": "Bring the first aid kit."
-      },
-      {
-        "kind": "+",
-        "ru": "Проверка связи.",
-        "en": "Radio check.",
-        "hint": "Radio check",
-        "note": "Radio check."
-      },
-      {
-        "kind": "+",
-        "ru": "Конец связи.",
-        "en": "Out.",
-        "hint": "Out",
-        "note": "Out = конец связи."
-      }
-    ]
-  },
-  {
-    "id": "L8",
-    "level": "B1",
-    "title": "Урок 8. Собеседование в крюинг и к капитану",
-    "subtitle": "Рассказываем о себе, выносливости, готовности к рейсам и опыте работы",
-    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос</th><th class='p-2'>Ответ матроса</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>Ready for hard work?</td><td class='p-2 font-mono text-emerald-300'>Yes, I am strong and ready.</td></tr><tr><td class='p-2'>Sea experience?</td><td class='p-2 font-mono text-emerald-300'>I learn fast and work hard.</td></tr></tbody></table>",
-    "vocabChips": [
-      {
-        "en": "hard worker",
-        "ru": "трудолюбивый"
-      },
-      {
-        "en": "fast learner",
-        "ru": "быстро учусь"
-      },
-      {
-        "en": "contract",
-        "ru": "контракт"
-      },
-      {
-        "en": "documents",
-        "ru": "документы"
-      },
-      {
-        "en": "ready to join",
-        "ru": "готов выйти на рейс"
-      },
-      {
-        "en": "team player",
-        "ru": "командный игрок"
-      }
-    ],
-    "drills": [
-      {
-        "kind": "+",
-        "ru": "Я трудолюбивый человек.",
-        "en": "I am a hard worker.",
-        "hint": "hard worker",
-        "note": "I am a hard worker."
-      },
-      {
-        "kind": "+",
-        "ru": "Я быстро учусь.",
-        "en": "I am a fast learner.",
-        "hint": "fast learner",
-        "note": "I am a fast learner."
-      },
-      {
-        "kind": "+",
-        "ru": "Я готов к тяжёлой работе.",
-        "en": "I am ready for hard work.",
-        "hint": "hard work",
-        "note": "I am ready for hard work."
-      },
-      {
-        "kind": "+",
-        "ru": "Я хорошо работаю в команде.",
-        "en": "I am a good team player.",
-        "hint": "team player",
-        "note": "I am a good team player."
-      },
-      {
-        "kind": "+",
-        "ru": "У меня есть все документы.",
-        "en": "I have all my documents.",
-        "hint": "documents",
-        "note": "I have all my documents."
-      },
-      {
-        "kind": "+",
-        "ru": "Я готов выйти в рейс скоро.",
-        "en": "I am ready to join soon.",
-        "hint": "ready to join",
-        "note": "Ready to join = готов сесть на судно."
-      },
-      {
-        "kind": "?",
-        "ru": "Какая продолжительность контракта?",
-        "en": "How long is the contract?",
-        "hint": "contract",
-        "note": "How long is the contract?"
-      },
-      {
-        "kind": "?",
-        "ru": "Какая зарплата в месяц?",
-        "en": "What is the monthly salary?",
-        "hint": "salary",
-        "note": "What is the monthly salary?"
-      },
-      {
-        "kind": "+",
-        "ru": "Я не боюсь холодной погоды.",
-        "en": "I am not afraid of cold weather.",
-        "hint": "afraid of",
-        "note": "I am not afraid of cold weather."
-      },
-      {
-        "kind": "+",
-        "ru": "Я соблюдаю правила безопасности.",
-        "en": "I follow all safety rules.",
-        "hint": "safety rules",
-        "note": "I follow all safety rules."
-      },
-      {
-        "kind": "-",
-        "ru": "У меня нет морской болезни.",
-        "en": "I do not get seasick.",
-        "hint": "seasick",
-        "note": "I do not get seasick."
-      },
-      {
-        "kind": "+",
-        "ru": "Я могу работать в ночные смены.",
-        "en": "I can work night shifts.",
-        "hint": "night shifts",
-        "note": "I can work night shifts."
-      },
-      {
-        "kind": "+",
-        "ru": "У меня хорошее здоровье.",
-        "en": "I am in good health.",
-        "hint": "good health",
-        "note": "I am in good health."
-      },
-      {
-        "kind": "?",
-        "ru": "Где находится порт?",
-        "en": "Where is the port?",
-        "hint": "port",
-        "note": "Where is the port?"
-      },
-      {
-        "kind": "+",
-        "ru": "Спасибо за возможность.",
-        "en": "Thank you for the opportunity.",
-        "hint": "opportunity",
-        "note": "Thank you for the opportunity."
-      },
-      {
-        "kind": "+",
-        "ru": "Я уважаю капитана и экипаж.",
-        "en": "I respect the captain and crew.",
-        "hint": "respect",
-        "note": "I respect the captain and crew."
-      },
-      {
-        "kind": "+",
-        "ru": "Я учу морской английский каждый день.",
-        "en": "I study marine English every day.",
-        "hint": "marine English",
-        "note": "I study marine English every day."
-      },
-      {
-        "kind": "-",
-        "ru": "Я не курю.",
-        "en": "I do not smoke.",
-        "hint": "do not smoke",
-        "note": "I do not smoke."
-      },
-      {
-        "kind": "+",
-        "ru": "Я хочу зарабатывать деньги для семьи.",
-        "en": "I want to earn money for my family.",
-        "hint": "earn money",
-        "note": "I want to earn money for my family."
-      },
-      {
-        "kind": "?",
-        "ru": "Когда мы отправляемся?",
-        "en": "When do we sail?",
-        "hint": "sail",
-        "note": "When do we sail?"
+        "ru": "Pan-Pan: нужна буксировка без угрозы жизни.",
+        "en": "Pan-Pan: need tow, no danger.",
+        "hint": "Pan-Pan",
+        "note": "Срочность."
       }
     ]
   }
@@ -3202,7 +5253,7 @@
     ];
 
     // ==================== КОНСТАНТЫ, ПЕРСОНЫ И ТЕМЫ ====================
-    const STORAGE_KEY = 'alex_ai_tutor_state_v7';
+    const STORAGE_KEY = 'alex_ai_tutor_state_v8_marine17';
     const RATES = [0.9, 1.0, 0.75];
     const VALID_MODELS = ['gemini-3.5-flash', 'gemini-3.5-flash-lite'];
 
@@ -3307,6 +5358,17 @@
           "ru": "готов выйти на рейс",
           "ex": "I am ready to join soon."
         }
+      ]
+    },
+    {
+      "id": "emergency_sea",
+      "label": "🚨 Тревога / Пожар / MOB",
+      "promptContext": "Emergency drill on a fishing vessel: Man Overboard, fire in galley/engine room, VHF Mayday/Pan-Pan, muster station. Keep commands short and clear.",
+      "openingEn": "Drill! Man overboard on starboard side! What is your first action?",
+      "openingRu": "Тревога! Человек за бортом по правому борту! Какое твоё первое действие?",
+      "words": [
+        {"en": "lifebuoy", "ipa": "/ˈlaɪf.bɔɪ/", "ru": "спасательный круг", "ex": "Throw the lifebuoy now!"},
+        {"en": "fire extinguisher", "ipa": "/ˈfaɪər ɪkˈstɪŋ.ɡwɪ.ʃər/", "ru": "огнетушитель", "ex": "Bring the fire extinguisher!"}
       ]
     },
     {
@@ -3596,7 +5658,7 @@
         else if (lvl === 'A0') btn.textContent = `🌱 A0 База (${countByLvl('A0')})`;
         else if (lvl === 'A1') btn.textContent = `🚀 A1 Старт (${countByLvl('A1')})`;
         else if (lvl === 'A2') btn.textContent = `⚡ A2 Разговорный (${countByLvl('A2')})`;
-        else if (lvl === 'B1') btn.textContent = `🏆 B1 Уверенный (${countByLvl('B1')})`;
+        else if (lvl === 'B1') btn.textContent = `🏆 B1 Морской (${countByLvl('B1')})`;
       });
 
       const slangBtn = document.getElementById('toggle-slang-style-btn');
@@ -4641,7 +6703,7 @@
         btn.className = examPassed
           ? 'text-left bg-emerald-950/35 hover:bg-emerald-950/55 border border-emerald-500/45 rounded-2xl p-2.5 sm:p-3 transition flex flex-col justify-between gap-1'
           : (examLocked
-              ? 'text-left bg-slate-900/60 border border-slate-800/80 rounded-2xl p-2.5 sm:p-3 opacity-65 flex flex-col justify-between gap-1'
+              ? 'text-left bg-slate-900/60 border border-slate-800/170 rounded-2xl p-2.5 sm:p-3 opacity-65 flex flex-col justify-between gap-1'
               : 'text-left bg-slate-900 hover:bg-slate-800 border border-indigo-500/35 rounded-2xl p-2.5 sm:p-3 transition flex flex-col justify-between gap-1');
 
         btn.innerHTML = `
@@ -4749,7 +6811,7 @@
             <p class="text-xs text-slate-400 leading-relaxed">${escapeHtml(lesson.subtitle)}</p>
             ${unlocked && progressPct > 0 ? `<div class="w-full h-1 rounded-full bg-slate-800 overflow-hidden mt-1"><div class="h-full ${inProgressIdx > 0 ? 'bg-amber-400' : 'bg-emerald-500'}" style="width: ${progressPct}%;"></div></div>` : ''}
           </div>
-          <div class="pt-2 border-t border-slate-800/80 flex flex-wrap gap-1 w-full">
+          <div class="pt-2 border-t border-slate-800/170 flex flex-wrap gap-1 w-full">
             ${(lesson.vocabChips || []).slice(0, 4).map(v => `<span class="px-1.5 py-0.5 rounded bg-slate-950 text-[10px] text-indigo-300 border border-slate-800">${escapeHtml(v.en)}</span>`).join('')}
           </div>
         `;
@@ -5124,7 +7186,7 @@
         } else {
           btnClass += isPicked
             ? 'bg-indigo-600/35 border-indigo-400 text-white shadow'
-            : 'bg-slate-950/80 hover:bg-slate-800/80 border-slate-700 text-slate-100';
+            : 'bg-slate-950/170 hover:bg-slate-800/170 border-slate-700 text-slate-100';
         }
 
         const btn = document.createElement('button');
@@ -6225,7 +8287,7 @@ Return strictly valid JSON:
 
           if ((msg._showRu || state.level === 'A0') && msg.ruTranslation) {
             const ruEl = document.createElement('p');
-            ruEl.className = 'text-xs text-cyan-300/90 border-t border-slate-800/80 pt-2';
+            ruEl.className = 'text-xs text-cyan-300/90 border-t border-slate-800/170 pt-2';
             ruEl.textContent = msg.ruTranslation;
             card.appendChild(ruEl);
           }
@@ -6816,7 +8878,7 @@ If mode is "placement": adapt question difficulty to the user's answers across 6
             </div>
             ${item.ex ? `<p class="text-xs text-slate-400 italic mt-2">“${escapeHtml(item.ex)}”</p>` : ''}
           </div>
-          <div class="flex items-center justify-between pt-2 border-t border-slate-800/80">
+          <div class="flex items-center justify-between pt-2 border-t border-slate-800/170">
             <div class="flex items-center gap-3">
               <button type="button" class="speak-word-btn text-xs text-indigo-300 hover:text-indigo-200 font-medium">🔊 Слово</button>
               ${item.ex ? `<button type="button" class="speak-ex-btn text-xs text-cyan-300 hover:text-cyan-200 font-medium">💬 Пример</button>` : ''}
