@@ -10,7 +10,7 @@
   <link id="app-favicon" rel="icon" type="image/png" href="" />
   <link id="apple-touch-icon-link" rel="apple-touch-icon" sizes="512x512" href="" />
   <link id="pwa-manifest-link" rel="manifest" href="" />
-  <title>Alex & Emma AI — Репетитор и курс Полиглот</title>
+  <title>SeaCrew AI — Морской английский для матросов</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -250,7 +250,7 @@
       <div class="flex items-center gap-2 whitespace-nowrap">
         <span id="header-brand-title" class="font-bold text-sm sm:text-lg tracking-tight text-white">Alex AI</span>
         <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-          US Coach
+          ⚓ Marine EN
         </span>
       </div>
     </div>
@@ -332,8 +332,8 @@
       <div id="lessons-map-view" class="space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 class="text-lg sm:text-xl font-bold text-white">Интенсив-курс «Полиглот» (A0 → B1)</h2>
-            <p class="text-xs text-slate-400">17 уроков (включая живой US сленг), экзамены уровней и аудирование</p>
+            <h2 class="text-lg sm:text-xl font-bold text-white">Морской курс «Полиглот» для матросов (A0 → B1)</h2>
+            <p class="text-xs text-slate-400">Полный курс с нуля: команды на палубе, вахта, трал, безопасность и VHF-связь</p>
           </div>
           <div class="flex items-center gap-1.5 flex-wrap">
             <button
@@ -353,7 +353,7 @@
               🔓 Все открыты
             </button>
             <span id="lessons-completed-pill" class="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 whitespace-nowrap">
-              Пройдено: 0 из 17
+              Пройдено: 0 из 8
             </span>
           </div>
         </div>
@@ -388,19 +388,19 @@
         <!-- Фильтр по уровням -->
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
           <button type="button" data-level-filter="ALL" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white transition whitespace-nowrap">
-            Все уровни (17)
+            Все уровни (8)
           </button>
           <button type="button" data-level-filter="A0" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            🌱 A0 База (4)
+            🌱 A0 База (3)
           </button>
           <button type="button" data-level-filter="A1" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            🚀 A1 Старт (4)
+            🚀 A1 Старт (2)
           </button>
           <button type="button" data-level-filter="A2" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            ⚡ A2 Разговорный (4)
+            ⚡ A2 Разговорный (2)
           </button>
           <button type="button" data-level-filter="B1" class="level-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition whitespace-nowrap">
-            🏆 B1 Уверенный (5)
+            🏆 B1 Интервью (1)
           </button>
         </div>
 
@@ -889,7 +889,7 @@
         </div>
         <div class="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 sm:p-4">
           <p class="text-[11px] text-slate-400">Пройдено уроков</p>
-          <p id="stat-lessons" class="text-2xl font-extrabold text-amber-400 mt-1">0/17</p>
+          <p id="stat-lessons" class="text-2xl font-extrabold text-amber-400 mt-1">0/8</p>
           <p id="stat-mistakes-sub" class="text-[11px] text-slate-500 mt-0.5">Ошибок к повтору: 0</p>
         </div>
         <div class="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 sm:p-4">
@@ -1306,8 +1306,8 @@
         if (appleIcon) appleIcon.href = icon512;
 
         const manifest = {
-          name: 'Alex & Emma AI — Английский',
-          short_name: 'Alex AI',
+          name: 'SeaCrew AI — Морской английский',
+          short_name: 'SeaCrew AI',
           start_url: location.href.split('#')[0],
           display: 'standalone',
           background_color: '#090d16',
@@ -1330,1063 +1330,1407 @@
     // ==================== 16-УРОЧНЫЙ КУРС ПО МЕТОДУ «ПОЛИГЛОТ» (A0 → B1) ====================
     // Каждый урок содержит опорную таблицу-матрицу, словарь урока и 24 комбинированные фразы (+ / - / ?)
     const COURSE_LESSONS = [
-      // -------------------- УРОВЕНЬ A0 (4 УРОКА) --------------------
+  {
+    "id": "L1",
+    "level": "A0",
+    "title": "Урок 1. Первые команды на палубе и вахте (I / you / we / they)",
+    "subtitle": "Базовые действия моряка в настоящем времени: work, check, haul, clean, help",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Do</b> I/you/we/they + V1?</td><td class='p-2 font-mono text-emerald-300'>I/You/We/They + <b>V1</b></td><td class='p-2 font-mono text-rose-300'>I/You/We/They <b>don't</b> + V1</td></tr><tr class='text-slate-400'><td class='p-2'>Do you copy? - Принято?</td><td class='p-2'>I work on deck. - На палубе.</td><td class='p-2'>We don't stop. - Не стоим.</td></tr></tbody></table>",
+    "vocabChips": [
       {
-        id: 'L1',
-        level: 'A0',
-        title: 'Урок 1. Базовая таблица глаголов (I / you / we / they)',
-        subtitle: 'Учимся строить утверждения, отрицания и вопросы с основными глаголами',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Do</b> I/you/we/they + V1?</td>
-                <td class="p-2 font-mono text-emerald-300">I/You/We/They + <b>V1</b></td>
-                <td class="p-2 font-mono text-rose-300">I/You/We/They <b>don’t</b> + V1</td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Do you work? — Ты работаешь?</td>
-                <td class="p-2">I work. — Я работаю.</td>
-                <td class="p-2">I don’t work. — Я не работаю.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'work', ru: 'работать' },
-          { en: 'live', ru: 'жить' },
-          { en: 'know', ru: 'знать' },
-          { en: 'love', ru: 'любить' },
-          { en: 'understand', ru: 'понимать' },
-          { en: 'speak', ru: 'говорить' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я работаю здесь.', en: 'I work here.', hint: 'здесь = here', note: 'Базовая схема утверждения: I + V1.' },
-          { kind: '?', ru: 'Ты работаешь здесь?', en: 'Do you work here?', hint: 'Вопрос начинается с Do', note: 'Вспомогательный глагол Do ставится перед you.' },
-          { kind: '-', ru: 'Я не работаю здесь.', en: 'I do not work here.', hint: 'Отрицание = do not', note: 'I + do not + work.' },
-          { kind: '+', ru: 'Мы живём в этом городе.', en: 'We live in this city.', hint: 'в этом городе = in this city', note: 'We + V1 (live) без окончаний.' },
-          { kind: '?', ru: 'Вы живёте в Нью-Йорке?', en: 'Do you live in New York?', hint: 'вы / ты = you', note: 'Do + you + live.' },
-          { kind: '-', ru: 'Они не живут в центре.', en: 'They do not live downtown.', hint: 'в центре города (US) = downtown', note: 'They + do not + live.' },
-          { kind: '+', ru: 'Я знаю этот адрес.', en: 'I know this address.', hint: 'знать = know', note: 'I + know + this address.' },
-          { kind: '?', ru: 'Ты знаешь ответ?', en: 'Do you know the answer?', hint: 'ответ = the answer', note: 'Do + you + know.' },
-          { kind: '-', ru: 'Мы не знаем этого человека.', en: 'We do not know this person.', hint: 'человек = person', note: 'We + do not + know.' },
-          { kind: '+', ru: 'Они говорят по-английски.', en: 'They speak English.', hint: 'English с заглавной буквы', note: 'They + speak + English.' },
-          { kind: '?', ru: 'Ты говоришь по-английски?', en: 'Do you speak English?', hint: 'Do + you + speak', note: 'Классический вопрос о владении языком.' },
-          { kind: '-', ru: 'Я не говорю по-испански.', en: 'I do not speak Spanish.', hint: 'по-испански = Spanish', note: 'I + do not + speak + Spanish.' },
-          { kind: '+', ru: 'Я понимаю тебя.', en: 'I understand you.', hint: 'понимать = understand', note: 'I + understand + you.' },
-          { kind: '?', ru: 'Ты понимаешь меня?', en: 'Do you understand me?', hint: 'меня = me', note: 'Do + you + understand + me.' },
-          { kind: '-', ru: 'Они не понимают это правило.', en: 'They do not understand this rule.', hint: 'правило = rule', note: 'They + do not + understand.' },
-          { kind: '+', ru: 'Мы любим путешествовать.', en: 'We love to travel.', hint: 'любить делать = love to + V1', note: 'После love перед вторым глаголом ставим to.' },
-          { kind: '?', ru: 'Ты любишь кофе?', en: 'Do you love coffee?', hint: 'кофе = coffee', note: 'Do + you + love + coffee.' },
-          { kind: '-', ru: 'Я не люблю холодную погоду.', en: 'I do not love cold weather.', hint: 'холодная погода = cold weather', note: 'I + do not + love.' },
-          { kind: '?', ru: 'Где ты живёшь?', en: 'Where do you live?', hint: 'Где = Where', note: 'Вопросительное слово ставится на самое первое место перед do.' },
-          { kind: '?', ru: 'Где они работают?', en: 'Where do they work?', hint: 'Where + do + they', note: 'Where + do + they + work.' },
-          { kind: '?', ru: 'Что ты знаешь об этом?', en: 'What do you know about it?', hint: 'об этом = about it', note: 'What + do + you + know.' },
-          { kind: '+', ru: 'Я работаю каждый день.', en: 'I work every day.', hint: 'каждый день = every day', note: 'Обстоятельство времени ставится в конце.' },
-          { kind: '-', ru: 'Мы не работаем по воскресеньям.', en: 'We do not work on Sundays.', hint: 'по воскресеньям = on Sundays', note: 'С днями недели используется предлог on.' },
-          { kind: '?', ru: 'Почему ты спрашиваешь?', en: 'Why do you ask?', hint: 'спрашивать = ask', note: 'Why + do + you + ask.' }
-        ]
+        "en": "deck",
+        "ru": "палуба"
       },
       {
-        id: 'L2',
-        level: 'A0',
-        title: 'Урок 2. 3-е лицо (he / she / it + s) и have / has',
-        subtitle: 'Отрабатываем окончание -s в утверждениях и does в вопросах/отрицаниях',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Does</b> he/she/it + <b>V1</b>?</td>
-                <td class="p-2 font-mono text-emerald-300">He/She/It + <b>V1+s</b> (<b>has</b>)</td>
-                <td class="p-2 font-mono text-rose-300">He/She/It <b>doesn’t</b> + <b>V1</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Does she work? — Она работает?</td>
-                <td class="p-2">She works. — Она работает.</td>
-                <td class="p-2">She doesn’t work. — Она не работает.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'works', ru: 'работает' },
-          { en: 'lives', ru: 'живёт' },
-          { en: 'has', ru: 'имеет / у него есть' },
-          { en: 'wants', ru: 'хочет' },
-          { en: 'helps', ru: 'помогает' },
-          { en: 'costs', ru: 'стоит (о цене)' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Он работает в банке.', en: 'He works in a bank.', hint: 'He + work + s', note: 'В 3-м лице ед. числа в утверждении к глаголу добавляется -s.' },
-          { kind: '?', ru: 'Он работает в банке?', en: 'Does he work in a bank?', hint: 'После Does глагол без -s!', note: 'Does забирает -s на себя, поэтому work без окончания.' },
-          { kind: '-', ru: 'Он не работает здесь.', en: 'He does not work here.', hint: 'does not + V1', note: 'В отрицании He does not work (без -s).' },
-          { kind: '+', ru: 'Она живёт в Майами.', en: 'She lives in Miami.', hint: 'live + s = lives', note: 'She + lives.' },
-          { kind: '?', ru: 'Она живёт рядом?', en: 'Does she live nearby?', hint: 'рядом / неподалёку = nearby', note: 'Does + she + live.' },
-          { kind: '-', ru: 'Она не живёт в Москве.', en: 'She does not live in Moscow.', hint: 'She + does not + live', note: 'Окончание -s ушло в вспомогательный глагол does.' },
-          { kind: '+', ru: 'У него есть машина.', en: 'He has a car.', hint: 'have → has', note: 'Для he/she/it глагол have меняется на has.' },
-          { kind: '?', ru: 'У него есть машина?', en: 'Does he have a car?', hint: 'В вопросе возвращается have!', note: 'После Does используется начальная форма have, а не has.' },
-          { kind: '-', ru: 'У него нет времени.', en: 'He does not have time.', hint: 'does not + have', note: 'После does not также ставится начальная форма have.' },
-          { kind: '+', ru: 'У неё есть хороший план.', en: 'She has a good plan.', hint: 'She + has + a...', note: 'Не забываем артикль a перед good plan.' },
-          { kind: '?', ru: 'У неё есть вопросы?', en: 'Does she have questions?', hint: 'Does + she + have', note: 'Does + she + have + questions.' },
-          { kind: '-', ru: 'У неё нет этой книги.', en: 'She does not have this book.', hint: 'эта книга = this book', note: 'She + does not + have.' },
-          { kind: '+', ru: 'Он говорит по-английски.', en: 'He speaks English.', hint: 'speak + s', note: 'He + speaks + English.' },
-          { kind: '?', ru: 'Она говорит по-английски?', en: 'Does she speak English?', hint: 'Does + she + speak', note: 'Does + she + speak.' },
-          { kind: '-', ru: 'Он не понимает это.', en: 'He does not understand it.', hint: 'understand без -s', note: 'He + does not + understand + it.' },
-          { kind: '+', ru: 'Это помогает мне.', en: 'It helps me.', hint: 'it + help + s', note: 'Местоимение it (это) требует окончания -s.' },
-          { kind: '?', ru: 'Это помогает тебе?', en: 'Does it help you?', hint: 'Does + it + help', note: 'Does + it + help + you.' },
-          { kind: '-', ru: 'Это не работает.', en: 'It does not work.', hint: 'It + does not + work', note: 'Полезная фраза для техники и программ: It does not work.' },
-          { kind: '+', ru: 'Это стоит десять долларов.', en: 'It costs ten dollars.', hint: 'cost + s', note: 'It + costs + ten dollars.' },
-          { kind: '?', ru: 'Сколько это стоит?', en: 'How much does it cost?', hint: 'Сколько = How much', note: 'How much + does + it + cost?' },
-          { kind: '?', ru: 'Где он работает?', en: 'Where does he work?', hint: 'Where + does + he', note: 'Вопросительное слово + does + подлежащее + V1.' },
-          { kind: '?', ru: 'Где она живёт?', en: 'Where does she live?', hint: 'Where + does + she', note: 'Where + does + she + live?' },
-          { kind: '+', ru: 'Мой брат любит спорт.', en: 'My brother loves sports.', hint: 'My brother = he', note: 'My brother (он) → loves.' },
-          { kind: '-', ru: 'Моя сестра не пьёт кофе.', en: 'My sister does not drink coffee.', hint: 'My sister = she', note: 'My sister (она) → does not drink.' }
-        ]
+        "en": "check",
+        "ru": "проверять"
       },
       {
-        id: 'L3',
-        level: 'A0',
-        title: 'Урок 3. Глагол to be (am / is / are) во всех формах',
-        subtitle: 'Когда в предложении нет действия: состояние, профессия, местоположение',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Am / Is / Are</b> + S ...?</td>
-                <td class="p-2 font-mono text-emerald-300">I <b>am</b> · He/She/It <b>is</b> · We/You/They <b>are</b></td>
-                <td class="p-2 font-mono text-rose-300">S + <b>am/is/are not</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Are you ready? — Ты готов?</td>
-                <td class="p-2">I am ready. — Я готов.</td>
-                <td class="p-2">I am not ready. — Я не готов.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'ready', ru: 'готов' },
-          { en: 'busy', ru: 'занят' },
-          { en: 'tired', ru: 'уставший' },
-          { en: 'at home', ru: 'дома' },
-          { en: 'at work', ru: 'на работе' },
-          { en: 'sure', ru: 'уверен' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я готов.', en: 'I am ready.', hint: 'I + am', note: 'В английском нельзя сказать просто «I ready» — нужен глагол-связка am.' },
-          { kind: '?', ru: 'Ты готов?', en: 'Are you ready?', hint: 'Are выносится на первое место', note: 'С глаголом to be вспомогательный do НЕ используется!' },
-          { kind: '-', ru: 'Я не готов.', en: 'I am not ready.', hint: 'I am not...', note: 'Частица not ставится сразу после am.' },
-          { kind: '+', ru: 'Он занят сегодня.', en: 'He is busy today.', hint: 'He + is', note: 'He + is + busy + today.' },
-          { kind: '?', ru: 'Он занят сейчас?', en: 'Is he busy now?', hint: 'Is + he...', note: 'В вопросе Is ставится перед he.' },
-          { kind: '-', ru: 'Она не занята.', en: 'She is not busy.', hint: 'She + is not', note: 'She + is not + busy.' },
-          { kind: '+', ru: 'Мы дома.', en: 'We are at home.', hint: 'дома = at home', note: 'We + are + at home.' },
-          { kind: '?', ru: 'Они дома?', en: 'Are they at home?', hint: 'Are + they', note: 'Are + they + at home?' },
-          { kind: '-', ru: 'Они не дома, они на работе.', en: 'They are not at home they are at work.', hint: 'на работе = at work', note: 'Обе части предложения строятся через are.' },
-          { kind: '+', ru: 'Я уверен в этом.', en: 'I am sure about it.', hint: 'уверен = sure', note: 'I am sure about it.' },
-          { kind: '?', ru: 'Ты уверен?', en: 'Are you sure?', hint: 'Are + you + sure', note: 'Очень частая разговорная фраза: Are you sure?' },
-          { kind: '-', ru: 'Я не уверен.', en: 'I am not sure.', hint: 'I am not sure', note: 'I + am not + sure.' },
-          { kind: '+', ru: 'Она врач.', en: 'She is a doctor.', hint: 'Перед профессией нужен артикль a', note: 'В английском перед профессией в ед. числе всегда ставится a/an.' },
-          { kind: '?', ru: 'Он инженер?', en: 'Is he an engineer?', hint: 'Перед гласным звуком артикль an', note: 'Engineer начинается с гласного звука, поэтому an engineer.' },
-          { kind: '-', ru: 'Я не студент.', en: 'I am not a student.', hint: 'a student', note: 'I am not + a student.' },
-          { kind: '+', ru: 'Это очень важно.', en: 'It is very important.', hint: 'важно = important', note: 'It + is + very important.' },
-          { kind: '?', ru: 'Это важно для тебя?', en: 'Is it important for you?', hint: 'для тебя = for you', note: 'Is + it + important + for you?' },
-          { kind: '-', ru: 'Это не проблема.', en: 'It is not a problem.', hint: 'a problem', note: 'It is not + a problem.' },
-          { kind: '+', ru: 'Ты прав.', en: 'You are right.', hint: 'прав = right', note: 'В английском «ты есть правый»: You are right.' },
-          { kind: '?', ru: 'Я прав?', en: 'Am I right?', hint: 'Am + I...', note: 'Вопрос с I начинается с Am I...' },
-          { kind: '-', ru: 'Он не прав.', en: 'He is not right.', hint: 'He is not right', note: 'He + is not + right.' },
-          { kind: '?', ru: 'Где ты сейчас?', en: 'Where are you now?', hint: 'Где = Where + are you', note: 'Where + are + you + now?' },
-          { kind: '?', ru: 'Где мой телефон?', en: 'Where is my phone?', hint: 'my phone = it → is', note: 'Where + is + my phone?' },
-          { kind: '+', ru: 'Мы в отеле.', en: 'We are at the hotel.', hint: 'в отеле = at the hotel', note: 'We + are + at the hotel.' }
-        ]
+        "en": "haul",
+        "ru": "тянуть / выбирать сеть"
       },
       {
-        id: 'L4',
-        level: 'A0',
-        title: 'Урок 4. Вопросительные слова (What, Where, When, Why, Who, How)',
-        subtitle: 'Учимся задавать любые специальные вопросы в настоящем времени',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">1. Вопрос. слово</th>
-                <th class="p-2">2. Связка</th>
-                <th class="p-2">3. Кто + Действие</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-amber-300">What / Where / When / Why / How</td>
-                <td class="p-2 font-mono text-cyan-300"><b>do / does</b></td>
-                <td class="p-2 font-mono text-emerald-300">you / he / they + <b>V1</b>?</td>
-              </tr>
-              <tr>
-                <td class="p-2 font-mono text-amber-300">What / Where / Why / How</td>
-                <td class="p-2 font-mono text-cyan-300"><b>am / is / are</b></td>
-                <td class="p-2 font-mono text-emerald-300">you / he / it ...?</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'What', ru: 'Что / Какой' },
-          { en: 'Where', ru: 'Где / Куда' },
-          { en: 'When', ru: 'Когда' },
-          { en: 'Why', ru: 'Почему' },
-          { en: 'Who', ru: 'Кто' },
-          { en: 'How often', ru: 'Как часто' }
-        ],
-        drills: [
-          { kind: '?', ru: 'Что ты хочешь?', en: 'What do you want?', hint: 'What + do + you...', note: 'Вопрос с глаголом действия строится через do.' },
-          { kind: '?', ru: 'Что он хочет?', en: 'What does he want?', hint: 'What + does + he...', note: 'Для he используем does, глагол want без -s.' },
-          { kind: '?', ru: 'Что это?', en: 'What is it?', hint: 'Нет глагола действия → is', note: 'What + is + it?' },
-          { kind: '?', ru: 'Куда ты ходишь каждый день?', en: 'Where do you go every day?', hint: 'Куда = Where', note: 'Where и «где», и «куда» в английском.' },
-          { kind: '?', ru: 'Куда она ходит по субботам?', en: 'Where does she go on Saturdays?', hint: 'on Saturdays', note: 'Where + does + she + go.' },
-          { kind: '?', ru: 'Где они сейчас?', en: 'Where are they now?', hint: 'are they', note: 'Where + are + they + now?' },
-          { kind: '?', ru: 'Когда ты начинаешь работу?', en: 'When do you start work?', hint: 'начинать = start', note: 'When + do + you + start + work?' },
-          { kind: '?', ru: 'Когда открывается магазин?', en: 'When does the store open?', hint: 'магазин (US) = store', note: 'The store = it → does + open.' },
-          { kind: '?', ru: 'Когда встреча?', en: 'When is the meeting?', hint: 'встреча = the meeting', note: 'When + is + the meeting?' },
-          { kind: '?', ru: 'Почему ты так думаешь?', en: 'Why do you think so?', hint: 'думать так = think so', note: 'Why + do + you + think + so?' },
-          { kind: '?', ru: 'Почему она так много работает?', en: 'Why does she work so much?', hint: 'так много = so much', note: 'Why + does + she + work + so much?' },
-          { kind: '?', ru: 'Почему ты устал?', en: 'Why are you tired?', hint: 'are you tired', note: 'Tired — прилагательное, поэтому нужен глагол are.' },
-          { kind: '?', ru: 'Как ты это делаешь?', en: 'How do you do it?', hint: 'делать = do', note: 'Первый do — вспомогательный, второй do — смысловой («делать»).' },
-          { kind: '?', ru: 'Как работает эта программа?', en: 'How does this program work?', hint: 'this program = it → does', note: 'How + does + this program + work?' },
-          { kind: '?', ru: 'Как твои дела?', en: 'How are you?', hint: 'How + are + you', note: 'Базовое приветствие: How are you?' },
-          { kind: '?', ru: 'Как часто ты путешествуешь?', en: 'How often do you travel?', hint: 'Как часто = How often', note: 'How often + do + you + travel?' },
-          { kind: '?', ru: 'Как часто он ходит в спортзал?', en: 'How often does he go to the gym?', hint: 'в спортзал = to the gym', note: 'How often + does + he + go.' },
-          { kind: '?', ru: 'Кого ты знаешь здесь?', en: 'Who do you know here?', hint: 'Кого / Кто = Who', note: 'Who + do + you + know + here?' },
-          { kind: '?', ru: 'Кто этот мужчина?', en: 'Who is this man?', hint: 'этот мужчина = this man', note: 'Who + is + this man?' },
-          { kind: '?', ru: 'Сколько времени у нас есть?', en: 'How much time do we have?', hint: 'Сколько времени = How much time', note: 'Time неисчисляемое, поэтому How much time.' },
-          { kind: '?', ru: 'Сколько друзей у тебя есть?', en: 'How many friends do you have?', hint: 'Для исчисляемых = How many', note: 'Friends можно посчитать, поэтому How many friends.' },
-          { kind: '?', ru: 'Какой фильм ты рекомендуешь?', en: 'What movie do you recommend?', hint: 'рекомендовать = recommend', note: 'What movie + do + you + recommend?' },
-          { kind: '?', ru: 'В котором часу ты просыпаешься?', en: 'What time do you wake up?', hint: 'В котором часу = What time', note: 'What time + do + you + wake up?' },
-          { kind: '?', ru: 'В котором часу отправляется поезд?', en: 'What time does the train leave?', hint: 'отправляться = leave', note: 'The train = it → does + leave.' }
-        ]
-      },
-
-      // -------------------- УРОВЕНЬ A1 (4 УРОКА) --------------------
-      {
-        id: 'L5',
-        level: 'A1',
-        title: 'Урок 5. Сцепка двух глаголов (want to / need to / have to)',
-        subtitle: 'Выражаем желания, необходимость и обязанности в живой речи',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Конструкция</th>
-                <th class="p-2">Значение</th>
-                <th class="p-2">Пример</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-emerald-300"><b>want to</b> + V1</td>
-                <td class="p-2">хотеть что-то сделать</td>
-                <td class="p-2">I want to buy it.</td>
-              </tr>
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>need to</b> + V1</td>
-                <td class="p-2">нужно / необходимо сделать</td>
-                <td class="p-2">She needs to call him.</td>
-              </tr>
-              <tr>
-                <td class="p-2 font-mono text-amber-300"><b>have to / has to</b> + V1</td>
-                <td class="p-2">приходится / должен (по обстоятельствам)</td>
-                <td class="p-2">We have to go now.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'want to', ru: 'хотеть' },
-          { en: 'need to', ru: 'нужно' },
-          { en: 'have to', ru: 'приходится / должен' },
-          { en: 'like to', ru: 'нравится' },
-          { en: 'try to', ru: 'стараться / пытаться' },
-          { en: 'plan to', ru: 'планировать' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я хочу выучить английский.', en: 'I want to learn English.', hint: 'want + to + learn', note: 'Частица to соединяет два глагола.' },
-          { kind: '?', ru: 'Ты хочешь заказать кофе?', en: 'Do you want to order coffee?', hint: 'заказать = order', note: 'Do you want to + V1.' },
-          { kind: '-', ru: 'Я не хочу спорить.', en: 'I do not want to argue.', hint: 'спорить = argue', note: 'I do not want to + argue.' },
-          { kind: '+', ru: 'Она хочет жить в Калифорнии.', en: 'She wants to live in California.', hint: 'She + wants to', note: 'Не забываем -s у глагола want для she.' },
-          { kind: '?', ru: 'Он хочет пойти с нами?', en: 'Does he want to go with us?', hint: 'Does he want to...', note: 'После Does глагол want без -s.' },
-          { kind: '-', ru: 'Она не хочет ждать.', en: 'She does not want to wait.', hint: 'ждать = wait', note: 'She does not want to + wait.' },
-          { kind: '+', ru: 'Мне нужно купить билет.', en: 'I need to buy a ticket.', hint: 'купить билет = buy a ticket', note: 'I need to + V1.' },
-          { kind: '?', ru: 'Тебе нужно идти сейчас?', en: 'Do you need to go now?', hint: 'Do you need to...', note: 'Вопрос через Do you need to...' },
-          { kind: '-', ru: 'Нам не нужно платить за это.', en: 'We do not need to pay for it.', hint: 'платить за = pay for', note: 'We do not need to + pay for it.' },
-          { kind: '+', ru: 'Ему нужно позвонить в офис.', en: 'He needs to call the office.', hint: 'He + needs to', note: 'He + needs to + call.' },
-          { kind: '?', ru: 'Ей нужно работать завтра?', en: 'Does she need to work tomorrow?', hint: 'Does she need to...', note: 'Does + she + need to + work?' },
-          { kind: '-', ru: 'Ему не нужно торопиться.', en: 'He does not need to hurry.', hint: 'торопиться = hurry', note: 'He does not need to + hurry.' },
-          { kind: '+', ru: 'Мне приходится вставать рано.', en: 'I have to wake up early.', hint: 'просыпаться / вставать = wake up', note: 'I have to + V1.' },
-          { kind: '?', ru: 'Тебе приходится работать по субботам?', en: 'Do you have to work on Saturdays?', hint: 'Do you have to...', note: 'Вопрос с have to строится через Do/Does.' },
-          { kind: '-', ru: 'Мне не приходится готовить каждый день.', en: 'I do not have to cook every day.', hint: 'готовить еду = cook', note: 'I do not have to + cook.' },
-          { kind: '+', ru: 'Ей приходится много путешествовать.', en: 'She has to travel a lot.', hint: 'She + has to', note: 'Для he/she/it используется has to.' },
-          { kind: '?', ru: 'Ему приходится носить форму?', en: 'Does he have to wear a uniform?', hint: 'носить одежду = wear', note: 'После Does возвращается have to!' },
-          { kind: '-', ru: 'Ей не приходится платить за аренду.', en: 'She does not have to pay rent.', hint: 'аренда = rent', note: 'She does not have to + pay rent.' },
-          { kind: '+', ru: 'Я стараюсь читать каждый вечер.', en: 'I try to read every evening.', hint: 'стараться = try to', note: 'I try to + read.' },
-          { kind: '+', ru: 'Мы планируем посетить Нью-Йорк.', en: 'We plan to visit New York.', hint: 'планировать = plan to', note: 'We plan to + visit.' },
-          { kind: '?', ru: 'Что ты хочешь сделать сегодня?', en: 'What do you want to do today?', hint: 'What + do you want to do', note: 'What + do + you + want to + do?' },
-          { kind: '?', ru: 'Куда она хочет поехать?', en: 'Where does she want to go?', hint: 'Where + does she want to go', note: 'Where + does + she + want to + go?' },
-          { kind: '+', ru: 'Мне нравится готовить завтрак.', en: 'I like to cook breakfast.', hint: 'завтрак = breakfast', note: 'I like to + cook breakfast.' },
-          { kind: '-', ru: 'Они не хотят менять работу.', en: 'They do not want to change jobs.', hint: 'менять = change', note: 'They do not want to + change jobs.' }
-        ]
+        "en": "clean",
+        "ru": "мыть / чистить"
       },
       {
-        id: 'L6',
-        level: 'A1',
-        title: 'Урок 6. Модальные глаголы (can / should / must)',
-        subtitle: 'Сильные глаголы, которым НЕ нужны do/does и частица to',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Can / Should</b> + S + <b>V1</b>?</td>
-                <td class="p-2 font-mono text-emerald-300">S + <b>can / should / must + V1</b></td>
-                <td class="p-2 font-mono text-rose-300">S + <b>cannot / shouldn’t / mustn’t + V1</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Can you help? — Можешь помочь?</td>
-                <td class="p-2">He can swim. — Он умеет плавать.</td>
-                <td class="p-2">You should not go. — Тебе не стоит идти.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'can', ru: 'могу / умею' },
-          { en: 'cannot', ru: 'не могу / не умею' },
-          { en: 'should', ru: 'следует / стоит (совет)' },
-          { en: 'must', ru: 'должен / обязан' },
-          { en: 'help', ru: 'помогать' },
-          { en: 'find', ru: 'найти' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я могу помочь тебе.', en: 'I can help you.', hint: 'После can частица to НЕ ставится!', note: 'I + can + V1 (без to и без -s).' },
-          { kind: '?', ru: 'Ты можешь помочь мне?', en: 'Can you help me?', hint: 'Can выносится вперёд', note: 'Модальные глаголы сами строят вопрос без do/does.' },
-          { kind: '-', ru: 'Я не могу найти свои ключи.', en: 'I cannot find my keys.', hint: 'cannot пишется слитно', note: 'I + cannot + find.' },
-          { kind: '+', ru: 'Она умеет говорить по-французски.', en: 'She can speak French.', hint: 'Для she окончание -s НЕ нужно!', note: 'Can одинаков для всех лиц (I/he/she/they can).' },
-          { kind: '?', ru: 'Он может прийти завтра?', en: 'Can he come tomorrow?', hint: 'Can + he + come', note: 'Can + he + come + tomorrow?' },
-          { kind: '-', ru: 'Она не может позвонить сейчас.', en: 'She cannot call now.', hint: 'She + cannot + call', note: 'She + cannot + call + now.' },
-          { kind: '+', ru: 'Мы можем обсудить это позже.', en: 'We can discuss it later.', hint: 'обсудить = discuss, позже = later', note: 'We + can + discuss + it + later.' },
-          { kind: '?', ru: 'Могу я задать вопрос?', en: 'Can I ask a question?', hint: 'задать вопрос = ask a question', note: 'Вежливая просьба: Can I ask a question?' },
-          { kind: '?', ru: 'Могу я заплатить картой?', en: 'Can I pay by card?', hint: 'картой = by card', note: 'Очень полезная фраза в поездках: Can I pay by card?' },
-          { kind: '+', ru: 'Тебе стоит отдохнуть.', en: 'You should rest.', hint: 'следует / стоит = should', note: 'Should используется для мягких советов.' },
-          { kind: '+', ru: 'Ему следует пойти к врачу.', en: 'He should see a doctor.', hint: 'пойти к врачу = see a doctor', note: 'He + should + see a doctor (без -s и без to).' },
-          { kind: '-', ru: 'Тебе не стоит волноваться.', en: 'You should not worry.', hint: 'волноваться = worry', note: 'You + should not + worry.' },
-          { kind: '-', ru: 'Ей не стоит пить так много кофе.', en: 'She should not drink so much coffee.', hint: 'так много = so much', note: 'She + should not + drink.' },
-          { kind: '?', ru: 'Что мне следует делать?', en: 'What should I do?', hint: 'What + should + I + do', note: 'What + should + I + do?' },
-          { kind: '?', ru: 'Куда нам следует пойти?', en: 'Where should we go?', hint: 'Where + should + we + go', note: 'Where + should + we + go?' },
-          { kind: '+', ru: 'Ты должен быть осторожен.', en: 'You must be careful.', hint: 'осторожный = careful', note: 'После must глагол be стоит в начальной форме.' },
-          { kind: '+', ru: 'Мы должны закончить сегодня.', en: 'We must finish today.', hint: 'закончить = finish', note: 'We + must + finish + today.' },
-          { kind: '-', ru: 'Ты не должен опаздывать.', en: 'You must not be late.', hint: 'опаздывать = be late', note: 'You + must not + be late.' },
-          { kind: '+', ru: 'Они могут остаться здесь.', en: 'They can stay here.', hint: 'остаться = stay', note: 'They + can + stay + here.' },
-          { kind: '?', ru: 'Ты слышишь меня?', en: 'Can you hear me?', hint: 'В английском говорят «Можешь слышать?»', note: 'Глаголы восприятия (see, hear) обычно используются с can.' },
-          { kind: '?', ru: 'Ты видишь это здание?', en: 'Can you see that building?', hint: 'здание = building', note: 'Can you see that building?' },
-          { kind: '-', ru: 'Я не вижу разницы.', en: 'I cannot see the difference.', hint: 'разница = the difference', note: 'I cannot see the difference.' },
-          { kind: '+', ru: 'Ты можешь взять мою ручку.', en: 'You can take my pen.', hint: 'взять = take', note: 'You + can + take + my pen.' },
-          { kind: '?', ru: 'Как я могу добраться до центра?', en: 'How can I get to downtown?', hint: 'добраться до = get to', note: 'How + can + I + get to downtown?' }
-        ]
+        "en": "copy",
+        "ru": "принято (по рации)"
       },
       {
-        id: 'L7',
-        level: 'A1',
-        title: 'Урок 7. Past Simple — правильные глаголы и did / didn’t',
-        subtitle: 'Прошедшее время для всех лиц: -ed в утверждениях и did в вопросах',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Did</b> + S + <b>V1</b>?</td>
-                <td class="p-2 font-mono text-emerald-300">S + <b>V1+ed</b></td>
-                <td class="p-2 font-mono text-rose-300">S + <b>did not (didn’t) + V1</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Did you work? — Ты работал?</td>
-                <td class="p-2">I worked. — Я работал.</td>
-                <td class="p-2">I did not work. — Я не работал.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'worked', ru: 'работал' },
-          { en: 'watched', ru: 'смотрел' },
-          { en: 'finished', ru: 'закончил' },
-          { en: 'called', ru: 'звонил' },
-          { en: 'visited', ru: 'посетил / навестил' },
-          { en: 'yesterday', ru: 'вчера' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я работал вчера.', en: 'I worked yesterday.', hint: 'work + ed', note: 'В Past Simple ко всем лицам добавляется окончание -ed.' },
-          { kind: '?', ru: 'Ты работал вчера?', en: 'Did you work yesterday?', hint: 'После Did окончание -ed исчезает!', note: 'Did уже показывает прошедшее время, поэтому work в 1-й форме.' },
-          { kind: '-', ru: 'Я не работал вчера.', en: 'I did not work yesterday.', hint: 'did not + V1', note: 'I + did not + work + yesterday.' },
-          { kind: '+', ru: 'Она посмотрела этот фильм.', en: 'She watched this movie.', hint: 'watch + ed', note: 'Одинаково для I, he, she, they: watched.' },
-          { kind: '?', ru: 'Он смотрел игру?', en: 'Did he watch the game?', hint: 'Did + he + watch', note: 'Did + he + watch + the game?' },
-          { kind: '-', ru: 'Мы не смотрели телевизор.', en: 'We did not watch TV.', hint: 'телевизор = TV', note: 'We + did not + watch + TV.' },
-          { kind: '+', ru: 'Мы закончили проект.', en: 'We finished the project.', hint: 'finish + ed', note: 'We + finished + the project.' },
-          { kind: '?', ru: 'Ты закончил работу?', en: 'Did you finish work?', hint: 'Did + you + finish', note: 'Did + you + finish + work?' },
-          { kind: '-', ru: 'Она не закончила отчёт.', en: 'She did not finish the report.', hint: 'отчёт = the report', note: 'She + did not + finish.' },
-          { kind: '+', ru: 'Он позвонил мне час назад.', en: 'He called me an hour ago.', hint: 'час назад = an hour ago', note: 'He + called + me + an hour ago.' },
-          { kind: '?', ru: 'Она звонила тебе?', en: 'Did she call you?', hint: 'Did + she + call', note: 'Did + she + call + you?' },
-          { kind: '-', ru: 'Они не звонили нам.', en: 'They did not call us.', hint: 'нам = us', note: 'They + did not + call + us.' },
-          { kind: '+', ru: 'Я навестил своих родителей.', en: 'I visited my parents.', hint: 'родители = parents', note: 'I + visited + my parents.' },
-          { kind: '?', ru: 'Вы посетили этот музей?', en: 'Did you visit that museum?', hint: 'музей = museum', note: 'Did + you + visit + that museum?' },
-          { kind: '-', ru: 'Мы не посещали это место.', en: 'We did not visit that place.', hint: 'место = place', note: 'We + did not + visit.' },
-          { kind: '+', ru: 'Они жили в Чикаго в прошлом году.', en: 'They lived in Chicago last year.', hint: 'в прошлом году = last year', note: 'Live заканчивается на -e, поэтому добавляем просто -d: lived.' },
-          { kind: '+', ru: 'Я забронировал отель.', en: 'I booked a hotel.', hint: 'бронировать = book → booked', note: 'I + booked + a hotel.' },
-          { kind: '?', ru: 'Ты забронировал билеты?', en: 'Did you book the tickets?', hint: 'Did + you + book', note: 'Did + you + book + the tickets?' },
-          { kind: '+', ru: 'Он помог мне с сумками.', en: 'He helped me with the bags.', hint: 'помогать = help → helped', note: 'He + helped + me.' },
-          { kind: '-', ru: 'Она не ответила на сообщение.', en: 'She did not answer the message.', hint: 'отвечать = answer', note: 'She + did not + answer.' },
-          { kind: '?', ru: 'Когда ты приехал?', en: 'When did you arrive?', hint: 'приезжать = arrive', note: 'When + did + you + arrive?' },
-          { kind: '?', ru: 'Где вы остановились?', en: 'Where did you stay?', hint: 'останавливаться (в отеле) = stay', note: 'Where + did + you + stay?' },
-          { kind: '?', ru: 'Почему ты так решил?', en: 'Why did you decide so?', hint: 'решать = decide', note: 'Why + did + you + decide + so?' },
-          { kind: '+', ru: 'Мне очень понравился ужин.', en: 'I really liked the dinner.', hint: 'ужин = dinner', note: 'I + really liked + the dinner.' }
-        ]
-      },
-      {
-        id: 'L8',
-        level: 'A1',
-        title: 'Урок 8. Past Simple — главные неправильные глаголы и was / were',
-        subtitle: 'Учимся менять форму глагола в утверждениях и возвращать в 1-ю при did',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">V1 (Кто? / Не делал)</th>
-                <th class="p-2">V2 (Сделал +)</th>
-                <th class="p-2">Перевод</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200 font-mono">
-              <tr><td class="p-2">go / see / buy</td><td class="p-2 text-emerald-300"><b>went / saw / bought</b></td><td class="p-2 font-sans text-slate-400">ходить / видеть / покупать</td></tr>
-              <tr><td class="p-2">come / do / take</td><td class="p-2 text-emerald-300"><b>came / did / took</b></td><td class="p-2 font-sans text-slate-400">приходить / делать / брать</td></tr>
-              <tr><td class="p-2">am, is / are</td><td class="p-2 text-amber-300"><b>was / were</b></td><td class="p-2 font-sans text-slate-400">был, была / были</td></tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'went', ru: 'ходил / ездил' },
-          { en: 'saw', ru: 'видел' },
-          { en: 'bought', ru: 'купил' },
-          { en: 'came', ru: 'пришёл' },
-          { en: 'did', ru: 'сделал' },
-          { en: 'was / were', ru: 'был / были' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я ходил в офис вчера.', en: 'I went to the office yesterday.', hint: 'go → went', note: 'В утверждении Past Simple берём 2-ю форму: went.' },
-          { kind: '?', ru: 'Ты ходил в офис вчера?', en: 'Did you go to the office yesterday?', hint: 'После Did возвращается 1-я форма go!', note: 'Did + you + go (не went!).' },
-          { kind: '-', ru: 'Я не ходил туда вчера.', en: 'I did not go there yesterday.', hint: 'did not + go', note: 'В отрицании также возвращается 1-я форма: did not go.' },
-          { kind: '+', ru: 'Мы купили новую машину.', en: 'We bought a new car.', hint: 'buy → bought', note: '2-я форма глагола buy — bought.' },
-          { kind: '?', ru: 'Что ты купил?', en: 'What did you buy?', hint: 'What + did + you + buy', note: 'What + did + you + buy?' },
-          { kind: '-', ru: 'Она не купила билеты.', en: 'She did not buy the tickets.', hint: 'did not + buy', note: 'She + did not + buy.' },
-          { kind: '+', ru: 'Я видел его на прошлой неделе.', en: 'I saw him last week.', hint: 'see → saw, его = him', note: '2-я форма глагола see — saw.' },
-          { kind: '?', ru: 'Ты видел это сообщение?', en: 'Did you see this message?', hint: 'Did + you + see', note: 'Did + you + see + this message?' },
-          { kind: '-', ru: 'Мы не видели их.', en: 'We did not see them.', hint: 'их = them', note: 'We + did not + see + them.' },
-          { kind: '+', ru: 'Он пришёл домой поздно.', en: 'He came home late.', hint: 'come → came', note: 'Перед home предлог to не ставится: came home.' },
-          { kind: '?', ru: 'Когда она пришла?', en: 'When did she come?', hint: 'When + did + she + come', note: 'When + did + she + come?' },
-          { kind: '-', ru: 'Они не пришли на вечеринку.', en: 'They did not come to the party.', hint: 'на вечеринку = to the party', note: 'They + did not + come.' },
-          { kind: '+', ru: 'Я сделал свою домашнюю работу.', en: 'I did my homework.', hint: 'do → did', note: 'Вторая форма глагола do — did.' },
-          { kind: '?', ru: 'Что ты сделал?', en: 'What did you do?', hint: 'Первый did — связка, второй do — действие', note: 'What + did + you + do?' },
-          { kind: '+', ru: 'Он взял такси.', en: 'He took a taxi.', hint: 'take → took', note: '2-я форма глагола take — took.' },
-          { kind: '+', ru: 'Я был дома вчера.', en: 'I was at home yesterday.', hint: 'I / he / she / it → was', note: 'Глагол to be в прошедшем времени для ед. числа — was.' },
-          { kind: '?', ru: 'Ты был на работе вчера?', en: 'Were you at work yesterday?', hint: 'you / we / they → were', note: 'С was/were вспомогательный did не нужен!' },
-          { kind: '-', ru: 'Она не была готова.', en: 'She was not ready.', hint: 'was not', note: 'She + was not + ready.' },
-          { kind: '+', ru: 'Мы были очень рады.', en: 'We were very happy.', hint: 'We + were', note: 'We + were + very happy.' },
-          { kind: '?', ru: 'Где ты был вчера вечером?', en: 'Where were you last night?', hint: 'вчера вечером = last night', note: 'Where + were + you + last night?' },
-          { kind: '-', ru: 'Их не было в офисе.', en: 'They were not in the office.', hint: 'They + were not', note: 'They + were not + in the office.' },
-          { kind: '+', ru: 'Погода была отличная.', en: 'The weather was great.', hint: 'The weather = it → was', note: 'The weather + was + great.' },
-          { kind: '?', ru: 'Куда вы ездили летом?', en: 'Where did you go in the summer?', hint: 'летом = in the summer', note: 'Where + did + you + go?' },
-          { kind: '+', ru: 'У нас была отличная встреча.', en: 'We had a great meeting.', hint: 'have → had', note: '2-я форма глагола have — had.' }
-        ]
-      },
-
-      // -------------------- УРОВЕНЬ A2 (4 УРОКА) --------------------
-      {
-        id: 'L9',
-        level: 'A2',
-        title: 'Урок 9. Будущее время: will и going to',
-        subtitle: 'Разделяем спонтанные решения (will) и твёрдые планы (going to)',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Тип будущего</th>
-                <th class="p-2">Формула</th>
-                <th class="p-2">Когда применять</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-semibold text-cyan-300">will + V1</td>
-                <td class="p-2 font-mono">I will go · Will you go? · won’t go</td>
-                <td class="p-2 text-slate-400">Решение прямо сейчас, обещание, прогноз</td>
-              </tr>
-              <tr>
-                <td class="p-2 font-semibold text-emerald-300">going to + V1</td>
-                <td class="p-2 font-mono">I am going to go · Are you going to...?</td>
-                <td class="p-2 text-slate-400">Заранее обдуманный план или намерение</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'will', ru: 'буду / сделаю (решение)' },
-          { en: 'will not', ru: 'не буду / не сделаю' },
-          { en: 'going to', ru: 'собираюсь (план)' },
-          { en: 'tomorrow', ru: 'завтра' },
-          { en: 'tonight', ru: 'сегодня вечером' },
-          { en: 'next week', ru: 'на следующей неделе' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я позвоню тебе завтра.', en: 'I will call you tomorrow.', hint: 'Обещание → will', note: 'Will одинаков для всех лиц и не требует окончания -s.' },
-          { kind: '?', ru: 'Ты позвонишь мне вечером?', en: 'Will you call me tonight?', hint: 'Will выносится вперёд', note: 'Will + you + call + me + tonight?' },
-          { kind: '-', ru: 'Я не забуду об этом.', en: 'I will not forget about it.', hint: 'забыть = forget', note: 'I + will not + forget.' },
-          { kind: '+', ru: 'Она поможет нам.', en: 'She will help us.', hint: 'She + will + help', note: 'После will глагол всегда в начальной форме.' },
-          { kind: '?', ru: 'Он придёт на встречу?', en: 'Will he come to the meeting?', hint: 'Will + he + come', note: 'Will + he + come + to the meeting?' },
-          { kind: '-', ru: 'Дождя завтра не будет.', en: 'It will not rain tomorrow.', hint: 'идти о дожде = rain', note: 'It + will not + rain + tomorrow.' },
-          { kind: '+', ru: 'Я собираюсь учить английский каждый день.', en: 'I am going to learn English every day.', hint: 'План → am going to', note: 'I + am going to + learn.' },
-          { kind: '?', ru: 'Ты собираешься купить эту куртку?', en: 'Are you going to buy this jacket?', hint: 'куртка = jacket', note: 'Are + you + going to + buy?' },
-          { kind: '-', ru: 'Я не собираюсь менять свой план.', en: 'I am not going to change my plan.', hint: 'I am not going to...', note: 'I + am not going to + change.' },
-          { kind: '+', ru: 'Она собирается переехать в Бостон.', en: 'She is going to move to Boston.', hint: 'переехать = move to', note: 'She + is going to + move.' },
-          { kind: '?', ru: 'Он собирается искать новую работу?', en: 'Is he going to look for a new job?', hint: 'искать = look for', note: 'Is + he + going to + look for?' },
-          { kind: '-', ru: 'Мы не собираемся оставаться в этом отеле.', en: 'We are not going to stay at this hotel.', hint: 'We are not going to...', note: 'We + are not going to + stay.' },
-          { kind: '+', ru: 'Думаю, тебе понравится этот город.', en: 'I think you will like this city.', hint: 'После I think → will', note: 'Личное мнение о будущем передаётся через will.' },
-          { kind: '+', ru: 'Мы будем готовы через пять минут.', en: 'We will be ready in five minutes.', hint: 'через 5 минут = in five minutes', note: 'Будущее состояние: will + be + ready.' },
-          { kind: '?', ru: 'Ты будешь дома в шесть?', en: 'Will you be at home at six?', hint: 'Will + you + be', note: 'Will + you + be + at home + at six?' },
-          { kind: '-', ru: 'Он не будет занят в пятницу.', en: 'He will not be busy on Friday.', hint: 'on Friday', note: 'He + will not + be + busy.' },
-          { kind: '?', ru: 'Что ты собираешься делать на выходных?', en: 'What are you going to do on weekends?', hint: 'What + are you going to do', note: 'What + are + you + going to + do?' },
-          { kind: '?', ru: 'Когда они собираются приехать?', en: 'When are they going to arrive?', hint: 'When + are they going to...', note: 'When + are + they + going to + arrive?' },
-          { kind: '+', ru: 'Я возьму стакан воды.', en: 'I will have a glass of water.', hint: 'Спонтанный выбор в кафе → I will have...', note: 'В США при заказе в кафе говорят: I will have...' },
-          { kind: '+', ru: 'Они собираются открыть новый ресторан.', en: 'They are going to open a new restaurant.', hint: 'открыть = open', note: 'They + are going to + open.' },
-          { kind: '?', ru: 'Когда ты вернёшься домой?', en: 'When will you come back home?', hint: 'вернуться = come back', note: 'When + will + you + come back home?' },
-          { kind: '-', ru: 'Это не займёт много времени.', en: 'It will not take much time.', hint: 'занимать время = take time', note: 'It + will not + take + much time.' },
-          { kind: '+', ru: 'Я отправлю тебе ссылку прямо сейчас.', en: 'I will send you the link right now.', hint: 'ссылка = link, прямо сейчас = right now', note: 'I + will + send + you + the link.' },
-          { kind: '?', ru: 'Кто будет на встрече?', en: 'Who will be at the meeting?', hint: 'Who + will be', note: 'Who + will + be + at the meeting?' }
-        ]
-      },
-      {
-        id: 'L10',
-        level: 'A2',
-        title: 'Урок 10. Present Continuous (Действие прямо сейчас)',
-        subtitle: 'Различаем постоянные привычки (Present Simple) и процесс в данную секунду',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Am / Is / Are</b> + S + <b>V+ing</b>?</td>
-                <td class="p-2 font-mono text-emerald-300">S + <b>am/is/are + V+ing</b></td>
-                <td class="p-2 font-mono text-rose-300">S + <b>am/is/are not + V+ing</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Are you working? — Ты сейчас работаешь?</td>
-                <td class="p-2">I am working. — Я сейчас работаю.</td>
-                <td class="p-2">He is not sleeping. — Он не спит.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'working', ru: 'работающий (сейчас)' },
-          { en: 'waiting', ru: 'ждущий' },
-          { en: 'driving', ru: 'ведущий машину' },
-          { en: 'looking for', ru: 'ищущий' },
-          { en: 'talking', ru: 'разговаривающий' },
-          { en: 'right now', ru: 'прямо сейчас' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я сейчас работаю.', en: 'I am working right now.', hint: 'am + work + ing', note: 'Для действия в момент речи используем am/is/are + V-ing.' },
-          { kind: '?', ru: 'Ты сейчас работаешь?', en: 'Are you working right now?', hint: 'Are + you + working', note: 'Are + you + working + right now?' },
-          { kind: '-', ru: 'Я сейчас не работаю.', en: 'I am not working right now.', hint: 'I am not working', note: 'I + am not + working.' },
-          { kind: '+', ru: 'Она разговаривает по телефону.', en: 'She is talking on the phone.', hint: 'по телефону = on the phone', note: 'She + is + talking + on the phone.' },
-          { kind: '?', ru: 'С кем он разговаривает?', en: 'Who is he talking to?', hint: 'разговаривать с = talk to', note: 'В английском предлог to часто уходит в конец вопроса: Who is he talking to?' },
-          { kind: '-', ru: 'Он не спит, он читает.', en: 'He is not sleeping he is reading.', hint: 'спать = sleep, читать = read', note: 'Оба действия происходят сейчас → is sleeping / is reading.' },
-          { kind: '+', ru: 'Мы ждём такси.', en: 'We are waiting for a taxi.', hint: 'ждать кого-то/чего-то = wait for', note: 'We + are + waiting for + a taxi.' },
-          { kind: '?', ru: 'Кого ты ждёшь?', en: 'Who are you waiting for?', hint: 'Who + are you waiting for', note: 'Who + are + you + waiting for?' },
-          { kind: '-', ru: 'Они не ждут нас.', en: 'They are not waiting for us.', hint: 'They are not waiting for us', note: 'They + are not + waiting for + us.' },
-          { kind: '+', ru: 'Я сейчас веду машину.', en: 'I am driving right now.', hint: 'drive → driving (немая -e убирается)', note: 'При добавлении -ing конечная буква -e опускается.' },
-          { kind: '?', ru: 'Куда ты едешь?', en: 'Where are you going?', hint: 'Where + are you going', note: 'Частый вопрос при встрече: Where are you going?' },
-          { kind: '+', ru: 'Идёт дождь.', en: 'It is raining.', hint: 'It is raining', note: 'Про погоду прямо сейчас: It is raining.' },
-          { kind: '-', ru: 'Сейчас дождь не идёт.', en: 'It is not raining now.', hint: 'It is not raining', note: 'It + is not + raining + now.' },
-          { kind: '+', ru: 'Я ищу свои наушники.', en: 'I am looking for my headphones.', hint: 'наушники = headphones', note: 'I + am + looking for + my headphones.' },
-          { kind: '?', ru: 'Что ты ищешь?', en: 'What are you looking for?', hint: 'What + are you looking for', note: 'What + are + you + looking for?' },
-          { kind: '+', ru: 'Она готовит ужин на кухне.', en: 'She is cooking dinner in the kitchen.', hint: 'на кухне = in the kitchen', note: 'She + is + cooking + dinner.' },
-          { kind: '?', ru: 'Что ты делаешь?', en: 'What are you doing?', hint: 'What + are + you + doing', note: 'Вопрос о занятии в данный момент: What are you doing?' },
-          { kind: '-', ru: 'Я ничего не делаю.', en: 'I am not doing anything.', hint: 'В отрицании «ничего» = not ... anything', note: 'В английском только одно отрицание в предложении: not ... anything.' },
-          { kind: '+', ru: 'Мой английский становится лучше.', en: 'My English is getting better.', hint: 'становиться лучше = get better', note: 'Для меняющихся ситуаций используется Present Continuous.' },
-          { kind: '+', ru: 'Мы обедаем сейчас.', en: 'We are having lunch now.', hint: 'обедать = have lunch', note: 'В значении «есть/обедать» глагол have принимает -ing: having lunch.' },
-          { kind: '?', ru: 'Ты слушаешь меня?', en: 'Are you listening to me?', hint: 'слушать кого-то = listen to', note: 'Are + you + listening to + me?' },
-          { kind: '-', ru: 'Он не смотрит на экран.', en: 'He is not looking at the screen.', hint: 'смотреть на = look at', note: 'He + is not + looking at + the screen.' },
-          { kind: '+', ru: 'Они строят новый дом.', en: 'They are building a new house.', hint: 'строить = build', note: 'They + are + building + a new house.' },
-          { kind: '?', ru: 'Почему ты улыбаешься?', en: 'Why are you smiling?', hint: 'улыбаться = smile → smiling', note: 'Why + are + you + smiling?' }
-        ]
-      },
-      {
-        id: 'L11',
-        level: 'A2',
-        title: 'Урок 11. Предлоги места и времени (in / on / at / to / for)',
-        subtitle: 'Убираем путаницу с предлогами в повседневных американских фразах',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Предлог</th>
-                <th class="p-2">Время</th>
-                <th class="p-2">Место / Направление</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-emerald-300"><b>in</b></td>
-                <td class="p-2">in the morning, in July, in 2026</td>
-                <td class="p-2">in New York, in the room, in a car</td>
-              </tr>
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>on</b></td>
-                <td class="p-2">on Monday, on weekends, on May 5</td>
-                <td class="p-2">on the table, on the bus, on the left</td>
-              </tr>
-              <tr>
-                <td class="p-2 font-mono text-amber-300"><b>at / to</b></td>
-                <td class="p-2">at 5 PM, at night, at the moment</td>
-                <td class="p-2">at home/work (где) · go <b>to</b> work (куда)</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'in the morning', ru: 'утром' },
-          { en: 'on Monday', ru: 'в понедельник' },
-          { en: 'at 7 PM', ru: 'в 7 вечера' },
-          { en: 'go to', ru: 'идти / ехать в (направление)' },
-          { en: 'on the left', ru: 'слева' },
-          { en: 'in five minutes', ru: 'через 5 минут' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Встреча в понедельник.', en: 'The meeting is on Monday.', hint: 'Дни недели → on', note: 'С любыми днями недели всегда используется предлог on.' },
-          { kind: '+', ru: 'Я просыпаюсь в семь утра.', en: 'I wake up at seven in the morning.', hint: 'Точное время → at, часть дня → in', note: 'at 7 + in the morning.' },
-          { kind: '+', ru: 'Мы летим в Чикаго в июле.', en: 'We are flying to Chicago in July.', hint: 'Направление → to, месяц → in', note: 'С месяцами и годами всегда используется in.' },
-          { kind: '+', ru: 'Книга лежит на столе.', en: 'The book is on the table.', hint: 'На поверхности → on', note: 'The book is on the table.' },
-          { kind: '+', ru: 'Ключи в сумке.', en: 'The keys are in the bag.', hint: 'Внутри → in', note: 'The keys are in the bag.' },
-          { kind: '+', ru: 'Я сейчас на работе.', en: 'I am at work now.', hint: 'Точка нахождения → at work', note: 'Устойчивое сочетание без артикля: at work / at home.' },
-          { kind: '+', ru: 'Я иду на работу.', en: 'I am going to work.', hint: 'Движение куда-то → to', note: 'Где? — at work. Куда? — to work.' },
-          { kind: '+', ru: 'Он приехал в аэропорт вовремя.', en: 'He arrived at the airport on time.', hint: 'arrive at + место, вовремя = on time', note: 'После arrive с зданиями/аэропортами ставится at.' },
-          { kind: '+', ru: 'Кафе находится слева.', en: 'The cafe is on the left.', hint: 'слева = on the left', note: 'Слева / справа: on the left / on the right.' },
-          { kind: '+', ru: 'Я еду в автобусе.', en: 'I am on the bus.', hint: 'Общественный транспорт → on', note: 'В автобусе/поезде/самолёте — on the bus/train/plane, но in a car.' },
-          { kind: '+', ru: 'Она сидит в машине.', en: 'She is sitting in the car.', hint: 'В легковой машине → in', note: 'In the car (потому что внутри нельзя встать в полный рост).' },
-          { kind: '+', ru: 'Мы встречаемся в пять вечера.', en: 'We are meeting at five in the evening.', hint: 'at five + in the evening', note: 'Точный час всегда с предлогом at.' },
-          { kind: '+', ru: 'Я родился в мае.', en: 'I was born in May.', hint: 'родился = was born + in', note: 'I was born in May.' },
-          { kind: '+', ru: 'Мой день рождения десятого октября.', en: 'My birthday is on October tenth.', hint: 'Конкретная дата → on', note: 'Если есть число месяца, используется предлог on.' },
-          { kind: '+', ru: 'Я вернусь через десять минут.', en: 'I will be back in ten minutes.', hint: '«через» о времени → in', note: 'In ten minutes = через десять минут.' },
-          { kind: '+', ru: 'Этот подарок для тебя.', en: 'This gift is for you.', hint: 'для = for', note: 'This gift is for you.' },
-          { kind: '+', ru: 'Мы живём на втором этаже.', en: 'We live on the second floor.', hint: 'Этаж → on the ... floor', note: 'С этажами всегда используется предлог on.' },
-          { kind: '+', ru: 'Он смотрит на фотографию.', en: 'He is looking at the photo.', hint: 'смотреть на = look at', note: 'He is looking at the photo.' },
-          { kind: '+', ru: 'Я работаю с понедельника по пятницу.', en: 'I work from Monday to Friday.', hint: 'с ... по ... = from ... to ...', note: 'From Monday to Friday.' },
-          { kind: '+', ru: 'Ночью здесь очень тихо.', en: 'It is very quiet here at night.', hint: 'ночью = at night', note: 'Исключение: in the morning/evening, но at night.' },
-          { kind: '?', ru: 'Ты свободен в пятницу вечером?', en: 'Are you free on Friday evening?', hint: 'Если есть день недели → on', note: 'On Friday evening (приоритет у дня недели).' },
-          { kind: '+', ru: 'Он прилетел из Лос-Анджелеса.', en: 'He flew from Los Angeles.', hint: 'из (откуда) = from', note: 'Fly → flew; предлог исходной точки — from.' },
-          { kind: '+', ru: 'Мы гуляли в парке.', en: 'We walked in the park.', hint: 'в парке = in the park', note: 'We walked in the park.' },
-          { kind: '+', ru: 'Она постучала в дверь.', en: 'She knocked on the door.', hint: 'стучать в дверь = knock on the door', note: 'She knocked on the door.' }
-        ]
-      },
-      {
-        id: 'L12',
-        level: 'A2',
-        title: 'Урок 12. Степени сравнения прилагательных (bigger / more / the best)',
-        subtitle: 'Сравниваем вещи, цены, города и выбираем лучший вариант',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Тип слова</th>
-                <th class="p-2">Сравнение (+ than)</th>
-                <th class="p-2">Превосходная (the ...)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2">Короткие (fast, big)</td>
-                <td class="p-2 font-mono text-emerald-300">fast<b>er</b> · big<b>ger</b> than</td>
-                <td class="p-2 font-mono text-cyan-300"><b>the</b> fast<b>est</b> · <b>the</b> big<b>gest</b></td>
-              </tr>
-              <tr>
-                <td class="p-2">Длинные (expensive)</td>
-                <td class="p-2 font-mono text-emerald-300"><b>more</b> expensive than</td>
-                <td class="p-2 font-mono text-cyan-300"><b>the most</b> expensive</td>
-              </tr>
-              <tr>
-                <td class="p-2">Исключения (good / bad)</td>
-                <td class="p-2 font-mono text-amber-300"><b>better / worse</b> than</td>
-                <td class="p-2 font-mono text-amber-300"><b>the best / the worst</b></td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'better than', ru: 'лучше чем' },
-          { en: 'the best', ru: 'самый лучший' },
-          { en: 'more expensive', ru: 'дороже' },
-          { en: 'cheaper', ru: 'дешевле' },
-          { en: 'faster', ru: 'быстрее' },
-          { en: 'easier', ru: 'проще / легче' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Этот телефон лучше, чем мой.', en: 'This phone is better than mine.', hint: 'good → better, чем = than', note: 'Исключение: good → better → the best.' },
-          { kind: '+', ru: 'Это лучший ресторан в городе.', en: 'This is the best restaurant in the city.', hint: 'the best', note: 'Перед превосходной степенью всегда ставится артикль the.' },
-          { kind: '+', ru: 'Нью-Йорк больше, чем Бостон.', en: 'New York is bigger than Boston.', hint: 'big → bigger (удвоение g)', note: 'В коротких словах типа big согласная удваивается: bigger.' },
-          { kind: '+', ru: 'Это самый большой отель здесь.', en: 'This is the biggest hotel here.', hint: 'the biggest', note: 'The + biggest.' },
-          { kind: '+', ru: 'Самолёт быстрее, чем поезд.', en: 'A plane is faster than a train.', hint: 'fast → faster', note: 'Короткое слово fast получает суффикс -er.' },
-          { kind: '+', ru: 'Этот билет дешевле.', en: 'This ticket is cheaper.', hint: 'cheap → cheaper', note: 'This ticket is cheaper.' },
-          { kind: '+', ru: 'Эта сумка дороже, чем та.', en: 'This bag is more expensive than that one.', hint: 'Длинное слово → more expensive', note: 'К длинным прилагательным добавляем more (а не -er).' },
-          { kind: '+', ru: 'Это самый дорогой телефон в магазине.', en: 'This is the most expensive phone in the store.', hint: 'the most expensive', note: 'Превосходная степень длинных слов: the most + прилагательное.' },
-          { kind: '+', ru: 'Английский проще, чем китайский.', en: 'English is easier than Chinese.', hint: 'easy → easier (y меняется на i)', note: 'Буква -y после согласной меняется на -ier.' },
-          { kind: '+', ru: 'Сегодня погода хуже, чем вчера.', en: 'The weather today is worse than yesterday.', hint: 'bad → worse (исключение)', note: 'Исключение: bad → worse → the worst.' },
-          { kind: '+', ru: 'Это был худший день.', en: 'It was the worst day.', hint: 'the worst', note: 'It was + the worst + day.' },
-          { kind: '+', ru: 'Этот фильм интереснее.', en: 'This movie is more interesting.', hint: 'more interesting', note: 'More + interesting.' },
-          { kind: '+', ru: 'Она старше меня.', en: 'She is older than me.', hint: 'old → older', note: 'She is older than me.' },
-          { kind: '+', ru: 'Он самый высокий в нашей команде.', en: 'He is the tallest on our team.', hint: 'tall → the tallest', note: 'He is the tallest.' },
-          { kind: '+', ru: 'Зима холоднее, чем осень.', en: 'Winter is colder than fall.', hint: 'осень (US) = fall, cold → colder', note: 'Winter is colder than fall.' },
-          { kind: '+', ru: 'Лето — самое жаркое время года.', en: 'Summer is the hottest season.', hint: 'hot → the hottest', note: 'Удваиваем согласную t: the hottest.' },
-          { kind: '+', ru: 'Эта задача важнее.', en: 'This task is more important.', hint: 'more important', note: 'More + important.' },
-          { kind: '+', ru: 'Новая версия намного быстрее.', en: 'The new version is much faster.', hint: 'намного = much', note: 'Для усиления сравнения используется much (much faster).' },
-          { kind: '+', ru: 'Этот отель ближе к пляжу.', en: 'This hotel is closer to the beach.', hint: 'close → closer to', note: 'Closer to the beach.' },
-          { kind: '?', ru: 'Какой вариант лучше?', en: 'Which option is better?', hint: 'Какой (выбор из нескольких) = Which', note: 'Which option is better?' },
-          { kind: '?', ru: 'Какой город самый красивый?', en: 'What city is the most beautiful?', hint: 'the most beautiful', note: 'The most beautiful.' },
-          { kind: '+', ru: 'Моя новая работа интереснее.', en: 'My new job is more interesting.', hint: 'more interesting', note: 'My new job is more interesting.' },
-          { kind: '+', ru: 'Этот кофе вкуснее.', en: 'This coffee is better.', hint: 'better', note: 'В английском про вкусную еду/кофе часто говорят better / great.' },
-          { kind: '+', ru: 'Он говорит по-английски лучше, чем я.', en: 'He speaks English better than I do.', hint: 'better than I do', note: 'Сравнение наречия well также даёт форму better.' }
-        ]
-      },
-
-      // -------------------- УРОВЕНЬ B1 (4 УРОКА) --------------------
-      {
-        id: 'L13',
-        level: 'B1',
-        title: 'Урок 13. Present Perfect (Результат к настоящему моменту и опыт)',
-        subtitle: 'Связываем прошлое действие с результатом прямо сейчас: already, yet, ever, just',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Вопрос (?)</th>
-                <th class="p-2">Утверждение (+)</th>
-                <th class="p-2">Отрицание (–)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>Have / Has</b> + S + <b>V3</b>?</td>
-                <td class="p-2 font-mono text-emerald-300">S + <b>have / has + V3</b></td>
-                <td class="p-2 font-mono text-rose-300">S + <b>haven’t / hasn’t + V3</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">Have you ever been...?</td>
-                <td class="p-2">I have already done it.</td>
-                <td class="p-2">He has not arrived yet.</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'already', ru: 'уже' },
-          { en: 'yet', ru: 'ещё не / уже (в конце)' },
-          { en: 'ever', ru: 'когда-нибудь' },
-          { en: 'never', ru: 'никогда' },
-          { en: 'just', ru: 'только что' },
-          { en: 'have been to', ru: 'бывал в (опыт)' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я уже закончил свою работу.', en: 'I have already finished my work.', hint: 'already ставится после have', note: 'Результат есть сейчас, время не указано → Present Perfect.' },
-          { kind: '?', ru: 'Ты уже закончил отчёт?', en: 'Have you finished the report yet?', hint: 'В вопросе «уже» = yet в конце', note: 'Have + you + V3 + yet?' },
-          { kind: '-', ru: 'Я ещё не закончил.', en: 'I have not finished yet.', hint: 'ещё не = not ... yet', note: 'I + have not + finished + yet.' },
-          { kind: '+', ru: 'Она только что приехала в отель.', en: 'She has just arrived at the hotel.', hint: 'She + has + just + V3', note: 'Для he/she/it используется has.' },
-          { kind: '?', ru: 'Он уже позвонил тебе?', en: 'Has he called you yet?', hint: 'Has + he + called + yet', note: 'Has + he + V3 + yet?' },
-          { kind: '-', ru: 'Он ещё не ответил на моё письмо.', en: 'He has not answered my email yet.', hint: 'has not + answered + yet', note: 'He + has not + answered + my email + yet.' },
-          { kind: '?', ru: 'Ты когда-нибудь был в США?', en: 'Have you ever been to the US?', hint: 'был где-то = have been to', note: 'После been используется предлог направления to.' },
-          { kind: '+', ru: 'Я никогда не был в Лондоне.', en: 'I have never been to London.', hint: 'have never been to', note: 'Never уже несёт отрицание, поэтому not не нужно.' },
-          { kind: '?', ru: 'Она когда-нибудь пробовала тайскую еду?', en: 'Has she ever tried Thai food?', hint: 'пробовать = try → tried', note: 'Has + she + ever + tried?' },
-          { kind: '+', ru: 'Мы уже забронировали билеты.', en: 'We have already booked the tickets.', hint: 'We + have already + booked', note: 'We + have already + booked.' },
-          { kind: '-', ru: 'Они ещё не приняли решение.', en: 'They have not made a decision yet.', hint: 'make → made', note: '3-я форма глагола make — made.' },
-          { kind: '+', ru: 'Я потерял свой паспорт.', en: 'I have lost my passport.', hint: 'lose → lost (результат сейчас)', note: 'Действие в прошлом, но проблема актуальна сейчас → Present Perfect.' },
-          { kind: '?', ru: 'Ты видел этот новый сериал?', en: 'Have you seen this new series?', hint: 'see → saw → seen (3-я форма)', note: '3-я форма глагола see — seen.' },
-          { kind: '+', ru: 'Он купил новую квартиру.', en: 'He has bought a new apartment.', hint: 'buy → bought', note: 'He + has + bought.' },
-          { kind: '-', ru: 'Я не видел его с понедельника.', en: 'I have not seen him since Monday.', hint: 'с (какого-то момента) = since', note: 'Since указывает на точку отсчёта в прошлом.' },
-          { kind: '+', ru: 'Мы живём здесь пять лет.', en: 'We have lived here for five years.', hint: 'на протяжении = for', note: 'Действие началось в прошлом и продолжается до сих пор.' },
-          { kind: '?', ru: 'Как давно ты знаешь его?', en: 'How long have you known him?', hint: 'Как давно = How long, know → known', note: 'How long + have + you + known + him?' },
-          { kind: '+', ru: 'Она уже отправила документы.', en: 'She has already sent the documents.', hint: 'send → sent', note: 'She + has already + sent.' },
-          { kind: '?', ru: 'Вы уже оплатили счёт?', en: 'Have you paid the bill yet?', hint: 'pay → paid, счёт = the bill', note: 'Have + you + paid + the bill + yet?' },
-          { kind: '-', ru: 'Мы ещё не выбрали отель.', en: 'We have not chosen a hotel yet.', hint: 'choose → chose → chosen', note: '3-я форма глагола choose — chosen.' },
-          { kind: '+', ru: 'Я только что получил твоё сообщение.', en: 'I have just received your message.', hint: 'получить = receive', note: 'I + have just + received.' },
-          { kind: '?', ru: 'Что случилось?', en: 'What has happened?', hint: 'случиться = happen', note: 'What + has + happened?' },
-          { kind: '+', ru: 'Цены выросли в этом году.', en: 'Prices have gone up this year.', hint: 'вырасти = go up → gone up', note: 'Незаконченный период (this year) требует Present Perfect.' },
-          { kind: '-', ru: 'Я никогда не водил такую машину.', en: 'I have never driven such a car.', hint: 'drive → drove → driven', note: '3-я форма глагола drive — driven.' }
-        ]
-      },
-      {
-        id: 'L14',
-        level: 'B1',
-        title: 'Урок 14. Past Continuous vs Past Simple (Фон и событие)',
-        subtitle: 'Рассказываем истории: что длилось в процессе (was/were + ing), когда что-то случилось',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Фоновый процесс (длился)</th>
-                <th class="p-2">Связка</th>
-                <th class="p-2">Короткое событие (прервало)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-mono text-cyan-300"><b>was / were + V+ing</b></td>
-                <td class="p-2 font-mono text-amber-300"><b>when</b></td>
-                <td class="p-2 font-mono text-emerald-300"><b>V2 (Past Simple)</b></td>
-              </tr>
-              <tr class="text-slate-400">
-                <td class="p-2">I was working (Я работал)</td>
-                <td class="p-2">when (когда)</td>
-                <td class="p-2">you called (ты позвонил)</td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'was working', ru: 'работал (в процессе)' },
-          { en: 'were sleeping', ru: 'спали' },
-          { en: 'when', ru: 'когда' },
-          { en: 'while', ru: 'в то время как' },
-          { en: 'rang', ru: 'зазвонил (ring → rang)' },
-          { en: 'all evening', ru: 'весь вечер' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Я работал, когда ты позвонил.', en: 'I was working when you called.', hint: 'процесс = was working, событие = called', note: 'Длительное действие в Past Continuous, короткое — в Past Simple.' },
-          { kind: '+', ru: 'Она готовила ужин, когда я пришёл домой.', en: 'She was cooking dinner when I came home.', hint: 'came home', note: 'She was cooking + when I came home.' },
-          { kind: '+', ru: 'Мы спали, когда зазвонил телефон.', en: 'We were sleeping when the phone rang.', hint: 'ring → rang', note: 'We were sleeping + when the phone rang.' },
-          { kind: '+', ru: 'Я вел машину, когда начался дождь.', en: 'I was driving when it started to rain.', hint: 'начаться = start', note: 'I was driving + when it started to rain.' },
-          { kind: '?', ru: 'Что ты делал вчера в восемь вечера?', en: 'What were you doing at eight PM yesterday?', hint: 'Точный момент в прошлом → Past Continuous', note: 'What + were + you + doing + at 8 PM?' },
-          { kind: '+', ru: 'В восемь вечера я смотрел фильм.', en: 'At eight PM I was watching a movie.', hint: 'I was watching', note: 'В указанный час действие находилось в процессе.' },
-          { kind: '-', ru: 'Я не спал, когда ты написал.', en: 'I was not sleeping when you texted.', hint: 'написать сообщение = text → texted', note: 'I was not sleeping + when you texted.' },
-          { kind: '+', ru: 'Они обсуждали проект весь вечер.', en: 'They were discussing the project all evening.', hint: 'all evening = весь вечер', note: 'Подчёркиваем длительность процесса: were discussing.' },
-          { kind: '?', ru: 'Ты работал, когда я заходил?', en: 'Were you working when I stopped by?', hint: 'заходить ненадолго = stop by', note: 'Were + you + working?' },
-          { kind: '+', ru: 'Пока я ждал рейс, я читал книгу.', en: 'While I was waiting for my flight I was reading a book.', hint: 'Пока / в то время как = While', note: 'Два параллельных длительных действия в прошлом.' },
-          { kind: '+', ru: 'Солнце светило, когда мы вышли.', en: 'The sun was shining when we went out.', hint: 'светить = shine → shining', note: 'The sun was shining + when we went out.' },
-          { kind: '-', ru: 'Он не слушал, когда учитель объяснял правило.', en: 'He was not listening when the teacher explained the rule.', hint: 'объяснять = explain', note: 'He was not listening + when ... explained.' },
-          { kind: '+', ru: 'Мы гуляли по парку, когда встретили Алекса.', en: 'We were walking in the park when we met Alex.', hint: 'meet → met', note: 'We were walking + when we met Alex.' },
-          { kind: '?', ru: 'Куда ты шёл, когда я увидел тебя?', en: 'Where were you going when I saw you?', hint: 'Where were you going', note: 'Where + were + you + going + when I saw you?' },
-          { kind: '+', ru: 'Я искал ключи, когда нашёл это письмо.', en: 'I was looking for my keys when I found this letter.', hint: 'find → found', note: 'I was looking for + when I found.' },
-          { kind: '+', ru: 'Она жила в Сиэтле в то время.', en: 'She was living in Seattle at that time.', hint: 'в то время = at that time', note: 'She was living in Seattle at that time.' },
-          { kind: '-', ru: 'Мы не торопились.', en: 'We were not hurrying.', hint: 'We were not hurrying', note: 'We + were not + hurrying.' },
-          { kind: '+', ru: 'Он чинил машину, когда я позвонил.', en: 'He was fixing the car when I called.', hint: 'чинить = fix', note: 'He was fixing + when I called.' },
-          { kind: '?', ru: 'Шёл дождь, когда вы прилетели?', en: 'Was it raining when you arrived?', hint: 'Was it raining', note: 'Was + it + raining + when you arrived?' },
-          { kind: '+', ru: 'Я пил кофе, пока проверял почту.', en: 'I was drinking coffee while I was checking my email.', hint: 'проверять почту = check email', note: 'I was drinking ... while I was checking ...' },
-          { kind: '+', ru: 'Дети играли во дворе.', en: 'The kids were playing in the yard.', hint: 'во дворе = in the yard', note: 'The kids = they → were playing.' },
-          { kind: '-', ru: 'Она не смотрела на дорогу.', en: 'She was not looking at the road.', hint: 'дорога = the road', note: 'She was not looking at the road.' },
-          { kind: '?', ru: 'О чём вы говорили?', en: 'What were you talking about?', hint: 'What were you talking about', note: 'Предлог about ставится в конце вопроса.' },
-          { kind: '+', ru: 'Я думал о тебе.', en: 'I was thinking about you.', hint: 'думать о = think about', note: 'I was thinking about you.' }
-        ]
-      },
-      {
-        id: 'L15',
-        level: 'B1',
-        title: 'Урок 15. Условные предложения (1-й и 2-й типы: If ...)',
-        subtitle: 'Реальные условия в будущем (If + V1, will) и воображаемые ситуации (If + V2, would)',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Тип условия</th>
-                <th class="p-2">Часть с IF (без will/would!)</th>
-                <th class="p-2">Результат</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr>
-                <td class="p-2 font-semibold text-emerald-300">1. Реальное</td>
-                <td class="p-2 font-mono">If + <b>Present Simple (V1)</b></td>
-                <td class="p-2 font-mono"><b>will + V1</b></td>
-              </tr>
-              <tr>
-                <td class="p-2 font-semibold text-cyan-300">2. Воображаемое («бы»)</td>
-                <td class="p-2 font-mono">If + <b>Past Simple (V2 / were)</b></td>
-                <td class="p-2 font-mono"><b>would + V1</b></td>
-              </tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'If I have', ru: 'Если у меня будет' },
-          { en: 'If I had', ru: 'Если бы у меня было' },
-          { en: 'I will', ru: 'я сделаю (реально)' },
-          { en: 'I would', ru: 'я бы сделал (мечта)' },
-          { en: 'If I were you', ru: 'На твоём месте (Если бы я был тобой)' },
-          { en: 'unless', ru: 'если не' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Если у меня будет время, я позвоню тебе.', en: 'If I have time I will call you.', hint: 'После If ставим Present Simple (have), а не will!', note: 'В части с if будущее время заменяется на настоящее: If I have...' },
-          { kind: '+', ru: 'Если завтра пойдёт дождь, мы останемся дома.', en: 'If it rains tomorrow we will stay home.', hint: 'If it rains (с -s)', note: 'If it rains + we will stay home.' },
-          { kind: '+', ru: 'Я помогу тебе, если ты попросишь.', en: 'I will help you if you ask.', hint: 'попросить = ask', note: 'I will help you + if you ask.' },
-          { kind: '+', ru: 'Если мы поторопимся, мы успеем на поезд.', en: 'If we hurry we will catch the train.', hint: 'успеть на поезд = catch the train', note: 'If we hurry + we will catch the train.' },
-          { kind: '-', ru: 'Если он не придёт, мы начнём без него.', en: 'If he does not come we will start without him.', hint: 'без него = without him', note: 'If he does not come + we will start.' },
-          { kind: '?', ru: 'Что ты будешь делать, если рейс задержат?', en: 'What will you do if the flight is delayed?', hint: 'задержан = delayed', note: 'What will you do + if the flight is delayed?' },
-          { kind: '+', ru: 'Если бы у меня было больше времени, я бы путешествовал.', en: 'If I had more time I would travel.', hint: 'Воображаемое «бы» → If + V2, would + V1', note: 'Второй тип условных: If I had ... I would travel.' },
-          { kind: '+', ru: 'Если бы я жил в США, я бы говорил по-английски свободно.', en: 'If I lived in the US I would speak English fluently.', hint: 'If I lived ... I would speak', note: 'If + Past Simple (lived), результат с would.' },
-          { kind: '+', ru: 'На твоём месте я бы согласился.', en: 'If I were you I would agree.', hint: 'На твоём месте = If I were you', note: 'Устойчивая конструкция совета: If I were you, I would...' },
-          { kind: '+', ru: 'На твоём месте я бы купил этот билет.', en: 'If I were you I would buy this ticket.', hint: 'If I were you I would buy...', note: 'If I were you + I would buy this ticket.' },
-          { kind: '?', ru: 'Куда бы ты поехал, если бы у тебя был отпуск?', en: 'Where would you go if you had a vacation?', hint: 'Where would you go if you had...', note: 'Where + would + you + go + if + you + had?' },
-          { kind: '+', ru: 'Она бы помогла нам, если бы знала.', en: 'She would help us if she knew.', hint: 'know → knew', note: 'She would help us + if she knew.' },
-          { kind: '-', ru: 'Если бы я не работал завтра, мы бы пошли в парк.', en: 'If I did not work tomorrow we would go to the park.', hint: 'If I did not work ... we would go', note: 'Отрицание во 2-м типе: If I did not work...' },
-          { kind: '+', ru: 'Если ты нажмёшь эту кнопку, система запустится.', en: 'If you press this button the system will start.', hint: 'нажать кнопку = press this button', note: 'Реальное условие 1-го типа.' },
-          { kind: '+', ru: 'Мы опоздаем, если не вызовем такси.', en: 'We will be late if we do not call a taxi.', hint: 'We will be late...', note: 'We will be late + if we do not call a taxi.' },
-          { kind: '+', ru: 'Если бы у нас было больше денег, мы бы купили дом.', en: 'If we had more money we would buy a house.', hint: 'If we had ... we would buy', note: 'Воображаемая ситуация → had + would buy.' },
-          { kind: '?', ru: 'Ты бы переехал в другой город, если бы получил предложение?', en: 'Would you move to another city if you got an offer?', hint: 'получить предложение = get an offer (got)', note: 'Would you move + if you got an offer?' },
-          { kind: '+', ru: 'Я позвоню тебе, как только приеду.', en: 'I will call you as soon as I arrive.', hint: 'как только = as soon as', note: 'После as soon as тоже ставится Present Simple (arrive).' },
-          { kind: '+', ru: 'Если он позвонит, скажи ему, что я занят.', en: 'If he calls tell him I am busy.', hint: 'If he calls...', note: 'If he calls + tell him I am busy.' },
-          { kind: '-', ru: 'Я бы не покупал эту машину на твоём месте.', en: 'I would not buy this car if I were you.', hint: 'I would not buy...', note: 'I would not buy this car + if I were you.' },
-          { kind: '+', ru: 'Если погода будет хорошей, мы пойдём на пляж.', en: 'If the weather is good we will go to the beach.', hint: 'If the weather is good...', note: 'If the weather is good + we will go to the beach.' },
-          { kind: '+', ru: 'Было бы здорово, если бы ты пришёл.', en: 'It would be great if you came.', hint: 'Было бы здорово = It would be great', note: 'It would be great + if you came.' },
-          { kind: '?', ru: 'Что бы ты изменил, если бы мог?', en: 'What would you change if you could?', hint: 'can → could', note: 'What would you change + if you could?' },
-          { kind: '+', ru: 'Если ты будешь практиковаться каждый день, ты заговоришь свободно.', en: 'If you practice every day you will speak fluently.', hint: 'практиковаться = practice', note: 'If you practice every day + you will speak fluently.' }
-        ]
-      },
-      {
-        id: 'L16',
-        level: 'B1',
-        title: 'Урок 16. Американские фразовые глаголы в реальной речи',
-        subtitle: 'Топ-8 разговорных связок носителей США (figure out, look forward to, end up, catch up)',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Фразовый глагол</th>
-                <th class="p-2">Значение</th>
-                <th class="p-2">Пример</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr><td class="p-2 font-mono text-emerald-300"><b>figure out</b></td><td class="p-2">разобраться / понять</td><td class="p-2">We will figure it out.</td></tr>
-              <tr><td class="p-2 font-mono text-cyan-300"><b>look forward to</b></td><td class="p-2">с нетерпением ждать (+ V-ing)</td><td class="p-2">I look forward to seeing you.</td></tr>
-              <tr><td class="p-2 font-mono text-amber-300"><b>catch up / run out of</b></td><td class="p-2">поболтать / закончиться (о запасе)</td><td class="p-2">We ran out of coffee.</td></tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'figure out', ru: 'разобраться / понять' },
-          { en: 'look forward to', ru: 'с нетерпением ждать' },
-          { en: 'catch up', ru: 'поболтать / наверстать' },
-          { en: 'run out of', ru: 'закончиться (о кофе, времени)' },
-          { en: 'pick up', ru: 'забрать / подвезти' },
-          { en: 'give up', ru: 'сдаваться / бросать' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Мы разберёмся с этим вместе.', en: 'We will figure it out together.', hint: 'разобраться с этим = figure it out', note: 'Местоимение it ставится между figure и out.' },
-          { kind: '?', ru: 'Ты разобрался, как это работает?', en: 'Did you figure out how it works?', hint: 'Did you figure out...', note: 'Did you figure out + how it works?' },
-          { kind: '-', ru: 'Я не могу понять эту проблему.', en: 'I cannot figure out this problem.', hint: 'I cannot figure out...', note: 'I cannot figure out + this problem.' },
-          { kind: '+', ru: 'Я с нетерпением жду выходных.', en: 'I am looking forward to the weekend.', hint: 'look forward to', note: 'Очень популярная вежливая фраза в США.' },
-          { kind: '+', ru: 'Я с нетерпением жду встречи с тобой.', en: 'I look forward to seeing you.', hint: 'После look forward to глагол с -ing!', note: 'Здесь to — предлог, поэтому после него ставится V-ing (seeing).' },
-          { kind: '+', ru: 'Давай встретимся и поболтаем на этой неделе.', en: 'Let us catch up this week.', hint: 'Давай = Let us (Let’s)', note: 'Catch up — встретиться с другом и обсудить новости.' },
-          { kind: '+', ru: 'У нас закончился кофе.', en: 'We ran out of coffee.', hint: 'run → ran out of', note: 'Run out of = исчерпать запас чего-либо.' },
-          { kind: '+', ru: 'У меня заканчивается время.', en: 'I am running out of time.', hint: 'I am running out of time', note: 'I am running out of time.' },
-          { kind: '?', ru: 'Ты можешь забрать меня из аэропорта?', en: 'Can you pick me up from the airport?', hint: 'забрать меня = pick me up', note: 'Местоимение me ставится внутрь: pick me up.' },
-          { kind: '+', ru: 'Я заберу тебя в семь.', en: 'I will pick you up at seven.', hint: 'pick you up', note: 'I will pick you up at seven.' },
-          { kind: '-', ru: 'Никогда не сдавайся!', en: 'Never give up!', hint: 'сдаваться = give up', note: 'Never give up!' },
-          { kind: '+', ru: 'Он бросил курить в прошлом году.', en: 'He gave up smoking last year.', hint: 'give → gave up + V-ing', note: 'После give up глагол ставится с окончанием -ing.' },
-          { kind: '+', ru: 'В итоге мы остались дома.', en: 'We ended up staying home.', hint: 'в итоге оказаться = end up + V-ing', note: 'End up — популярный американский глагол для неожиданного итога.' },
-          { kind: '+', ru: 'Мы отложили встречу на понедельник.', en: 'We put off the meeting until Monday.', hint: 'откладывать = put off', note: 'Put в прошедшем времени не меняется: put off.' },
-          { kind: '?', ru: 'Ты можешь убавить звук?', en: 'Can you turn down the volume?', hint: 'убавить = turn down', note: 'Can you turn down the volume?' },
-          { kind: '+', ru: 'Включи свет, пожалуйста.', en: 'Turn on the light please.', hint: 'включить = turn on', note: 'Turn on / turn off — включить / выключить.' },
-          { kind: '+', ru: 'Я случайно наткнулся на старого друга.', en: 'I ran into an old friend.', hint: 'случайно встретить = run into (ran into)', note: 'I ran into an old friend.' },
-          { kind: '+', ru: 'Она всегда придумывает отличные идеи.', en: 'She always comes up with great ideas.', hint: 'придумать идею = come up with', note: 'She always comes up with great ideas.' },
-          { kind: '-', ru: 'Не подводи меня.', en: 'Do not let me down.', hint: 'подвести кого-то = let someone down', note: 'Do not let me down.' },
-          { kind: '+', ru: 'Я заполню эту форму онлайн.', en: 'I will fill out this form online.', hint: 'заполнить анкету/форму = fill out', note: 'В американском английском говорят fill out a form.' },
-          { kind: '?', ru: 'Как ты ладишь со своими коллегами?', en: 'How do you get along with your coworkers?', hint: 'ладить с кем-то = get along with', note: 'How do you get along with your coworkers?' },
-          { kind: '+', ru: 'Самолёт взлетел вовремя.', en: 'The plane took off on time.', hint: 'взлетать = take off (took off)', note: 'The plane took off on time.' },
-          { kind: '+', ru: 'Мы можем созвониться позже.', en: 'We can catch up later.', hint: 'catch up later', note: 'We can catch up later.' },
-          { kind: '+', ru: 'Я постараюсь выяснить все детали.', en: 'I will try to find out all the details.', hint: 'выяснить / узнать = find out', note: 'I will try to find out all the details.' }
-        ]
-      },
-      {
-        id: 'L17',
-        level: 'B1',
-        title: 'Урок 17. Живой американский сленг и разговорные выражения',
-        subtitle: 'Безопасные повседневные идиомы носителей США (no worries, I’m down, grab a bite, hang out)',
-        matrixHtml: `
-          <table class="w-full text-left text-[11px] sm:text-xs border-collapse">
-            <thead>
-              <tr class="bg-indigo-950/60 text-indigo-300 border-b border-slate-800">
-                <th class="p-2">Выражение США</th>
-                <th class="p-2">Реальный смысл</th>
-                <th class="p-2">Пример в диалоге</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/70 text-slate-200">
-              <tr><td class="p-2 font-mono text-emerald-300"><b>No worries / My bad</b></td><td class="p-2">Не переживай / Мой косяк (виноват)</td><td class="p-2">My bad, I am late! — No worries!</td></tr>
-              <tr><td class="p-2 font-mono text-cyan-300"><b>I’m down / Sounds good</b></td><td class="p-2">Я за (согласен) / Договорились</td><td class="p-2">Coffee? — I am down!</td></tr>
-              <tr><td class="p-2 font-mono text-amber-300"><b>Hang out / Grab a bite</b></td><td class="p-2">Потусить (пообщаться) / Перекусить</td><td class="p-2">Let us grab a bite after work.</td></tr>
-              <tr><td class="p-2 font-mono text-purple-300"><b>Piece of cake / No big deal</b></td><td class="p-2">Проще простого / Ничего страшного</td><td class="p-2">The test was a piece of cake.</td></tr>
-            </tbody>
-          </table>`,
-        vocabChips: [
-          { en: 'no worries', ru: 'не переживай / без проблем' },
-          { en: 'I am down', ru: 'я за / я согласен' },
-          { en: 'my bad', ru: 'моя ошибка / виноват' },
-          { en: 'hang out', ru: 'потусить / провести время' },
-          { en: 'grab a bite', ru: 'перекусить' },
-          { en: 'piece of cake', ru: 'проще простого' }
-        ],
-        drills: [
-          { kind: '+', ru: 'Не переживай, всё хорошо.', en: 'No worries everything is fine.', hint: 'не переживай = no worries', note: 'В США no worries заменяет формальное "you are welcome" или "it is okay".' },
-          { kind: '+', ru: 'Моя ошибка, я забыл позвонить.', en: 'My bad I forgot to call.', hint: 'моя ошибка / виноват = my bad', note: 'My bad — лёгкое разговорное извинение за мелкую оплошность.' },
-          { kind: '+', ru: 'Звучит отлично, я за!', en: 'Sounds good I am down.', hint: 'я за / согласен = I am down', note: 'Когда предлагают идею или встречу, американцы говорят: "I am down!"' },
-          { kind: '?', ru: 'Ты не против перекусить после работы?', en: 'Are you down to grab a bite after work?', hint: 'перекусить = grab a bite', note: 'Are you down to...? — Ты за то, чтобы...?' },
-          { kind: '+', ru: 'Давай перекусим перед фильмом.', en: 'Let us grab a bite before the movie.', hint: 'Давай = Let us', note: 'Grab a bite = быстро и непринуждённо поесть.' },
-          { kind: '+', ru: 'Мы часто проводим время вместе на выходных.', en: 'We often hang out together on weekends.', hint: 'проводить время / тусить = hang out', note: 'Hang out — самый частый глагол для дружеских встреч.' },
-          { kind: '?', ru: 'Хочешь погулять и пообщаться завтра?', en: 'Do you want to hang out tomorrow?', hint: 'hang out', note: 'Do you want to hang out tomorrow?' },
-          { kind: '+', ru: 'Этот тест был проще простого.', en: 'This test was a piece of cake.', hint: 'проще простого = a piece of cake', note: 'Идиома a piece of cake означает очень лёгкую задачу.' },
-          { kind: '+', ru: 'Не бери в голову, это пустяки.', en: 'No big deal.', hint: 'пустяки / ничего страшного = no big deal', note: 'No big deal = ничего страшного, не стоит волноваться.' },
-          { kind: '+', ru: 'Я понятия не имею, где он.', en: 'I have no idea where he is.', hint: 'понятия не имею = have no idea', note: 'В разговорном США вместо "I do not know" часто говорят "I have no idea".' },
-          { kind: '+', ru: 'По рукам, отличный план!', en: 'Sounds like a plan.', hint: 'отличный план / договорились = sounds like a plan', note: 'Sounds like a plan — стандартная реакция согласия.' },
-          { kind: '+', ru: 'Я очень устал и иду спать.', en: 'I am exhausted and I am going to hit the sack.', hint: 'идти спать = hit the sack', note: 'Hit the sack (или hit the hay) — разговорное «завалиться спать».' },
-          { kind: '+', ru: 'Держи меня в курсе.', en: 'Keep me posted.', hint: 'держать в курсе = keep me posted', note: 'Keep me posted — очень популярно и в жизни, и в переписке.' },
-          { kind: '+', ru: 'Я на мели до пятницы.', en: 'I am broke until Friday.', hint: 'без денег / на мели = broke', note: 'Broke (прилагательное) — временно без денег.' },
-          { kind: '+', ru: 'Этот новый телефон стоит целое состояние.', en: 'This new phone costs an arm and a leg.', hint: 'очень дорого = cost an arm and a leg', note: 'Идиома для чего-то неоправданно дорогого.' },
-          { kind: '+', ru: 'Ты шутишь!', en: 'You are kidding me.', hint: 'шутить / прикалываться = kid (kidding)', note: 'No way! You are kidding me! — Да ладно! Ты шутишь!' },
-          { kind: '-', ru: 'Не переживай из-за этого.', en: 'Do not sweat it.', hint: 'не парься / не переживай = do not sweat it', note: 'Do not sweat it — дружеское «не парься».' },
-          { kind: '+', ru: 'Я полностью согласен с тобой.', en: 'I am on the same page with you.', hint: 'на одной волне / согласен = on the same page', note: 'Be on the same page — понимать друг друга и разделять мнение.' },
-          { kind: '+', ru: 'Давай созвонимся на следующей неделе.', en: 'Let us touch base next week.', hint: 'связаться / списаться = touch base', note: 'Touch base — коротко выйти на связь и сверить планы.' },
-          { kind: '+', ru: 'Мне нужно немного отдохнуть и расслабиться.', en: 'I need to chill out for a bit.', hint: 'расслабиться = chill out', note: 'Chill out — остыть, расслабиться.' },
-          { kind: '+', ru: 'Это было потрясающе!', en: 'That was awesome.', hint: 'круто / потрясающе = awesome', note: 'Awesome — главное американское слово одобрения.' },
-          { kind: '?', ru: 'Как жизнь? Что нового?', en: 'What is up?', hint: 'Как дела / Что нового = What is up?', note: 'На вопрос "What is up?" обычно отвечают "Not much, just working!"' },
-          { kind: '+', ru: 'Да ладно, быть не может!', en: 'No way.', hint: 'Да ладно / Не может быть = No way', note: 'No way! — выражение искреннего удивления.' },
-          { kind: '+', ru: 'Пора закругляться на сегодня.', en: 'Let us call it a day.', hint: 'закругляться (с работой) = call it a day', note: 'Call it a day — закончить работу или занятие на сегодня.' }
-        ]
+        "en": "watch",
+        "ru": "вахта / смена"
       }
-    ];
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я работаю на палубе.",
+        "en": "I work on deck.",
+        "hint": "на палубе = on deck",
+        "note": "Устойчивое морское выражение: on deck."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты работаешь на палубе?",
+        "en": "Do you work on deck?",
+        "hint": "Вопрос начинается с Do",
+        "note": "Do + you + work on deck?"
+      },
+      {
+        "kind": "-",
+        "ru": "Я не работаю на мостике.",
+        "en": "I do not work on the bridge.",
+        "hint": "мостик = the bridge",
+        "note": "I do not work on the bridge."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы проверяем сеть каждый день.",
+        "en": "We check the net every day.",
+        "hint": "проверять = check",
+        "note": "We check the net every day."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты меня слышишь? (Принято?)",
+        "en": "Do you copy?",
+        "hint": "Do you copy?",
+        "note": "На флоте вместо hear часто говорят copy."
+      },
+      {
+        "kind": "-",
+        "ru": "Они не чистят трюм сегодня.",
+        "en": "They do not clean the hold today.",
+        "hint": "трюм = the hold",
+        "note": "They do not clean the hold today."
+      },
+      {
+        "kind": "+",
+        "ru": "Я тяну канат.",
+        "en": "I pull the rope.",
+        "hint": "pull the rope",
+        "note": "I pull the rope."
+      },
+      {
+        "kind": "?",
+        "ru": "Вы выбираете трал сейчас?",
+        "en": "Do you haul the trawl now?",
+        "hint": "haul the trawl",
+        "note": "Do you haul the trawl now?"
+      },
+      {
+        "kind": "-",
+        "ru": "Мы не работаем ночью без света.",
+        "en": "We do not work at night without light.",
+        "hint": "without light",
+        "note": "We do not work at night without light."
+      },
+      {
+        "kind": "+",
+        "ru": "Я понимаю эту команду.",
+        "en": "I understand this order.",
+        "hint": "order",
+        "note": "I understand this order."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты понимаешь задачу?",
+        "en": "Do you understand the task?",
+        "hint": "task",
+        "note": "Do you understand the task?"
+      },
+      {
+        "kind": "-",
+        "ru": "Я не знаю этот узел.",
+        "en": "I do not know this knot.",
+        "hint": "knot",
+        "note": "I do not know this knot."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы сортируем рыбу.",
+        "en": "We sort the fish.",
+        "hint": "sort",
+        "note": "We sort the fish."
+      },
+      {
+        "kind": "?",
+        "ru": "Вы храните рыбу в трюме?",
+        "en": "Do you keep fish in the hold?",
+        "hint": "keep fish",
+        "note": "Do you keep fish in the hold?"
+      },
+      {
+        "kind": "-",
+        "ru": "Я не трогаю лебёдку.",
+        "en": "I do not touch the winch.",
+        "hint": "winch",
+        "note": "I do not touch the winch."
+      },
+      {
+        "kind": "+",
+        "ru": "Я помогаю экипажу.",
+        "en": "I help the crew.",
+        "hint": "crew",
+        "note": "I help the crew."
+      },
+      {
+        "kind": "?",
+        "ru": "Где ты спишь?",
+        "en": "Where do you sleep?",
+        "hint": "Where",
+        "note": "Where do you sleep?"
+      },
+      {
+        "kind": "+",
+        "ru": "Мы едим на камбузе.",
+        "en": "We eat in the galley.",
+        "hint": "in the galley",
+        "note": "In the galley - на камбузе."
+      },
+      {
+        "kind": "-",
+        "ru": "Они не говорят по-русски.",
+        "en": "They do not speak Russian.",
+        "hint": "Russian",
+        "note": "They do not speak Russian."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда ты начинаешь вахту?",
+        "en": "When do you start your watch?",
+        "hint": "watch",
+        "note": "When do you start your watch?"
+      }
+    ]
+  },
+  {
+    "id": "L2",
+    "level": "A0",
+    "title": "Урок 2. Места на судне и глагол to be (am / is / are)",
+    "subtitle": "Ориентируемся на борту: bow, stern, port, starboard, cabin, galley, hold",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Стороны</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Are</b> you ready?</td><td class='p-2 font-mono text-emerald-300'>I <b>am</b> / He <b>is</b> / We <b>are</b></td><td class='p-2 font-mono text-amber-300'>bow / stern / port / starboard</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "bow",
+        "ru": "нос судна"
+      },
+      {
+        "en": "stern",
+        "ru": "корма"
+      },
+      {
+        "en": "port side",
+        "ru": "левый борт"
+      },
+      {
+        "en": "starboard",
+        "ru": "правый борт"
+      },
+      {
+        "en": "galley",
+        "ru": "камбуз"
+      },
+      {
+        "en": "cabin",
+        "ru": "каюта"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я готов к вахте.",
+        "en": "I am ready for watch.",
+        "hint": "ready for watch",
+        "note": "I am ready for watch."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты готов?",
+        "en": "Are you ready?",
+        "hint": "Are you ready?",
+        "note": "Are you ready?"
+      },
+      {
+        "kind": "-",
+        "ru": "Палуба не чистая.",
+        "en": "The deck is not clean.",
+        "hint": "not clean",
+        "note": "The deck is not clean."
+      },
+      {
+        "kind": "+",
+        "ru": "Он на корме.",
+        "en": "He is on the stern.",
+        "hint": "on the stern",
+        "note": "He is on the stern."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы на носу судна.",
+        "en": "We are on the bow.",
+        "hint": "on the bow",
+        "note": "We are on the bow."
+      },
+      {
+        "kind": "?",
+        "ru": "Где капитан?",
+        "en": "Where is the captain?",
+        "hint": "Where is",
+        "note": "Where is the captain?"
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан на мостике.",
+        "en": "The captain is on the bridge.",
+        "hint": "on the bridge",
+        "note": "The captain is on the bridge."
+      },
+      {
+        "kind": "-",
+        "ru": "Лебёдка не сломана.",
+        "en": "The winch is not broken.",
+        "hint": "not broken",
+        "note": "The winch is not broken."
+      },
+      {
+        "kind": "+",
+        "ru": "Сеть на правом борту.",
+        "en": "The net is on the starboard side.",
+        "hint": "starboard side",
+        "note": "Starboard = правый борт."
+      },
+      {
+        "kind": "+",
+        "ru": "Причал по левому борту.",
+        "en": "The dock is on the port side.",
+        "hint": "port side",
+        "note": "Port side = левый борт."
+      },
+      {
+        "kind": "?",
+        "ru": "Кофе готов на камбузе?",
+        "en": "Is coffee ready in the galley?",
+        "hint": "in the galley",
+        "note": "Is coffee ready in the galley?"
+      },
+      {
+        "kind": "+",
+        "ru": "Моя каюта рядом.",
+        "en": "My cabin is close.",
+        "hint": "cabin",
+        "note": "My cabin is close."
+      },
+      {
+        "kind": "-",
+        "ru": "Трюм не пустой.",
+        "en": "The hold is not empty.",
+        "hint": "not empty",
+        "note": "The hold is not empty."
+      },
+      {
+        "kind": "+",
+        "ru": "Море спокойное сегодня.",
+        "en": "The sea is calm today.",
+        "hint": "calm",
+        "note": "The sea is calm today."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты на смене сейчас?",
+        "en": "Are you on duty now?",
+        "hint": "on duty",
+        "note": "Are you on duty now?"
+      },
+      {
+        "kind": "+",
+        "ru": "Погода плохая.",
+        "en": "The weather is bad.",
+        "hint": "bad weather",
+        "note": "The weather is bad."
+      },
+      {
+        "kind": "-",
+        "ru": "Канат не закреплён.",
+        "en": "The line is not secure.",
+        "hint": "not secure",
+        "note": "The line is not secure."
+      },
+      {
+        "kind": "+",
+        "ru": "Спасательные жилеты здесь.",
+        "en": "The lifejackets are here.",
+        "hint": "lifejackets",
+        "note": "The lifejackets are here."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты устал?",
+        "en": "Are you tired?",
+        "hint": "tired",
+        "note": "Are you tired?"
+      },
+      {
+        "kind": "+",
+        "ru": "Всё чисто (безопасно).",
+        "en": "All clear.",
+        "hint": "All clear",
+        "note": "All clear - всё чисто."
+      }
+    ]
+  },
+  {
+    "id": "L3",
+    "level": "A0",
+    "title": "Урок 3. Капитан и боцман (he / she / it + s) и инструмент (have / has)",
+    "subtitle": "Говорим о действиях капитана, боцмана, механика и о наличии снаряжения",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Does</b> he/she + V1?</td><td class='p-2 font-mono text-emerald-300'>He/She + <b>V1+s</b> (<b>has</b>)</td><td class='p-2 font-mono text-rose-300'>He/She <b>doesn't</b> + V1</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "bosun",
+        "ru": "боцман"
+      },
+      {
+        "en": "engineer",
+        "ru": "механик"
+      },
+      {
+        "en": "gloves",
+        "ru": "перчатки"
+      },
+      {
+        "en": "boots",
+        "ru": "сапоги"
+      },
+      {
+        "en": "helmet",
+        "ru": "каска"
+      },
+      {
+        "en": "radio",
+        "ru": "рация"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "У меня есть перчатки.",
+        "en": "I have gloves.",
+        "hint": "gloves",
+        "note": "I have gloves."
+      },
+      {
+        "kind": "?",
+        "ru": "У тебя есть каска?",
+        "en": "Do you have a helmet?",
+        "hint": "helmet",
+        "note": "Do you have a helmet?"
+      },
+      {
+        "kind": "-",
+        "ru": "У меня нет рации.",
+        "en": "I do not have a radio.",
+        "hint": "radio",
+        "note": "I do not have a radio."
+      },
+      {
+        "kind": "+",
+        "ru": "У боцмана есть ключи.",
+        "en": "The bosun has the keys.",
+        "hint": "has",
+        "note": "Для he/she используем has."
+      },
+      {
+        "kind": "+",
+        "ru": "Механик проверяет двигатель.",
+        "en": "The engineer checks the engine.",
+        "hint": "checks",
+        "note": "The engineer checks the engine."
+      },
+      {
+        "kind": "?",
+        "ru": "Он проверяет лебёдку?",
+        "en": "Does he check the winch?",
+        "hint": "Does he check",
+        "note": "Does he check the winch?"
+      },
+      {
+        "kind": "-",
+        "ru": "Он не работает на камбузе.",
+        "en": "He does not work in the galley.",
+        "hint": "does not work",
+        "note": "He does not work in the galley."
+      },
+      {
+        "kind": "+",
+        "ru": "Повар готовит ужин.",
+        "en": "The cook prepares dinner.",
+        "hint": "prepares",
+        "note": "The cook prepares dinner."
+      },
+      {
+        "kind": "?",
+        "ru": "У него есть спасательный жилет?",
+        "en": "Does he have a lifejacket?",
+        "hint": "Does he have",
+        "note": "Does he have a lifejacket?"
+      },
+      {
+        "kind": "+",
+        "ru": "Капитан зовёт тебя.",
+        "en": "The captain calls you.",
+        "hint": "calls",
+        "note": "The captain calls you."
+      },
+      {
+        "kind": "-",
+        "ru": "Эта рация не работает.",
+        "en": "This radio does not work.",
+        "hint": "does not work",
+        "note": "This radio does not work."
+      },
+      {
+        "kind": "+",
+        "ru": "У нас есть хороший улов.",
+        "en": "We have a good catch.",
+        "hint": "catch",
+        "note": "We have a good catch."
+      },
+      {
+        "kind": "?",
+        "ru": "Где лебёдка?",
+        "en": "Where is the winch?",
+        "hint": "Where is",
+        "note": "Where is the winch?"
+      },
+      {
+        "kind": "+",
+        "ru": "Она стоит на корме.",
+        "en": "It is on the stern.",
+        "hint": "on the stern",
+        "note": "It is on the stern."
+      },
+      {
+        "kind": "-",
+        "ru": "У нас нет времени.",
+        "en": "We do not have time.",
+        "hint": "do not have",
+        "note": "We do not have time."
+      },
+      {
+        "kind": "+",
+        "ru": "У него есть новые сапоги.",
+        "en": "He has new boots.",
+        "hint": "boots",
+        "note": "He has new boots."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда приходит лодка?",
+        "en": "When does the boat arrive?",
+        "hint": "arrive",
+        "note": "When does the boat arrive?"
+      },
+      {
+        "kind": "+",
+        "ru": "Корабль идёт в порт.",
+        "en": "The ship goes to port.",
+        "hint": "goes",
+        "note": "The ship goes to port."
+      },
+      {
+        "kind": "-",
+        "ru": "Он не понимает.",
+        "en": "He does not understand.",
+        "hint": "does not understand",
+        "note": "He does not understand."
+      },
+      {
+        "kind": "?",
+        "ru": "У тебя есть нож?",
+        "en": "Do you have a knife?",
+        "hint": "knife",
+        "note": "Do you have a knife?"
+      }
+    ]
+  },
+  {
+    "id": "L4",
+    "level": "A1",
+    "title": "Урок 4. Приказы и безопасность (need to / have to / can / must)",
+    "subtitle": "Чёткие инструкции на палубе: что нужно сделать прямо сейчас",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Связка</th><th class='p-2'>Смысл</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-emerald-300'><b>need to / have to</b></td><td class='p-2'>нужно / обязан</td><td class='p-2'>We need to haul the net.</td></tr><tr><td class='p-2 font-mono text-amber-300'><b>must</b></td><td class='p-2'>строго (ТБ)</td><td class='p-2'>You must wear a lifejacket.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "stand by",
+        "ru": "быть наготове"
+      },
+      {
+        "en": "watch out",
+        "ru": "осторожно"
+      },
+      {
+        "en": "secure",
+        "ru": "закрепить"
+      },
+      {
+        "en": "lifejacket",
+        "ru": "спасательный жилет"
+      },
+      {
+        "en": "hold on",
+        "ru": "держись"
+      },
+      {
+        "en": "clear the deck",
+        "ru": "освободить палубу"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Ты должен носить спасательный жилет.",
+        "en": "You must wear a lifejacket.",
+        "hint": "wear a lifejacket",
+        "note": "После must частица to не ставится."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты можешь подержать этот канат?",
+        "en": "Can you hold this line?",
+        "hint": "hold this line",
+        "note": "Can you hold this line?"
+      },
+      {
+        "kind": "+",
+        "ru": "Нам нужно освободить палубу.",
+        "en": "We need to clear the deck.",
+        "hint": "clear the deck",
+        "note": "We need to clear the deck."
+      },
+      {
+        "kind": "+",
+        "ru": "Мне нужно закрепить швартов.",
+        "en": "I have to secure the mooring line.",
+        "hint": "mooring line",
+        "note": "I have to secure the mooring line."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не могу открыть этот люк.",
+        "en": "I cannot open this hatch.",
+        "hint": "hatch",
+        "note": "I cannot open this hatch."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты можешь помочь мне здесь?",
+        "en": "Can you help me here?",
+        "hint": "help me",
+        "note": "Can you help me here?"
+      },
+      {
+        "kind": "+",
+        "ru": "Тебе нужно быть осторожным.",
+        "en": "You need to be careful.",
+        "hint": "be careful",
+        "note": "You need to be careful."
+      },
+      {
+        "kind": "-",
+        "ru": "Ты не должен стоять здесь.",
+        "en": "You must not stand here.",
+        "hint": "must not stand",
+        "note": "You must not stand here."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы можем начать прямо сейчас.",
+        "en": "We can start right now.",
+        "hint": "right now",
+        "note": "We can start right now."
+      },
+      {
+        "kind": "?",
+        "ru": "Могу я повторить вопрос?",
+        "en": "Can I repeat the question?",
+        "hint": "repeat",
+        "note": "Can I repeat the question?"
+      },
+      {
+        "kind": "+",
+        "ru": "Будь наготове у лебёдки.",
+        "en": "Stand by at the winch.",
+        "hint": "stand by",
+        "note": "Stand by at the winch."
+      },
+      {
+        "kind": "+",
+        "ru": "Берегись!",
+        "en": "Watch out!",
+        "hint": "Watch out!",
+        "note": "Короткое предупреждение."
+      },
+      {
+        "kind": "-",
+        "ru": "Мы не можем ждать.",
+        "en": "We cannot wait.",
+        "hint": "cannot wait",
+        "note": "We cannot wait."
+      },
+      {
+        "kind": "+",
+        "ru": "Мне нужно помыть руки.",
+        "en": "I need to wash my hands.",
+        "hint": "wash hands",
+        "note": "I need to wash my hands."
+      },
+      {
+        "kind": "?",
+        "ru": "Можешь говорить медленнее?",
+        "en": "Can you speak slower?",
+        "hint": "slower",
+        "note": "Can you speak slower?"
+      },
+      {
+        "kind": "+",
+        "ru": "Мы должны проверить ящики.",
+        "en": "We must check the boxes.",
+        "hint": "boxes",
+        "note": "We must check the boxes."
+      },
+      {
+        "kind": "+",
+        "ru": "Тебе нужно спуститься в трюм.",
+        "en": "You need to go down to the hold.",
+        "hint": "go down",
+        "note": "You need to go down to the hold."
+      },
+      {
+        "kind": "-",
+        "ru": "Не трогай этот трос.",
+        "en": "Do not touch this cable.",
+        "hint": "cable",
+        "note": "Do not touch this cable."
+      },
+      {
+        "kind": "?",
+        "ru": "Тебе нужно идти на камбуз?",
+        "en": "Do you need to go to the galley?",
+        "hint": "galley",
+        "note": "Do you need to go to the galley?"
+      },
+      {
+        "kind": "+",
+        "ru": "Держись крепко!",
+        "en": "Hold on tight!",
+        "hint": "Hold on tight",
+        "note": "Важно при качке."
+      }
+    ]
+  },
+  {
+    "id": "L5",
+    "level": "A1",
+    "title": "Урок 5. Промысел и переработка рыбы (gut / sort / freeze / pack)",
+    "subtitle": "Работа на рыбной палубе и в цеху: действия прямо сейчас",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Действие</th><th class='p-2'>Формула</th><th class='p-2'>Пример</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>Сейчас</td><td class='p-2 font-mono text-cyan-300'><b>am / is / are + V+ing</b></td><td class='p-2 font-mono text-emerald-300'>I am sorting the fish.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "gut and sort",
+        "ru": "потрошить и сортировать"
+      },
+      {
+        "en": "freeze",
+        "ru": "замораживать"
+      },
+      {
+        "en": "pack",
+        "ru": "упаковывать"
+      },
+      {
+        "en": "catch",
+        "ru": "улов"
+      },
+      {
+        "en": "conveyor",
+        "ru": "конвейер"
+      },
+      {
+        "en": "fish hold",
+        "ru": "рыбный трюм"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я сейчас сортирую рыбу.",
+        "en": "I am sorting the fish now.",
+        "hint": "sorting",
+        "note": "I am sorting the fish now."
+      },
+      {
+        "kind": "?",
+        "ru": "Что ты сейчас делаешь?",
+        "en": "What are you doing now?",
+        "hint": "doing now",
+        "note": "What are you doing now?"
+      },
+      {
+        "kind": "+",
+        "ru": "Мы выбираем сеть.",
+        "en": "We are hauling the net.",
+        "hint": "hauling",
+        "note": "We are hauling the net."
+      },
+      {
+        "kind": "+",
+        "ru": "Они пакуют коробки.",
+        "en": "They are packing the boxes.",
+        "hint": "packing",
+        "note": "They are packing the boxes."
+      },
+      {
+        "kind": "-",
+        "ru": "Морозильная камера не работает.",
+        "en": "The freezer is not working.",
+        "hint": "freezer",
+        "note": "The freezer is not working."
+      },
+      {
+        "kind": "+",
+        "ru": "Я несу лёд в трюм.",
+        "en": "I am bringing ice to the hold.",
+        "hint": "ice",
+        "note": "I am bringing ice to the hold."
+      },
+      {
+        "kind": "?",
+        "ru": "Куда ты несёшь эту рыбу?",
+        "en": "Where are you taking this fish?",
+        "hint": "taking",
+        "note": "Where are you taking this fish?"
+      },
+      {
+        "kind": "+",
+        "ru": "Мы моем конвейер.",
+        "en": "We are washing the conveyor.",
+        "hint": "conveyor",
+        "note": "We are washing the conveyor."
+      },
+      {
+        "kind": "+",
+        "ru": "Они поднимают трал.",
+        "en": "They are lifting the trawl.",
+        "hint": "lifting",
+        "note": "They are lifting the trawl."
+      },
+      {
+        "kind": "-",
+        "ru": "Я сейчас не сплю.",
+        "en": "I am not sleeping now.",
+        "hint": "not sleeping",
+        "note": "I am not sleeping now."
+      },
+      {
+        "kind": "+",
+        "ru": "Смена начинается сейчас.",
+        "en": "The shift is starting now.",
+        "hint": "shift",
+        "note": "The shift is starting now."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты ждёшь боцмана?",
+        "en": "Are you waiting for the bosun?",
+        "hint": "bosun",
+        "note": "Are you waiting for the bosun?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я надеваю сапоги.",
+        "en": "I am putting on my boots.",
+        "hint": "putting on",
+        "note": "I am putting on my boots."
+      },
+      {
+        "kind": "+",
+        "ru": "Море штормит.",
+        "en": "The sea is getting rough.",
+        "hint": "rough",
+        "note": "The sea is getting rough."
+      },
+      {
+        "kind": "-",
+        "ru": "Сейчас дождь не идёт.",
+        "en": "It is not raining now.",
+        "hint": "not raining",
+        "note": "It is not raining now."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы спускаем шлюпку.",
+        "en": "We are lowering the boat.",
+        "hint": "lowering",
+        "note": "We are lowering the boat."
+      },
+      {
+        "kind": "?",
+        "ru": "Сколько рыбы в трюме?",
+        "en": "How much fish is in the hold?",
+        "hint": "How much fish",
+        "note": "How much fish is in the hold?"
+      },
+      {
+        "kind": "+",
+        "ru": "Ветер усиливается.",
+        "en": "The wind is getting stronger.",
+        "hint": "wind",
+        "note": "The wind is getting stronger."
+      },
+      {
+        "kind": "+",
+        "ru": "Я иду на палубу.",
+        "en": "I am going on deck.",
+        "hint": "on deck",
+        "note": "I am going on deck."
+      },
+      {
+        "kind": "?",
+        "ru": "Механик чинит насос?",
+        "en": "Is the engineer fixing the pump?",
+        "hint": "pump",
+        "note": "Is the engineer fixing the pump?"
+      }
+    ]
+  },
+  {
+    "id": "L6",
+    "level": "A2",
+    "title": "Урок 6. Прошедшая вахта и отчёт капитану (Past Simple)",
+    "subtitle": "Рассказываем, что сделали за смену: checked, cleaned, hauled, fixed, saw",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос (?)</th><th class='p-2'>Утверждение (+)</th><th class='p-2'>Отрицание (-)</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-cyan-300'><b>Did</b> you check?</td><td class='p-2 font-mono text-emerald-300'>I <b>checked / saw / fixed</b></td><td class='p-2 font-mono text-rose-300'>I <b>didn't</b> check</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "checked",
+        "ru": "проверил"
+      },
+      {
+        "en": "cleaned",
+        "ru": "почистил"
+      },
+      {
+        "en": "fixed",
+        "ru": "починил"
+      },
+      {
+        "en": "caught",
+        "ru": "поймали"
+      },
+      {
+        "en": "yesterday",
+        "ru": "вчера"
+      },
+      {
+        "en": "last watch",
+        "ru": "прошлая вахта"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я проверил все канаты.",
+        "en": "I checked all lines.",
+        "hint": "checked",
+        "note": "I checked all lines."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты проверил лебёдку?",
+        "en": "Did you check the winch?",
+        "hint": "Did you check",
+        "note": "Did you check the winch?"
+      },
+      {
+        "kind": "-",
+        "ru": "Я не видел проблему.",
+        "en": "I did not see the problem.",
+        "hint": "did not see",
+        "note": "I did not see the problem."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы поймали много рыбы вчера.",
+        "en": "We caught a lot of fish yesterday.",
+        "hint": "caught",
+        "note": "catch -> caught."
+      },
+      {
+        "kind": "+",
+        "ru": "Я почистил палубу.",
+        "en": "I cleaned the deck.",
+        "hint": "cleaned",
+        "note": "I cleaned the deck."
+      },
+      {
+        "kind": "+",
+        "ru": "Механик починил двигатель.",
+        "en": "The engineer fixed the engine.",
+        "hint": "fixed",
+        "note": "The engineer fixed the engine."
+      },
+      {
+        "kind": "?",
+        "ru": "Вы закончили сортировку?",
+        "en": "Did you finish sorting?",
+        "hint": "finish sorting",
+        "note": "Did you finish sorting?"
+      },
+      {
+        "kind": "-",
+        "ru": "Мы не закончили работу.",
+        "en": "We did not finish the job.",
+        "hint": "did not finish",
+        "note": "We did not finish the job."
+      },
+      {
+        "kind": "+",
+        "ru": "Вахта была тяжёлой.",
+        "en": "The watch was hard.",
+        "hint": "was hard",
+        "note": "The watch was hard."
+      },
+      {
+        "kind": "?",
+        "ru": "Где ты был вчера вечером?",
+        "en": "Where were you last night?",
+        "hint": "last night",
+        "note": "Where were you last night?"
+      },
+      {
+        "kind": "+",
+        "ru": "Волны были большими.",
+        "en": "The waves were big.",
+        "hint": "waves",
+        "note": "The waves were big."
+      },
+      {
+        "kind": "+",
+        "ru": "Я спал хорошо.",
+        "en": "I slept well.",
+        "hint": "slept",
+        "note": "sleep -> slept."
+      },
+      {
+        "kind": "-",
+        "ru": "Никто не пострадал.",
+        "en": "Nobody was hurt.",
+        "hint": "was hurt",
+        "note": "Nobody was hurt."
+      },
+      {
+        "kind": "+",
+        "ru": "Мы вернулись в порт.",
+        "en": "We came back to port.",
+        "hint": "came back",
+        "note": "We came back to port."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда вы бросили якорь?",
+        "en": "When did you drop the anchor?",
+        "hint": "anchor",
+        "note": "When did you drop the anchor?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я закрыл дверь трюма.",
+        "en": "I closed the hold door.",
+        "hint": "closed",
+        "note": "I closed the hold door."
+      },
+      {
+        "kind": "+",
+        "ru": "Он помог мне с ящиками.",
+        "en": "He helped me with the boxes.",
+        "hint": "helped",
+        "note": "He helped me with the boxes."
+      },
+      {
+        "kind": "-",
+        "ru": "Мы не потеряли сеть.",
+        "en": "We did not lose the net.",
+        "hint": "lose",
+        "note": "We did not lose the net."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты сообщил капитану?",
+        "en": "Did you tell the captain?",
+        "hint": "tell",
+        "note": "Did you tell the captain?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я сказал боцману.",
+        "en": "I told the bosun.",
+        "hint": "told",
+        "note": "I told the bosun."
+      }
+    ]
+  },
+  {
+    "id": "L7",
+    "level": "A2",
+    "title": "Урок 7. Радиообмен VHF и тревоги (Copy that / Man Overboard)",
+    "subtitle": "Критически важные фразы безопасности на море и общение по рации",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-rose-950/60 text-rose-300 border-b border-slate-800'><th class='p-2'>Фраза VHF</th><th class='p-2'>Значение</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2 font-mono text-emerald-300'><b>Copy that / Roger</b></td><td class='p-2'>Принято / Понял</td></tr><tr><td class='p-2 font-mono text-amber-300'><b>Say again / Over</b></td><td class='p-2'>Повторите / Приём</td></tr><tr><td class='p-2 font-mono text-rose-300'><b>Man overboard!</b></td><td class='p-2'>Человек за бортом!</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "copy that",
+        "ru": "принято"
+      },
+      {
+        "en": "say again",
+        "ru": "повторите"
+      },
+      {
+        "en": "man overboard",
+        "ru": "человек за бортом"
+      },
+      {
+        "en": "muster station",
+        "ru": "место сбора"
+      },
+      {
+        "en": "emergency",
+        "ru": "авария / тревога"
+      },
+      {
+        "en": "fire",
+        "ru": "пожар"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Принято, я иду.",
+        "en": "Copy that I am coming.",
+        "hint": "Copy that",
+        "note": "Стандартный ответ по рации."
+      },
+      {
+        "kind": "+",
+        "ru": "Повторите, пожалуйста.",
+        "en": "Say again please.",
+        "hint": "Say again",
+        "note": "По радиосвязи принято говорить Say again."
+      },
+      {
+        "kind": "+",
+        "ru": "Человек за бортом по правому борту!",
+        "en": "Man overboard on starboard side!",
+        "hint": "Man overboard",
+        "note": "Главная команда спасения."
+      },
+      {
+        "kind": "+",
+        "ru": "Все на палубу (аврал)!",
+        "en": "All hands on deck!",
+        "hint": "All hands on deck",
+        "note": "Общий сбор команды на палубе."
+      },
+      {
+        "kind": "+",
+        "ru": "Идите к месту сбора.",
+        "en": "Go to the muster station.",
+        "hint": "muster station",
+        "note": "Go to the muster station."
+      },
+      {
+        "kind": "+",
+        "ru": "Пожар в машинном отделении!",
+        "en": "Fire in the engine room!",
+        "hint": "engine room",
+        "note": "Fire in the engine room!"
+      },
+      {
+        "kind": "+",
+        "ru": "Нужна помощь немедленно.",
+        "en": "We need help now.",
+        "hint": "need help now",
+        "note": "We need help now."
+      },
+      {
+        "kind": "+",
+        "ru": "Наденьте спасательный костюм.",
+        "en": "Put on your survival suit.",
+        "hint": "survival suit",
+        "note": "Put on your survival suit."
+      },
+      {
+        "kind": "?",
+        "ru": "Ты в порядке?",
+        "en": "Are you okay?",
+        "hint": "Are you okay?",
+        "note": "Are you okay?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я в порядке.",
+        "en": "I am okay.",
+        "hint": "I am okay",
+        "note": "I am okay."
+      },
+      {
+        "kind": "+",
+        "ru": "Отпусти канат!",
+        "en": "Let go of the line!",
+        "hint": "Let go",
+        "note": "Let go of the line!"
+      },
+      {
+        "kind": "+",
+        "ru": "Остановите лебёдку!",
+        "en": "Stop the winch!",
+        "hint": "Stop the winch",
+        "note": "Stop the winch!"
+      },
+      {
+        "kind": "+",
+        "ru": "Выключите двигатель.",
+        "en": "Turn off the engine.",
+        "hint": "Turn off",
+        "note": "Turn off the engine."
+      },
+      {
+        "kind": "+",
+        "ru": "Осторожно, скользкая палуба.",
+        "en": "Careful slippery deck.",
+        "hint": "slippery",
+        "note": "Careful, slippery deck."
+      },
+      {
+        "kind": "+",
+        "ru": "Я слышу вас громко и чётко.",
+        "en": "I hear you loud and clear.",
+        "hint": "loud and clear",
+        "note": "Проверка связи."
+      },
+      {
+        "kind": "-",
+        "ru": "Не бегите по палубе.",
+        "en": "Do not run on deck.",
+        "hint": "do not run",
+        "note": "Do not run on deck."
+      },
+      {
+        "kind": "+",
+        "ru": "Закройте водонепроницаемую дверь.",
+        "en": "Close the watertight door.",
+        "hint": "watertight door",
+        "note": "Close the watertight door."
+      },
+      {
+        "kind": "+",
+        "ru": "Возьмите аптечку.",
+        "en": "Bring the first aid kit.",
+        "hint": "first aid kit",
+        "note": "Bring the first aid kit."
+      },
+      {
+        "kind": "+",
+        "ru": "Проверка связи.",
+        "en": "Radio check.",
+        "hint": "Radio check",
+        "note": "Radio check."
+      },
+      {
+        "kind": "+",
+        "ru": "Конец связи.",
+        "en": "Out.",
+        "hint": "Out",
+        "note": "Out = конец связи."
+      }
+    ]
+  },
+  {
+    "id": "L8",
+    "level": "B1",
+    "title": "Урок 8. Собеседование в крюинг и к капитану",
+    "subtitle": "Рассказываем о себе, выносливости, готовности к рейсам и опыте работы",
+    "matrixHtml": "<table class='w-full text-left text-[11px] sm:text-xs border-collapse'><thead><tr class='bg-sky-950/60 text-sky-300 border-b border-slate-800'><th class='p-2'>Вопрос</th><th class='p-2'>Ответ матроса</th></tr></thead><tbody class='divide-y divide-slate-800/70 text-slate-200'><tr><td class='p-2'>Ready for hard work?</td><td class='p-2 font-mono text-emerald-300'>Yes, I am strong and ready.</td></tr><tr><td class='p-2'>Sea experience?</td><td class='p-2 font-mono text-emerald-300'>I learn fast and work hard.</td></tr></tbody></table>",
+    "vocabChips": [
+      {
+        "en": "hard worker",
+        "ru": "трудолюбивый"
+      },
+      {
+        "en": "fast learner",
+        "ru": "быстро учусь"
+      },
+      {
+        "en": "contract",
+        "ru": "контракт"
+      },
+      {
+        "en": "documents",
+        "ru": "документы"
+      },
+      {
+        "en": "ready to join",
+        "ru": "готов выйти на рейс"
+      },
+      {
+        "en": "team player",
+        "ru": "командный игрок"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "+",
+        "ru": "Я трудолюбивый человек.",
+        "en": "I am a hard worker.",
+        "hint": "hard worker",
+        "note": "I am a hard worker."
+      },
+      {
+        "kind": "+",
+        "ru": "Я быстро учусь.",
+        "en": "I am a fast learner.",
+        "hint": "fast learner",
+        "note": "I am a fast learner."
+      },
+      {
+        "kind": "+",
+        "ru": "Я готов к тяжёлой работе.",
+        "en": "I am ready for hard work.",
+        "hint": "hard work",
+        "note": "I am ready for hard work."
+      },
+      {
+        "kind": "+",
+        "ru": "Я хорошо работаю в команде.",
+        "en": "I am a good team player.",
+        "hint": "team player",
+        "note": "I am a good team player."
+      },
+      {
+        "kind": "+",
+        "ru": "У меня есть все документы.",
+        "en": "I have all my documents.",
+        "hint": "documents",
+        "note": "I have all my documents."
+      },
+      {
+        "kind": "+",
+        "ru": "Я готов выйти в рейс скоро.",
+        "en": "I am ready to join soon.",
+        "hint": "ready to join",
+        "note": "Ready to join = готов сесть на судно."
+      },
+      {
+        "kind": "?",
+        "ru": "Какая продолжительность контракта?",
+        "en": "How long is the contract?",
+        "hint": "contract",
+        "note": "How long is the contract?"
+      },
+      {
+        "kind": "?",
+        "ru": "Какая зарплата в месяц?",
+        "en": "What is the monthly salary?",
+        "hint": "salary",
+        "note": "What is the monthly salary?"
+      },
+      {
+        "kind": "+",
+        "ru": "Я не боюсь холодной погоды.",
+        "en": "I am not afraid of cold weather.",
+        "hint": "afraid of",
+        "note": "I am not afraid of cold weather."
+      },
+      {
+        "kind": "+",
+        "ru": "Я соблюдаю правила безопасности.",
+        "en": "I follow all safety rules.",
+        "hint": "safety rules",
+        "note": "I follow all safety rules."
+      },
+      {
+        "kind": "-",
+        "ru": "У меня нет морской болезни.",
+        "en": "I do not get seasick.",
+        "hint": "seasick",
+        "note": "I do not get seasick."
+      },
+      {
+        "kind": "+",
+        "ru": "Я могу работать в ночные смены.",
+        "en": "I can work night shifts.",
+        "hint": "night shifts",
+        "note": "I can work night shifts."
+      },
+      {
+        "kind": "+",
+        "ru": "У меня хорошее здоровье.",
+        "en": "I am in good health.",
+        "hint": "good health",
+        "note": "I am in good health."
+      },
+      {
+        "kind": "?",
+        "ru": "Где находится порт?",
+        "en": "Where is the port?",
+        "hint": "port",
+        "note": "Where is the port?"
+      },
+      {
+        "kind": "+",
+        "ru": "Спасибо за возможность.",
+        "en": "Thank you for the opportunity.",
+        "hint": "opportunity",
+        "note": "Thank you for the opportunity."
+      },
+      {
+        "kind": "+",
+        "ru": "Я уважаю капитана и экипаж.",
+        "en": "I respect the captain and crew.",
+        "hint": "respect",
+        "note": "I respect the captain and crew."
+      },
+      {
+        "kind": "+",
+        "ru": "Я учу морской английский каждый день.",
+        "en": "I study marine English every day.",
+        "hint": "marine English",
+        "note": "I study marine English every day."
+      },
+      {
+        "kind": "-",
+        "ru": "Я не курю.",
+        "en": "I do not smoke.",
+        "hint": "do not smoke",
+        "note": "I do not smoke."
+      },
+      {
+        "kind": "+",
+        "ru": "Я хочу зарабатывать деньги для семьи.",
+        "en": "I want to earn money for my family.",
+        "hint": "earn money",
+        "note": "I want to earn money for my family."
+      },
+      {
+        "kind": "?",
+        "ru": "Когда мы отправляемся?",
+        "en": "When do we sail?",
+        "hint": "sail",
+        "note": "When do we sail?"
+      }
+    ]
+  }
+];
 
 
     // ==================== КУРС ИСПАНСКОГО ЯЗЫКА (A0 → B1) ====================
@@ -2880,144 +3224,158 @@
     };
 
     const SUBTOPICS = {
-      scenarios: [
+  "scenarios": [
+    {
+      "id": "deck",
+      "label": "⚓ На палубе (смена)",
+      "promptContext": "Roleplay on the open deck of a commercial fishing vessel. You are the bosun giving short, clear, friendly instructions to a new deckhand.",
+      "openingEn": "Morning! Ready for watch? Let's check the lines on the stern first.",
+      "openingRu": "Доброе утро! Готов к вахте? Давай сначала проверим канаты на корме.",
+      "words": [
         {
-          id: 'coffee',
-          label: '☕ Кофейня',
-          promptContext: 'Roleplay at an American coffee shop. You are the barista, user is ordering a drink and snack.',
-          openingEn: "Hi! Welcome to our coffee shop. What can I get for you today?",
-          openingRu: "Привет! Добро пожаловать в нашу кофейню. Что для тебя приготовить сегодня?",
-          words: [
-            { en: 'What can I get you?', ipa: '/wɒt kæn aɪ ɡet juː/', ru: 'Что вам приготовить / предложить?', ex: 'What can I get you today?' },
-            { en: 'to go', ipa: '/tə ɡəʊ/', ru: 'с собой (о еде/напитке)', ex: 'An iced latte to go, please.' }
-          ]
+          "en": "on the stern",
+          "ipa": "/ɑːn ðə stɜːrn/",
+          "ru": "на корме",
+          "ex": "Stand by on the stern!"
         },
         {
-          id: 'airport',
-          label: '✈️ Аэропорт',
-          promptContext: 'Roleplay at US airport check-in and customs. You are the airline agent / border officer.',
-          openingEn: "Hello! Welcome to check-in. Where are you flying today?",
-          openingRu: "Здравствуйте! Добро пожаловать на регистрацию. Куда вы сегодня летите?",
-          words: [
-            { en: 'boarding pass', ipa: '/ˈbɔːr.dɪŋ pæs/', ru: 'посадочный талон', ex: 'Here is your boarding pass for gate B12.' },
-            { en: 'carry-on bag', ipa: '/ˈkær.i ɑːn bæɡ/', ru: 'ручная кладь', ex: 'I only have one carry-on bag.' }
-          ]
-        },
-        {
-          id: 'hotel',
-          label: '🏨 Отель',
-          promptContext: 'Roleplay at a hotel front desk in New York. You are the receptionist helping the guest check in.',
-          openingEn: "Hi! Welcome to the Midtown Hotel. Do you have a reservation?",
-          openingRu: "Привет! Добро пожаловать в отель Midtown. У вас есть бронь?",
-          words: [
-            { en: 'reservation', ipa: '/ˌrez.ərˈveɪ.ʃən/', ru: 'бронирование', ex: 'I have a reservation for three nights.' },
-            { en: 'check in', ipa: '/tʃek ɪn/', ru: 'заселиться в отель', ex: 'What time can we check in?' }
-          ]
-        },
-        {
-          id: 'interview',
-          label: '💼 Собеседование',
-          promptContext: 'Roleplay a friendly job interview for an international company. You are the hiring manager.',
-          openingEn: "Hi! Thanks for joining today. Tell me a little about yourself — what do you do?",
-          openingRu: "Привет! Спасибо, что подключились. Расскажите немного о себе — чем вы занимаетесь?",
-          words: [
-            { en: 'to kick things off', ipa: '/tə kɪk θɪŋz ɒf/', ru: 'для начала / чтобы начать', ex: "Let's kick things off with a quick intro." },
-            { en: 'strong background in', ipa: '/strɒŋ ˈbæk.ɡraʊnd ɪn/', ru: 'хороший опыт в чём-либо', ex: 'I have a strong background in analytics.' }
-          ]
-        },
-        {
-          id: 'doctor',
-          label: '🩺 У врача',
-          promptContext: 'Roleplay at an urgent care clinic in the US. You are a caring doctor asking about symptoms.',
-          openingEn: "Hi, come on in! How are you feeling today?",
-          openingRu: "Здравствуйте, проходите! Как вы себя сегодня чувствуете?",
-          words: [
-            { en: 'sore throat', ipa: '/sɔːr θroʊt/', ru: 'боль в горле', ex: 'I have had a sore throat since yesterday.' },
-            { en: 'prescription', ipa: '/prɪˈskrɪp.ʃən/', ru: 'рецепт на лекарство', ex: 'The doctor gave me a prescription.' }
-          ]
-        },
-        {
-          id: 'smalltalk',
-          label: '🥂 Смол-ток',
-          promptContext: 'Casual American small talk with a new acquaintance at a meetup or neighborhood event.',
-          openingEn: "Hey there! Is this your first time here?",
-          openingRu: "Привет! Ты здесь в первый раз?",
-          words: [
-            { en: 'great turnout', ipa: '/ɡreɪt ˈtɜːrn.aʊt/', ru: 'много народу / высокая явка', ex: 'There was a great turnout at the event.' },
-            { en: 'for a living', ipa: '/fɔːr ə ˈlɪv.ɪŋ/', ru: 'на жизнь (о профессии)', ex: 'What do you do for a living?' }
-          ]
-        },
-        {
-          id: 'us_slang',
-          label: '🇺🇸 Живой US сленг',
-          promptContext: 'Casual hangout chat with a close American friend using natural, family-friendly everyday US idioms and slang (no worries, I am down, grab a bite, hang out, piece of cake, keep me posted, awesome). Gently explain any slang phrase you use.',
-          openingEn: "Hey! What's up? Want to hang out and grab a bite later?",
-          openingRu: "Привет! Как жизнь? Хочешь потусить и перекусить попозже?",
-          words: [
-            { en: "What's up?", ipa: '/wʌts ʌp/', ru: 'Как жизнь / Что нового?', ex: "Hey, what's up? Not much!" },
-            { en: 'grab a bite', ipa: '/ɡræb ə baɪt/', ru: 'быстро перекусить', ex: "Let's grab a bite after work." },
-            { en: "I'm down", ipa: '/aɪm daʊn/', ru: 'я за / я согласен', ex: "Coffee? Yeah, I'm totally down!" }
-          ]
-        }
-      ],
-      grammar: [
-        {
-          id: 'past_present',
-          label: '🕒 Past vs Present',
-          promptContext: 'Grammar drill focusing on Past Simple vs Present Simple in natural conversation.',
-          openingEn: "Let's practice Past vs Present! What did you do yesterday morning?",
-          openingRu: "Потренируем прошедшее и настоящее! Что ты делал вчера утром?",
-          words: [
-            { en: 'yesterday', ipa: '/ˈjes.tər.deɪ/', ru: 'вчера', ex: 'I finished my project yesterday.' },
-            { en: 'every morning', ipa: '/ˈev.ri ˈmɔːr.nɪŋ/', ru: 'каждое утро', ex: 'I go for a run every morning.' }
-          ]
-        },
-        {
-          id: 'present_perfect',
-          label: '✨ Present Perfect',
-          promptContext: 'Grammar drill focusing on Present Perfect (have/has + V3) for life experience and recent results.',
-          openingEn: "Let's practice Present Perfect! Have you ever traveled to another country?",
-          openingRu: "Потренируем Present Perfect! Ты когда-нибудь ездил в другую страну?",
-          words: [
-            { en: 'Have you ever...?', ipa: '/hæv juː ˈev.ər/', ru: 'Ты когда-нибудь...?', ex: 'Have you ever been to California?' },
-            { en: 'recently', ipa: '/ˈriː.sənt.li/', ru: 'недавно', ex: 'I have recently started learning English.' }
-          ]
-        },
-        {
-          id: 'articles',
-          label: '🔤 Артикли a/an/the',
-          promptContext: 'Grammar drill focusing on English articles (a, an, the, zero article) with everyday nouns.',
-          openingEn: "Let's practice articles! Look around — what is on your desk right now?",
-          openingRu: "Потренируем артикли! Оглянись — что сейчас лежит у тебя на столе?",
-          words: [
-            { en: 'on the desk', ipa: '/ɑːn ðə desk/', ru: 'на (этом) столе', ex: 'There is a laptop on the desk.' },
-            { en: 'in general', ipa: '/ɪn ˈdʒen.ər.əl/', ru: 'в целом / вообще', ex: 'In general, I prefer tea.' }
-          ]
-        },
-        {
-          id: 'conditionals',
-          label: '🔀 Conditionals (If)',
-          promptContext: 'Grammar drill focusing on First and Second Conditionals (If + Present/Past, will/would).',
-          openingEn: "Let's practice 'If'! If you had a free day tomorrow, what would you do?",
-          openingRu: "Потренируем «Если бы»! Если бы у тебя завтра был свободный день, что бы ты делал?",
-          words: [
-            { en: 'If I had..., I would...', ipa: '/ɪf aɪ hæd aɪ wʊd/', ru: 'Если бы у меня было..., я бы...', ex: 'If I had more time, I would travel more.' },
-            { en: 'anywhere', ipa: '/ˈen.i.wer/', ru: 'куда угодно / где угодно', ex: 'You can sit anywhere you like.' }
-          ]
-        },
-        {
-          id: 'phrasal',
-          label: '🚀 Фразовые глаголы',
-          promptContext: 'Grammar & vocab drill focusing on common American phrasal verbs (figure out, look forward to, end up, catch up).',
-          openingEn: "Let's practice phrasal verbs! What time do you usually wake up?",
-          openingRu: "Потренируем фразовые глаголы! Во сколько ты обычно просыпаешься?",
-          words: [
-            { en: 'look forward to', ipa: '/lʊk ˈfɔːr.wərd tuː/', ru: 'с нетерпением ждать', ex: "I'm looking forward to the weekend." },
-            { en: 'figure out', ipa: '/ˈfɪɡ.jər aʊt/', ru: 'разобраться / понять', ex: "We'll figure it out together." }
-          ]
+          "en": "check the lines",
+          "ipa": "/tʃek ðə laɪnz/",
+          "ru": "проверь канаты",
+          "ex": "Check the mooring lines before we sail."
         }
       ]
-    };
+    },
+    {
+      "id": "trawl",
+      "label": "🐟 Трал и улов",
+      "promptContext": "Roleplay during fishing catch processing on a trawler. Guide a beginner deckhand on sorting, gutting, and storing fish in the hold.",
+      "openingEn": "Big catch today! Can you help me sort the fish and move it to the hold?",
+      "openingRu": "Сегодня большой улов! Поможешь отсортировать рыбу и перенести её в трюм?",
+      "words": [
+        {
+          "en": "big catch",
+          "ipa": "/bɪɡ kætʃ/",
+          "ru": "большой улов",
+          "ex": "We have a big catch today."
+        },
+        {
+          "en": "fish hold",
+          "ipa": "/fɪʃ hoʊld/",
+          "ru": "рыбный трюм",
+          "ex": "Put the boxes in the fish hold."
+        }
+      ]
+    },
+    {
+      "id": "vhf",
+      "label": "📻 Рация VHF и ТБ",
+      "promptContext": "Roleplay practicing simple VHF radio communication and safety drills on a fishing vessel.",
+      "openingEn": "Radio check! Deckhand, this is the bridge. Do you copy?",
+      "openingRu": "Проверка связи! Матрос, это мостик. Как слышно?",
+      "words": [
+        {
+          "en": "Copy that",
+          "ipa": "/ˈkɑː.pi ðæt/",
+          "ru": "Принято / понял",
+          "ex": "Copy that, bridge!"
+        },
+        {
+          "en": "Loud and clear",
+          "ipa": "/laʊd ænd klɪr/",
+          "ru": "Громко и чётко",
+          "ex": "I hear you loud and clear."
+        }
+      ]
+    },
+    {
+      "id": "crewing",
+      "label": "🚢 Интервью в крюинг",
+      "promptContext": "Friendly job interview with a crewing manager or captain for a beginner deckhand position.",
+      "openingEn": "Hello! Tell me a little about yourself. Are you ready for hard work at sea?",
+      "openingRu": "Здравствуйте! Расскажите немного о себе. Вы готовы к тяжёлой работе в море?",
+      "words": [
+        {
+          "en": "hard worker",
+          "ipa": "/hɑːrd ˈwɜːr.kər/",
+          "ru": "трудолюбивый",
+          "ex": "I am a hard worker and learn fast."
+        },
+        {
+          "en": "ready to join",
+          "ipa": "/ˈred.i tuː dʒɔɪn/",
+          "ru": "готов выйти на рейс",
+          "ex": "I am ready to join soon."
+        }
+      ]
+    },
+    {
+      "id": "galley",
+      "label": "🍽️ Камбуз и быт",
+      "promptContext": "Casual friendly chat with a crewmate in the vessel's galley during a break between watches.",
+      "openingEn": "Hey, coffee is ready in the galley! How was your watch?",
+      "openingRu": "Эй, кофе готов на камбузе! Как прошла твоя вахта?",
+      "words": [
+        {
+          "en": "in the galley",
+          "ipa": "/ɪn ðə ˈɡæl.i/",
+          "ru": "на камбузе",
+          "ex": "Dinner is in the galley at six."
+        },
+        {
+          "en": "good watch",
+          "ipa": "/ɡʊd wɑːtʃ/",
+          "ru": "хорошая вахта",
+          "ex": "It was a calm and good watch."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "orders",
+      "label": "📢 Команды на палубе",
+      "promptContext": "Practice giving and understanding simple deck orders.",
+      "openingEn": "Let's practice deck orders! How do you say «Подожди у лебёдки» in English?",
+      "openingRu": "Потренируем команды на палубе! Как сказать «Подожди у лебёдки»?",
+      "words": [
+        {
+          "en": "Stand by",
+          "ipa": "/stænd baɪ/",
+          "ru": "Жди наготове",
+          "ex": "Stand by at the winch."
+        },
+        {
+          "en": "Watch out!",
+          "ipa": "/wɑːtʃ aʊt/",
+          "ru": "Осторожно!",
+          "ex": "Watch out for the rope!"
+        }
+      ]
+    },
+    {
+      "id": "past_watch",
+      "label": "🕒 Отчёт о вахте (Past)",
+      "promptContext": "Practice reporting what you did on the last watch using Past Simple.",
+      "openingEn": "Let's report your last watch! What did you check on deck?",
+      "openingRu": "Сделаем отчёт о прошлой вахте! Что ты проверил на палубе?",
+      "words": [
+        {
+          "en": "I checked...",
+          "ipa": "/aɪ tʃekt/",
+          "ru": "Я проверил...",
+          "ex": "I checked all lines."
+        },
+        {
+          "en": "I cleaned...",
+          "ipa": "/aɪ kliːnd/",
+          "ru": "Я почистил...",
+          "ex": "I cleaned the deck."
+        }
+      ]
+    }
+  ]
+};
 
     function deepCopy(obj) {
       return JSON.parse(JSON.stringify(obj));
@@ -3051,7 +3409,7 @@
         ],
         history: []
       },
-      level: 'A2',
+      level: 'A0',
       levelConfirmed: false,
       streak: 1,
       lastActiveDate: getLocalDateStr(0),
@@ -3064,12 +3422,12 @@
       hideCompletedLessons: false,
       useDistractors: true,
       casualSlangMode: false,
-      marineMode: false,
+      marineMode: true,
       mistakeDrills: [],
       mode: 'placement',
       subtopic: {
-        scenarios: 'coffee',
-        grammar: 'past_present'
+        scenarios: 'deck',
+        grammar: 'orders'
       },
       placementStep: 1,
       voiceGender: 'male',
@@ -3151,7 +3509,7 @@
           hideCompletedLessons: Boolean(parsed.hideCompletedLessons),
           useDistractors: parsed.useDistractors !== undefined ? Boolean(parsed.useDistractors) : true,
           casualSlangMode: Boolean(parsed.casualSlangMode),
-          marineMode: Boolean(parsed.marineMode),
+          marineMode: parsed.marineMode !== undefined ? Boolean(parsed.marineMode) : true,
           mistakeDrills: Array.isArray(parsed.mistakeDrills)
             ? parsed.mistakeDrills.map(sanitizeMistakeItem).filter(Boolean)
             : [],
@@ -3227,7 +3585,7 @@
       if (courseSub) {
         courseSub.textContent = isEs
           ? '7 уроков испанского с нуля (A0 → B1), 35 заданий на урок и аудирование'
-          : '17 уроков (включая живой US сленг), экзамены уровней и аудирование';
+          : 'Полный курс с нуля: команды на палубе, вахта, трал, безопасность и VHF-связь';
       }
 
       const lessonsList = getActiveCourseLessons();
@@ -5588,8 +5946,8 @@ Return strictly valid JSON:
             }
           : {
               role: 'assistant',
-              english: "Hi! I'm " + p.name + ". Let's chat for 6 quick questions. First: what do you like to do on weekends?",
-              ruTranslation: 'Привет! Я ' + p.name + '. Поболтаем — всего 6 коротких вопросов. Первый: что ты любишь делать по выходным?',
+              english: "Hi! I'm " + p.name + ", your marine English coach. Let's check your level with 6 easy questions. First: are you ready to work on a fishing boat?",
+              ruTranslation: 'Привет! Я ' + p.name + ', твой морской репетитор. Проверим уровень 6 простыми вопросами. Первый: ты готов работать на рыболовецком судне?',
               correction: null,
               natural: null,
               words: [
@@ -5623,8 +5981,8 @@ Return strictly valid JSON:
           }
         : {
             role: 'assistant',
-            english: "Hey! I'm " + p.name + ". How is your day going so far?",
-            ruTranslation: 'Привет! Я ' + p.name + '. Как проходит твой день?',
+            english: "Hey sailor! I'm " + p.name + ". Ready for your watch? How are you today?",
+            ruTranslation: 'Привет, моряк! Я ' + p.name + '. Готов к вахте? Как ты сегодня?',
             correction: null,
             natural: null,
             words: [
